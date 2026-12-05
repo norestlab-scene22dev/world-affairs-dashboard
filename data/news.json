@@ -1,7 +1,1321 @@
 {
-  "generated_at": "2026-12-04T11:27:49.031910+00:00",
-  "count": 770,
+  "generated_at": "2026-12-05T04:05:54.421768+00:00",
+  "count": 872,
   "items": [
+    {
+      "sector_id": "ai_semicon",
+      "title": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
+      "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-insurer-daiichi-life-to-deploy-anthropic-s-mythos-for-cybersecurity",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657771+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Fujitsu spearheads Japan-Taiwan initiative to comply with EU carbon tax",
+      "link": "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657678+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+      "link": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657639+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Osaka Expo failed to save records on building cost hikes: audit",
+      "link": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657561+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Ask the chatbot: How AI is taking over China's education",
+      "link": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657497+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "China AI companies scramble for domestic chips as US clamps down",
+      "link": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657459+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Nvidia probes Taiwan shipments, delays earnings filing",
+      "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657362+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Flower power: How to see Chiang Mai in full bloom",
+      "link": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom",
+      "source": "Nikkei Asia (Business)",
+      "published": "2026-12-05T04:04:47.657274+00:00",
+      "summary": "",
+      "lang": "en"
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "title": "大雪の教訓、防災計画に 一時孤立の北塩原・裏磐梯地区:福島ニュース - 福島民友新聞社",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAta1VZZ1ZrNl9MRFMwSW81M25xRFpJUkVoNERhN0FnRDJndlJ3MkVzUXdKbld2eENueDk0U2RZRGpOS0xHcndLWDVTNmFZeDRPZVlFdk1kaGdJdzVPZEIxbmNXUFdvUm1P?oc=5",
+      "source": "福島民友新聞社",
+      "published": "2026-12-05T03:50:00+00:00",
+      "summary": "大雪の教訓、防災計画に 一時孤立の北塩原・裏磐梯地区:福島ニュース&nbsp;&nbsp;福島民友新聞社",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "カイロスロケット打ち上げ前に串本町の施設でイベントや展示 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFNXJ5U0ZEV2ljVVVVSFlfRGNKU0NSMDg4U0MzbVRVZVNGS29FRTdxcDRTR0tYeW96ZmF2ek1nYjBlYkVndE5sUmxXN3dNODlUUGxwT2dINHJEaGlNR1Rj?oc=5",
+      "source": "NHKニュース",
+      "published": "2026-12-05T03:48:20+00:00",
+      "summary": "カイロスロケット打ち上げ前に串本町の施設でイベントや展示&nbsp;&nbsp;NHKニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ocean",
+      "title": "Pacific advocates vow to fight on after US auctions seabed blocks near American Samoa - Islands Business",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZnBDUEx0WGFvc25GU1VMQnJMaHF4VXpmYnMxdVFGODNuNW1iS1ZiVks0ekk4VW9jYm5oQjJVZkI3WWhZUnRzRGNCQ3ZkajVVYjJ0eDhvQkNhakNQdjlLNndyWWItMjVpcGlCelY0RUhIZTk2TjB0YTZMVW9KREFjUVEwd1V4bUJfd1FHM1dRNXFMakJmVVhPLUtNWHVrMDVwbVJYdkF2TENiQTBVeDFSb05UdFlYQno5V3FSaERtOXkwbEE?oc=5",
+      "source": "Islands Business",
+      "published": "2026-12-05T03:34:24+00:00",
+      "summary": "Pacific advocates vow to fight on after US auctions seabed blocks near American Samoa&nbsp;&nbsp;Islands Business",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
+      "source": "NHK News (Business)",
+      "published": "2026-12-05T03:20:14+00:00",
+      "summary": "アメリカの半導体大手「エヌビディア」は、ジェンスン・フアンCEOと中国の情報機関の協力者とされる女性との関係や半導体の輸出管理規則に違反していたかどうか調査を継続するなか、「内部統制に重大な不備があっ…",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "content",
+      "title": "10 Greatest Anime Series Since 2000, Ranked - Comic Book Resources",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SZld3R3BKMWF6MnlwTWlZZk1LUy1kTkpGbTN1YXN3NGZTRXI2RHByYlZtOEdMTTdpUTdleDJ5WDhnYzc3ZDNyLVZxNjdaaXNDSlhoODkxV19STjRqM0lJendhUS15T1IzdGc?oc=5",
+      "source": "Comic Book Resources",
+      "published": "2026-12-05T03:17:50+00:00",
+      "summary": "10 Greatest Anime Series Since 2000, Ranked&nbsp;&nbsp;Comic Book Resources",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "source": "MarketWatch (Top Stories)",
+      "published": "2026-12-05T03:07:00+00:00",
+      "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "lang": "en"
+    },
+    {
+      "sector_id": "energy_gx",
+      "title": "Hybrid subsea vessel with 150-ton crane to boost offshore wind and cable operations - Interesting Engineering",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX2RLbDVwWlMxeGRfLUw2enZZelQzYjN6blREb2tQX0JXTTN4LVI4TElZakRTZ3Y4OUxycUZndHJaTERNMm9Fam90NEtGaHFVX2ItTTg0aVdsRXB4ZEVrZVN4TXptblYyODdscV9WUW1WcElXSkF0cHJtMFlQci1PVTJiYWc?oc=5",
+      "source": "Interesting Engineering",
+      "published": "2026-12-05T03:06:00+00:00",
+      "summary": "Hybrid subsea vessel with 150-ton crane to boost offshore wind and cable operations&nbsp;&nbsp;Interesting Engineering",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "半導体製造装置の部材生産、九州・山口に新工場や体制強化…旭有機材は１７５億円投資し延岡市に新工場 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84U1hFTk14aDRPd1lMc2tYZEZfTWdfN3J6Y1FvNU15WHFEMkZtZVNNU3hsdnBzUlZhSnI4RWtnMk9wdUVEVlgyZjdNNzRQMG1haklIeTgyb3hkaUZsR1RyVlVQYm1vT25DZHhxNm5CMG1rQW1BUzctSXVtWnNQM1k?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-05T03:00:24+00:00",
+      "summary": "半導体製造装置の部材生産、九州・山口に新工場や体制強化…旭有機材は１７５億円投資し延岡市に新工場&nbsp;&nbsp;Yahoo!ニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "content",
+      "title": "【アンケート実施中】2026年アニメ、最終話まで“完走”した作品は？ : ニュース - アニメハック",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBN2NLc0R2YjdVRXlnR2I2X0h3ZnhId2JpQlZOZmpQeVdVd1ZORG1acGlGeUFTYTZCb1pDeWZ0dlNKcFlaaXk2Y0V3MA?oc=5",
+      "source": "アニメハック",
+      "published": "2026-12-05T03:00:00+00:00",
+      "summary": "【アンケート実施中】2026年アニメ、最終話まで“完走”した作品は？ : ニュース&nbsp;&nbsp;アニメハック",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "content",
+      "title": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer - Crunchyroll",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkltcl84ckRVOXVHMUVhUXBrcWhOTmxoY2NWMUJ6akhXMFhpaUtweDQ1bjQzdmFsdXBZcWllNS1TSms3TDBNbEdlV3l4c1RDNUVuQVRTeDQ3R3VXMWhJTnVNOGdrLTVDVkQ2ZmtkcjdXOTRsY0dsUTM1QjlvMFZKS3o5OWtJQWVzQU5mcHVaQlR1REdOQkpCWUJkd2E3QU9weXVTTWY4d3l0RFdVYnRVZVItNFh2Zk9reHYwLXpn?oc=5",
+      "source": "Crunchyroll",
+      "published": "2026-12-05T03:00:00+00:00",
+      "summary": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer&nbsp;&nbsp;Crunchyroll",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "政府 社会支える「エッセンシャルサービス」にAI導入加速へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+      "source": "NHK News (Business)",
+      "published": "2026-12-05T02:52:00+00:00",
+      "summary": "社会でのさらなるAIの活用に向けて政府は、今後取り組むべき施策の方向性などをまとめた行動計画を、近く公表します。この中では、特に医療や防災といった社会を維持するのに不可欠な「エッセンシャルサービス」に…",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "defense",
+      "title": "尹錫悦前大統領、「平壌無人機侵入」控訴審で懲役30年→23年に減刑…一般利敵罪は一部無罪 - 朝鮮日報",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmVSRzNZeFQzenZZWmZKbmg4WG8tcm5zMzlpTHRHaUYzVnhrU1p1a2JhVklLNC1BWERRbWVpTXRQdnpZZnNNZDBkOEVVY3ByV1hRWEZSUjNvc2JfOXp3NkVJVlV3R3A0YzJSWWZpcXREOTREMVE1X213VXNOdVVJZVBBWdIBfEFVX3lxTFAyV2JaaDlXNWZZaWIxREpNVzFBZ2t3M1BXMlVFYk5qNG1JODRaNkZDX2JJUTlpVUlEVDQtb0Vna0pETS11eXMtaDRKdG5ETXlXR0Znbnh6MkJUc1ZDTGxJdGxfXzdoUmNvUzVRUlVsdjJFSjUyQjBvbXF4eXU?oc=5",
+      "source": "朝鮮日報",
+      "published": "2026-12-05T02:49:11+00:00",
+      "summary": "尹錫悦前大統領、「平壌無人機侵入」控訴審で懲役30年→23年に減刑…一般利敵罪は一部無罪&nbsp;&nbsp;朝鮮日報",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "content",
+      "title": "Carly Rae Jepsen Plays Grand Theft Auto 6 After Video Game Makes Her 2015 Song ‘Run Away with Me’ Go Viral - People.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMHFHQVN2Q1VMc2Q2d2ZFUmxkaXJhNjByWURnMW81ZE82QktpY09hcUFFeXFyY1F5TVlDdmJMNFk5RUlDM21ZMWtZOVM3Tk5XWVNjN25yZE9qSXg3QmlMdkFPRXRwUWJOT3RBRlcxZTNpOHZKampocTVXQlRDOTNCcmhUUTNObkxWNzNMbUMtQVNVeUlQa292ZVZhc3pVTE9yQ2FYcUNxd2lNUWIxdm9HVzdkbENBZXA4NEE?oc=5",
+      "source": "People.com",
+      "published": "2026-12-05T02:46:47+00:00",
+      "summary": "Carly Rae Jepsen Plays Grand Theft Auto 6 After Video Game Makes Her 2015 Song ‘Run Away with Me’ Go Viral&nbsp;&nbsp;People.com",
+      "lang": "en"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "“空飛ぶクルマ”飛行体験や温浴施設も…マリーナホップ跡地「ひろしまモビリティワールド」計画変更案を提出 広島・西区 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU0RIeXlQaFgtd2lDV2QzMXVQOUpKSENNaVdTZjZacXZMUFFqd3ctQlNvMEY3TFU5emZmRzBrOWI2RGNiWm5TOEJsWV8xdWhMbUdEb25RVjBVcUt3MWE4NjY0bExuNVRJcnh3ZG43UDUtQjBlOUpSREtlNjk1VElZSGk0MjJLRjhHXzhNMlI1S3pwZzlmYjY0RDR1WHFwU3QzbDlLXzhmN0tQZFhhd3J3TmlWMnlkMWhGN3RLeDVuM3hUV2ttdUltTUMzSUVZdzlISzJzbDZzak1UWFhobkFfeTJhU1pkcWxoRlZmNmNJUFlvV1NMcGc?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-05T02:40:52+00:00",
+      "summary": "“空飛ぶクルマ”飛行体験や温浴施設も…マリーナホップ跡地「ひろしまモビリティワールド」計画変更案を提出 広島・西区&nbsp;&nbsp;TBS NEWS DIG",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "鹿児島県 手作りロケットを空へ！ 和泊町で体験教室「何事もチャレンジ」（奄美新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMnItQWFJZHE2czRiZmZSQXZQRTRNOVBERWlPRXV5RkRvdTFuUWFMd0pJUWRKZlFmZHBKMFcyeXM1ZUJqQ2EyNDEweGpOUUJER2IwZGw5a1kxdEpvUUUxMTI3R2k5a1B4TGdWaEQyWmxQMVZmaEpHX0ljLXJBcjQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-05T02:40:47+00:00",
+      "summary": "鹿児島県 手作りロケットを空へ！ 和泊町で体験教室「何事もチャレンジ」（奄美新聞）&nbsp;&nbsp;Yahoo!ニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "content",
+      "title": "6 Smartest Hard Sci-Fi Anime Better Written Than Dr. Stone, Ranked - IMDb",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMY2gxOV9XLVB4a3JmUVN5a3dILURWSHJKR0F1VERONUJvODB1V3hlaWJQZ0R5Nlp1enNKeUlkTHd6a3BvdDEta3pmZ2VRdzJuZ0FsSi1TSjhBdGg0OGtjTlVB?oc=5",
+      "source": "IMDb",
+      "published": "2026-12-05T02:37:45+00:00",
+      "summary": "6 Smartest Hard Sci-Fi Anime Better Written Than Dr. Stone, Ranked&nbsp;&nbsp;IMDb",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "暗号資産急落 米政府は「耐量子暗号」への移行を促す | スマートニュース - SmartNews",
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQWXRkMWdCd3dKS1F0eHhGbVhPS0ZQNE44NHJEb0tKMXpody1qblY0WC1hYzhIcnFqZ092c0VOT0M4X1JIWXY0VG04dWoxUWRibXZPNVkyUnI4blJ5OENINmw1b0IyVmEtYUZvUEc2Z0xzWGVlSm93Z2FNdUJCVUg5VVQxaU9SbmxVV1BvTm5jMWxaanZrVU10R2hMVi1leDIyWVBnNlNOVUhvMVgtbjZGNG9QeFZ2WWhUWUdiX2hhWl82UHUyNGhKZVNVcUl0S0pRcENhR1puSmlaeFBCMms2Z0Z5Z0VFVjBmWWhyVk9hUkdBTU9aWjJ1MjVNMUJEd3hMYWhORWNVbHY1enZNeWJ3T0JkN3FyZEdIaXlIYnpRNEZVM2hodlk5LTRjODBESEplc3VUdjhhVFRSWVVGT1dXNWJhNHpYSGJUc0xMaElUOVNRRjFWX0VjRmRtcXY0UkxvYlVUa1NzcVZfSGxsa3hBdmRPUTBPb3ozY2J4TUJLemRXZnppZHVKNkRvMktrZzBfX1FjVkRmaw?oc=5",
+      "source": "SmartNews",
+      "published": "2026-12-05T02:36:00+00:00",
+      "summary": "暗号資産急落 米政府は「耐量子暗号」への移行を促す | スマートニュース&nbsp;&nbsp;SmartNews",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "shipbuilding",
+      "title": "South Korean Shipbuilding Orders Up 26%, but Market Share Falls to 14% as Gap with China Widens to 5.5 Times - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBicGlaejVnbVd5eVBsTnNybndNeng1YUNfU2EwaEZEcGJFdmI2QzlZVzBVZDhsdUE3c0VtY1dPbmc2NldVNlJwWDluR2R2RkZKSkpxWVJ6ZkZxaE1SWTFlRTMtS1dBalowcmNvX013Y0ZDQ29wVEE?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-05T02:35:00+00:00",
+      "summary": "South Korean Shipbuilding Orders Up 26%, but Market Share Falls to 14% as Gap with China Widens to 5.5 Times&nbsp;&nbsp;BigGo Finance",
+      "lang": "en"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaUFFdXRLMVBFa1FaMkJZcmZ1dnBacGlqQ1h3UXpvdUVTVUVGeE5nd1lsVVJrYWROQ2JsU0c4N25ON3pLdGI3WGFqeUlFdHhkTmtpSXE3ZDhSc05WSWxBR25PdXdnZ3BjUTNvWnJBbERFRjRHc1E?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-05T02:35:00+00:00",
+      "summary": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck&nbsp;&nbsp;BigGo Finance",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "【村瀬智一が斬る！深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcUtYbUhIcEttY1VuUktuMndlbzgxNVRDQmI0d1lUaFM3S25zSlNraWN4ZWpjczhYWl9TTzZET0VTNmtsZi1fa001WVFPVkRFTi1Rc1M3cWg4djY1WWkybg?oc=5",
+      "source": "株探",
+      "published": "2026-12-05T02:30:08+00:00",
+      "summary": "【村瀬智一が斬る！深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ&nbsp;&nbsp;株探",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "shipbuilding",
+      "title": "Newest Virginia-class submarine Arkansas completes initial sea trials - 13newsnow.com",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVFUwejA4TWhHQV9mU0pVVGxEaHh2bUVwRHd6aDBCX3Y2WmRoLXpZaC14dEt6ZnpUaTIxV0ZaNUVRUnpxMF8tWlNYNFlIWHZpc3NsQ29OU2ZpUDhzakRiU0dsSUtBWTRzZG1IeUdoWFczbHIydUd5ZE56N3piM2JPYTdhUnQ2U0hyZUtnMGRKRDRPN2dISE5sblYwellEODZDdFFQQlA2VGZNR0VXNnMxYmJIRXF2OXQtTUZGWm94VzBuWkNWVWNrVXNIdUFpZVRLT3RLOXdlUTJPeGFnTlpSZGdYU2QyZHRGTmc4ZU1OeFI4bW9GcDFsaS1Fei1rZFQxZHc?oc=5",
+      "source": "13newsnow.com",
+      "published": "2026-12-05T02:30:00+00:00",
+      "summary": "Newest Virginia-class submarine Arkansas completes initial sea trials&nbsp;&nbsp;13newsnow.com",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Chip Kelly returns to Oregon, as the offensive coordinator - NBC Sports",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakxCNmU4am9oUUI5V0N3Y3pmVnpGekl3Z2tqWkFiSjFLT0dTSUg2cU9iaVB0Q3Fvcl9GSkY0X1dQamtMcHRWM3c0Y1FzUDBPYXREeG9od05XSnFELUNqSWVtMGVUMEZFc2V0VU4yR0tqQ3YxcFd2MVQtMlRfd2w2R1dncTVtazh5TFVyTks0SUlDN0JQcUhiSVZSZEhsVUxvcUN6bzN4Z3htQVp2OVlwNVpwVDh4RDViTkFr?oc=5",
+      "source": "NBC Sports",
+      "published": "2026-12-05T02:09:01+00:00",
+      "summary": "Chip Kelly returns to Oregon, as the offensive coordinator&nbsp;&nbsp;NBC Sports",
+      "lang": "en"
+    },
+    {
+      "sector_id": "materials",
+      "title": "When Congress comes calling for critical minerals companies - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZTJTM2tDRzBRMkh3NEVhNVlWTXM4aEFhYkloRVFmMjYyZUpWVFI1cGdIczdDRF9iOWNmQWJ5Ri1KakZvWlRjTmpUTEktcy1XTFVVVTRrV0x2SE9ULUFmd1lpaGE3T3FwY0otTUVIRjk0bFZhTGNNSm1vM2xkcFhkYThoUXQ1cGNOVDR3?oc=5",
+      "source": "Mining.com",
+      "published": "2026-12-05T01:52:30+00:00",
+      "summary": "When Congress comes calling for critical minerals companies&nbsp;&nbsp;Mining.com",
+      "lang": "en"
+    },
+    {
+      "sector_id": "port_logistics",
+      "title": "防衛力強化へ、県内３施設に「特定利用空港・港湾」指定の打診 知事が年内めどに回答 - 山形新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtQi1UMjlKZTQzNE5uWVFzQmxEWG9fc2Q1cy1rS2pnQi14VmVlVlcwMzJodlh6SXJKTkF2RGlnYks3SUxDRklqZFE1bGN0YTFKcjJfNXhSdFhQYWJIZkp2VjdPUWlaN1o4ZEFwZ2kyMA?oc=5",
+      "source": "山形新聞",
+      "published": "2026-12-05T01:48:00+00:00",
+      "summary": "防衛力強化へ、県内３施設に「特定利用空港・港湾」指定の打診 知事が年内めどに回答&nbsp;&nbsp;山形新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "NVIDIAが育てたAIがNVIDIAの牙城を崩し始めた - 株式会社エクサウィザーズ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aeUtTX2NQSHUxSEF3dVFkblBCN29GV0xzT1Nsam01MkRzMUJkOVBQTEZhalNwUUlJcWEyNlNiSjBveUZMTDJGMVIyQlNSSXNMaS1pUlMzdzRUTXltQWFzYW5HSElIS2JZ?oc=5",
+      "source": "株式会社エクサウィザーズ",
+      "published": "2026-12-05T01:41:14+00:00",
+      "summary": "NVIDIAが育てたAIがNVIDIAの牙城を崩し始めた&nbsp;&nbsp;株式会社エクサウィザーズ",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "title": "地域の防災力向上へ 青森県平川市で災害対策講習 地域住民たちが災害発生時に命を守るための行動など学ぶ - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5SLWhNZS1LeEVZRkFnR1hSemlZQTByLVlQSDkzdTR6cWt0eFR5SjFmOF85Vk1tdVF2ZjAyUjExM2Y5TnNDTllQUGxwSEF5YUYzRXVDVVQzUDZ1VUxqZk8wbWVrdmYxUndGVXF2S0tLeHRyZ1ZHZmhRNzZtT3JQX3ZodVNqRExxeDBoQUVFdGdQM0pOTVBlSU5Eel9RU19nQkwxTU1adzRFWnBuWTdrUU9wci1TWlNHb3FGMUcwc1RNM0VPRmRkRi10UUJzQ1hYZjZIMGs4QlpaMVFMOThHc29ZMUZOcVk0OFY3SThyOWVoLXdvZkE?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-05T01:25:00+00:00",
+      "summary": "地域の防災力向上へ 青森県平川市で災害対策講習 地域住民たちが災害発生時に命を守るための行動など学ぶ&nbsp;&nbsp;TBS NEWS DIG",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Chip Kelly Returns To Oregon As Offensive Coordinator - University of Oregon Athletics",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVVnNUM2eFJPU3hTMGktYXB3RC0yYlBvRlh4NDNEcDN6SGUzS3FpdGIwYWZVTUM3RVRSWmE5NFNvcHRWTlpEUWVUTWFGVUpVc2pHblBwSm44Q0F3Z2h1Q1ZPeG5MVE1za2lfMVJIbXVvc1lpWUpDQmRRdnY4ZUZOYzdFblhCTHNHUjB0X0VvRWVNZ3RTNlU0YmRFQ3NMdw?oc=5",
+      "source": "University of Oregon Athletics",
+      "published": "2026-12-05T01:24:46+00:00",
+      "summary": "Chip Kelly Returns To Oregon As Offensive Coordinator&nbsp;&nbsp;University of Oregon Athletics",
+      "lang": "en"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "China space weapons test puts spotlight on Trump's Golden Dome - Axios",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU0syblZzOUd6ZjB1dXF0eFFNR3Rub0xzVF8yeFIzYWdtM1FELS1POWVfa2N4MDdPdWU2THNrYl8wdFp1UHVrSkpQalJpakc2QTRRTEZvN1ZKWnJZMEFIcENEX084TlZzaVVlaGF6VFJpdU1FVWNMRFpHd0pSZEE3XzZHOTk?oc=5",
+      "source": "Axios",
+      "published": "2026-12-05T01:11:38+00:00",
+      "summary": "China space weapons test puts spotlight on Trump's Golden Dome&nbsp;&nbsp;Axios",
+      "lang": "en"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "Bow Planning Board To Hold Second Data Center Hearing Before Making Decision on Moratorium - InDepthNH.org",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOE9tOFZnWXhTaGhibzd5Rm04a1hWZS1fQW5ubUFSRXppY0Z4WU5HR2I4cV81OGRmcklQdmpJZ3lyRzhaTXp2dWtKWHJhTTdvWmxNMV9sQzE2ai1zempuVENYd3pscmNwNzBrazhJb0pjcmFEcEVobXYwV2dCcVFQVFdNUE9UTHY0a0ZKVjVNekhha3BnemVpaThSaWpHbEwtY3lyQ2VkRTlsalhUbEQ3Um13ZkgteGJFOHU3QTlSTVR3dw?oc=5",
+      "source": "InDepthNH.org",
+      "published": "2026-12-05T01:04:37+00:00",
+      "summary": "Bow Planning Board To Hold Second Data Center Hearing Before Making Decision on Moratorium&nbsp;&nbsp;InDepthNH.org",
+      "lang": "en"
+    },
+    {
+      "sector_id": "content",
+      "title": "【1月ホームゲームご案内】ホームゲームサタデー企画！ \"中田久美シート\" - ペア5組 計10名様をご招待 - - SAGA久光スプリングス",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yaXY5LUJXa3hDdjN5R2dMNE9jRHRSNVVCSmhoWnBsekxYU2FPSzdvQ1JaZHIwdkxnYzM5WWFwQkJHYlk1R0dUOG9yZ2Z1dWJNcTFxX3YweGVkZ3c?oc=5",
+      "source": "SAGA久光スプリングス",
+      "published": "2026-12-05T01:03:55+00:00",
+      "summary": "【1月ホームゲームご案内】ホームゲームサタデー企画！ \"中田久美シート\" - ペア5組 計10名様をご招待 -&nbsp;&nbsp;SAGA久光スプリングス",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "content",
+      "title": "ホームゲームにおけるチケットの不正取得・転売行為への対応について - ガンバ大阪オフィシャルサイト",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XYXVabHNXQmwxcDhlZFNEZi1fSGZ0NUhNaHV1V0JQNS13bG9QcllPaW03RnlXbmFUVTZRaF90ODNPZkI1S0FSa3M5S3U0LU5zRHM2T2tfZkc3ZmVx?oc=5",
+      "source": "ガンバ大阪オフィシャルサイト",
+      "published": "2026-12-05T01:03:14+00:00",
+      "summary": "ホームゲームにおけるチケットの不正取得・転売行為への対応について&nbsp;&nbsp;ガンバ大阪オフィシャルサイト",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "日産 AIで自動運転の実験を公開 「レベル4」でのサービス提供目指す - NCC長崎文化放送",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oblp4Qmc2QzRZMTEzOG1VZFJsT2N1NWh5RE9YYWZGZE1PdFdXSzE5cWVIY3Zjcy1kZFRoTFA3UE1GWHp6UkZla21YNFZkbmFjZlJiTUJfZEQ?oc=5",
+      "source": "NCC長崎文化放送",
+      "published": "2026-12-05T01:01:07+00:00",
+      "summary": "日産 AIで自動運転の実験を公開 「レベル4」でのサービス提供目指す&nbsp;&nbsp;NCC長崎文化放送",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "energy_gx",
+      "title": "「わずか数分で分析」…テクロス・ウォーター&エナジー、水素プラントの事業性分析AIプラットフォームを開発 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1USkhoelBUcDJHUEJEbzQ2anYyU2I1ZFFoc1FMX2s4N2V3WmliRTNfNm1SZ2tvc3FHR0dRcXZONVRSTXBYTldLWnRIVXB4bjJOUGFz?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-05T00:58:36+00:00",
+      "summary": "「わずか数分で分析」…テクロス・ウォーター&エナジー、水素プラントの事業性分析AIプラットフォームを開発&nbsp;&nbsp;매일경제",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "foodtech",
+      "title": "合言葉で植物工場いちごが当たる無料イベント！Oishii Farm、麻布台ヒルズでクリスマス限定「アドベントロッカー」開催中 - STRAIGHT PRESS",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94c1ZkVXdPTG9OYThKV2JSLVJTWDNDN2VrM0xlRXR1bi0yU1JadDd3R002dThUdFBRczdJaVlvMm9oMTBBQTJJcEZMY19iaVZCMy00?oc=5",
+      "source": "STRAIGHT PRESS",
+      "published": "2026-12-05T00:55:58+00:00",
+      "summary": "合言葉で植物工場いちごが当たる無料イベント！Oishii Farm、麻布台ヒルズでクリスマス限定「アドベントロッカー」開催中&nbsp;&nbsp;STRAIGHT PRESS",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "日産 AIで自動運転の実験を公開 「レベル4」でのサービス提供目指す - テレ朝NEWS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iSXZpTTdNWXEwNE1wRjF0dklwbWVCZjkwdEx3RWhBNzZHUU01X1Y2amE4NDdySmRLQ0FoR3NsN0Q5Vm5ETW5HeFZDUG1JaUp6SzlFWE9IZl9lV0puWkZJakh0LUtUaHRTWXJJNEtJUmVHUQ?oc=5",
+      "source": "テレ朝NEWS",
+      "published": "2026-12-05T00:51:16+00:00",
+      "summary": "日産 AIで自動運転の実験を公開 「レベル4」でのサービス提供目指す&nbsp;&nbsp;テレ朝NEWS",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "foodtech",
+      "title": "Yanmar Completes Acquisition of AKVA group - Mynewsdesk",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbDRXeVgwSDNrRUctYmNINUR4XzNjSkVTeHBNTklUM3F6RTJSLUI3RG4tUW90WHRDY3lNcHptaDBCQzl5c21rTXdzZFltbzh6cXUzbzJnV0o1eW1NRGFKTm1xU1RXMGI0NjBXVHZDekM0NV9BMjhET3BwVmNQOEJGNUtnODVhYkY3V0kzYld4VVRqUE9jQWxZTFN6Z3ZJTFk5emJ4UjB2bzZtRGtwY05fd1p4djEtMmlCdXRaNVVnaXVVaHpYSGdnYzREMDdlTFVHRjVfUWRzQWZ6MWVHS1daQ2M2VDQwZExZZ210NTdfNnlwTmFEQ0xadjY1OFFDRjJaLXc?oc=5",
+      "source": "Mynewsdesk",
+      "published": "2026-12-05T00:43:10+00:00",
+      "summary": "Yanmar Completes Acquisition of AKVA group&nbsp;&nbsp;Mynewsdesk",
+      "lang": "en"
+    },
+    {
+      "sector_id": "content",
+      "title": "Anime Frontier: HIDIVE Announces ‘Lona’, ‘Dangers in My Heart’ S3 for Spring - Animation Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjZ3SFZ3UVZoT1Z1SFE0SjljQ3RiczRKMHpxa3BkQk1xRTVjTEZhWC1FMEVkOEtsSzVpalFlZnAzSGVCVUdrRjUtSHh2bUR5YnpVVllmYVliT2lSX3BCWG5sa1FVYmRKZzVvUzJ5bk0wMFRBUURMY0ZjdXNaUzZRTUp2X0N6SUFZbjd0WVFrUVRONEE0bnBIU3FNd1NTNVplLWlLVENxSDJhaVc1Wmlvekd5aw?oc=5",
+      "source": "Animation Magazine",
+      "published": "2026-12-05T00:30:52+00:00",
+      "summary": "Anime Frontier: HIDIVE Announces ‘Lona’, ‘Dangers in My Heart’ S3 for Spring&nbsp;&nbsp;Animation Magazine",
+      "lang": "en"
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "title": "自民党／２７年度予算編成大綱案で議論、防災・減災に重点を - 日刊建設工業新聞",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tLTF1ak5xSmt5UGRwU3NQTjJiWlZfQ1VfaWp3MThkdUprUkZteVlROG9lSEt1R2xiWE5CaGhCR2lscmZuVXlJ?oc=5",
+      "source": "日刊建設工業新聞",
+      "published": "2026-12-05T00:29:48+00:00",
+      "summary": "自民党／２７年度予算編成大綱案で議論、防災・減災に重点を&nbsp;&nbsp;日刊建設工業新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "Subway 5G Expansion Might Change The Case For Investing In Verizon (VZ) - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTURhS2JVVWZ1UjRQaXBRMTBwdkQtSmV4WVhHYWJoc19QZVRQaEdTT2pIMW44WHZQNDdib0poaHBEUFdsMmZmMDE5R0lpV1prNmJHdFVGRU15bGI0dGxQSE1YbE8tNngyTTN5aktDaGJ4V2x1ZmdkUGgwSnlKTjVsTUw1eUl6V1NVWWwwMU05TkpVRmlYYlNzeGctclhGdw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T00:16:00+00:00",
+      "summary": "Subway 5G Expansion Might Change The Case For Investing In Verizon (VZ)&nbsp;&nbsp;Yahoo Finance",
+      "lang": "en"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "Negotiations Over Illinois Data Center Regulations Stall - Inside Climate News",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4TzVZLXZkMUZYY05xMnRVbjR1bkkyMWpLR0I5Um1QSlk3WlIwYk10UTA3X082YUFhbGpFaEZ2Y3NBc2huc3ZPaW5Bc1VUUEV5MnhKUk5uN2tnZlFCYWkzTXh6ZmRBMTlfbDRYRFFEOUloRDlGd0p1Wmln?oc=5",
+      "source": "Inside Climate News",
+      "published": "2026-12-05T00:07:19+00:00",
+      "summary": "Negotiations Over Illinois Data Center Regulations Stall&nbsp;&nbsp;Inside Climate News",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Chip Kelly returning to Oregon as offensive coordinator - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVNlNlI1NUhiT3NfODN2TlJRNFVaaEFkc0swZmhUS3VTeFBQRFhpbTVVZm1leGpacXpYSko1WUlaaFpfaHR5ck90ZW5XSVl6WlR3SVhPZUtnSlNzQ0xOSnVhd0xTZVhZMVlsdFpOd3VXU21fZ0R5aWx0dG9IdVlYOEVqX0RJNE1RMGNqVG5xTGFrMlcyVDh1SWxHSjBjTzFwa0YxWjFhcE9EQV9Ea2pFci0zRQ?oc=5",
+      "source": "ESPN",
+      "published": "2026-12-05T00:06:00+00:00",
+      "summary": "Chip Kelly returning to Oregon as offensive coordinator&nbsp;&nbsp;ESPN",
+      "lang": "en"
+    },
+    {
+      "sector_id": "port_logistics",
+      "title": "Deep Sea Port Yeşilyurt Accelerates Vessel Handling on the Black Sea - HUB-4.COM",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQy1MMWdvYldFWW41cUVndVJrRzVVMnNyRzQ3LVY1OUluc1A1bmZ0VlRld09OYWVTREVTOVhmZk9SNDQ0NlJCN09TczlQNTRoTVU1ODZONGs3aHlHU3RWdEMyZkRySkgybm5BOGNLM21RTS1fRWpoWFh2eng3bUlZZzBjeDcxNml1UE1HMVVTUGswVTZBakE?oc=5",
+      "source": "HUB-4.COM",
+      "published": "2026-12-05T00:04:24+00:00",
+      "summary": "Deep Sea Port Yeşilyurt Accelerates Vessel Handling on the Black Sea&nbsp;&nbsp;HUB-4.COM",
+      "lang": "en"
+    },
+    {
+      "sector_id": "content",
+      "title": "明日 12/6（日）は愛媛FCホームゲーム vs FC琉球 - 愛媛FC公式サイト【EHIME FC OFFICIAL SITE】",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uZk5nWmR4d2laWjJaZmZNcGt0M1ZERTlYQ1poczlkNEJEZnhONnJjalc0THZoZ3lvR3ZFR24zb1NlT3dKc2VSNXVrOTUycnFHaTZEYQ?oc=5",
+      "source": "愛媛FC公式サイト【EHIME FC OFFICIAL SITE】",
+      "published": "2026-12-05T00:03:47+00:00",
+      "summary": "明日 12/6（日）は愛媛FCホームゲーム vs FC琉球&nbsp;&nbsp;愛媛FC公式サイト【EHIME FC OFFICIAL SITE】",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "shipbuilding",
+      "title": "今治造船・JMU・日本シップヤード、氷海航行に対応する4万重量トン型ばら積み運搬船の基本設計承認を取得 - フネコ - Funeco",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05Tk50d0RoUzVOZUtLeHhVSEhXa09Yc3lQdjBnekM1SmRWV2ZMX09WUnpRZ3pmTWZHZG45SjlVaFpqSWtuRktwMnd3?oc=5",
+      "source": "フネコ - Funeco",
+      "published": "2026-12-05T00:02:33+00:00",
+      "summary": "今治造船・JMU・日本シップヤード、氷海航行に対応する4万重量トン型ばら積み運搬船の基本設計承認を取得&nbsp;&nbsp;フネコ - Funeco",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "Ｈ３ロケット打ち上げ民間移管 来年の１１号機から、三菱重工に - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWNDc2QkdRWm5lY3FyM1VMeVJQMkxwaUdHd2o2NzZqT1NXTG0yWXBzSGZsLTduX2w4NVdkQ2JUbjNPWkp5U0lmcFRNdFA1MXFNMXdOQm05UEtQVUtnSURLOU9kT0d0a3B2eFRrYUxjNA?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-05T00:02:21+00:00",
+      "summary": "Ｈ３ロケット打ち上げ民間移管 来年の１１号機から、三菱重工に&nbsp;&nbsp;山陽新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "content",
+      "title": "アニメ輸出のはずがテーマパークにも出資…赤字540億円のクールジャパン機構、なぜ廃止が遅れた？ #エキスパートトピ - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaDBwTFhvX3hBMkxMSlQzdkFOOTRSOF9tV0VCNG5PMFl5X3NUUE8wdUJ4TlVJWnZ1c0FkcWR3Q3hnMjhQQXc2ekRacllOcFp5b1hNWlh6YW9DNm94YTBzbTNNMVpiY3JWbUJTT0FWS2Q3b1E4NTEtTDlaQ2lqblN1Qmk3ZkJoUmRs?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-05T00:01:32+00:00",
+      "summary": "アニメ輸出のはずがテーマパークにも出資…赤字540億円のクールジャパン機構、なぜ廃止が遅れた？ #エキスパートトピ&nbsp;&nbsp;Yahoo!ニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Chip Kelly returning to Oregon as offensive coordinator under Dan Lanning - FootballScoop.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWplSk9PeWs0aHdPMHlDenh2cFRITHhlUHUwY0FwMmdSbXJralphM1JBUTFUOWFGMkU2Y1k1V256WkFWTGRGcWltUDg4YkZNZ1lsLXkwaFZEN1BZeFNjOGhHd0xzcTFueU5BRGU1QlAxYkRoUVU0VExSSWsyNy1SNFlsWFZ5VExLcWJEUVBWdUh0ZUVjTVhRSEhKN3QyYVNlZjZrX0U0WTZEMkFPdXJKdUVLNk4?oc=5",
+      "source": "FootballScoop.com",
+      "published": "2026-12-04T23:58:54+00:00",
+      "summary": "Chip Kelly returning to Oregon as offensive coordinator under Dan Lanning&nbsp;&nbsp;FootballScoop.com",
+      "lang": "en"
+    },
+    {
+      "sector_id": "content",
+      "title": "Storytelling Through Video Game Development - Emerson College",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fTmtIUF9vVUV2ZVFjMG9PaGtOd3RrQzdiU2R6aEZBVEpfcDlIblhuWW16THlaLWhVc2Jhb3pXRUNKLWFEeGt2ZkN0VkVlOEtoY3AtazRzYTRMS2ctcks2UGNCXzdQdmdTZ3ZCS3ZKLTUxRmZIYUxEWg?oc=5",
+      "source": "Emerson College",
+      "published": "2026-12-04T23:51:29+00:00",
+      "summary": "Storytelling Through Video Game Development&nbsp;&nbsp;Emerson College",
+      "lang": "en"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "source": "MarketWatch (Top Stories)",
+      "published": "2026-12-04T23:38:00+00:00",
+      "summary": "Cheniere Energy and Roivant Sciences will join the S&amp;P 500 on Dec. 21.",
+      "lang": "en"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "Chinese satellite offers clues to Beijing’s space weapons ambitions - SpaceNews",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXlzTm10VnREN21iN0RlQXVSVWd2dm5qaDZQWmdFdEdtUlZCeGJQRWFCTFluZ2lVbGZkT01iamNXSlJBSnR2MFlDcE5KWEh0dzdJLWRobm1BeDVpX2FHQi11ZENKWkVEVExLSkFDTWJXS1B0ZmVQcjFWREQ0azJia2pJakdONlY5TU15TERFZzNhUUU?oc=5",
+      "source": "SpaceNews",
+      "published": "2026-12-04T23:31:02+00:00",
+      "summary": "Chinese satellite offers clues to Beijing’s space weapons ambitions&nbsp;&nbsp;SpaceNews",
+      "lang": "en"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "El Segundo-Based Medical Device Company to Pay $53M to Settle Kickback Claims - MyNewsLA.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMktNVW1mczN1bzV0ZGdBTWtUZ0FIcEtiX2FrUkhYNEdyNFBGZnZlbmV6VW90aVhTcmUwR2I1ZWYyUUxwWlB4bVdRQ1FINkNlN1h0NDRuSnRlTVpFcVNCQk1HQkwyOVdzVlhab0R4Y0RuSzNuVHpPTXdNWmg2Zzlsb3I0MXhlYUZ6N0I0NVdXMTVnNjVCUjVXMHVSUkRpUTZD?oc=5",
+      "source": "MyNewsLA.com",
+      "published": "2026-12-04T23:31:00+00:00",
+      "summary": "El Segundo-Based Medical Device Company to Pay $53M to Settle Kickback Claims&nbsp;&nbsp;MyNewsLA.com",
+      "lang": "en"
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "title": "太平洋島嶼地域のパートナーと「共に、強く豊かに」：日本の防災技術でトンガの防災インフラを強化（トンガに対する無償資金協力：ヌクアロファ堤防改善に関する書簡の署名・交換） - Ministry of Foreign Affairs of Japan",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pdGtiNGZuUDZnc292ZnA3Sk45eVd4NkR3X21Hd0dncWs1dW9mY1REYXJvRlhEQlNEMlNMWjEtMDRleVc1a283UWYxbVQtTW95WmhhWWVLeXNiQjg4SE5qemVOWUpOdTVwMjFvVjJxOVBBbVpabTNZ?oc=5",
+      "source": "Ministry of Foreign Affairs of Japan",
+      "published": "2026-12-04T23:28:24+00:00",
+      "summary": "太平洋島嶼地域のパートナーと「共に、強く豊かに」：日本の防災技術でトンガの防災インフラを強化（トンガに対する無償資金協力：ヌクアロファ堤防改善に関する書簡の署名・交換）&nbsp;&nbsp;Ministry of Foreign Affairs of Japan",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "Nonprofit, medical device company provide holiday gifts to children waiting for organ transplants in Waltham - WHDH",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbTF3dG1RRFNKLVYxWTFNSlNzV0NFVlhJT05LSkdoS2V1RGc1bjJva25fc0tJVXdkaE9EQ2pIZkg1WWFVdWxKZ3pCM2pSYVBTUVpTMnd3RlBxdUxsQUhTU3lkbFd6dkFUUlY1TWNyVVAwR1kwRDJEck5PWEJScVBNcjJNZDBuS21DWnZwZV9kVWZHS3U5cld0cG9QT0stcDYzRG4yUDNRQ2ljcU0tdnpLWnpQYzFhREdCanZkREVPSUJYTzhlVkUtRDln?oc=5",
+      "source": "WHDH",
+      "published": "2026-12-04T23:20:02+00:00",
+      "summary": "Nonprofit, medical device company provide holiday gifts to children waiting for organ transplants in Waltham&nbsp;&nbsp;WHDH",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "SK Hynix drops plans for $45 billion chip factory in New York - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-04T23:18:50+00:00",
+      "summary": "SK Hynix drops plans for $45 billion chip factory in New York&nbsp;&nbsp;Reuters",
+      "lang": "en"
+    },
+    {
+      "sector_id": "defense",
+      "title": "Back office companies benefit from the ramp-up of France's defense industry - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb0NiTDBzM0YwOTdUNjhOeEE0Z3dUTzhEbDJUZzR2QzBTTE9KazQ2V2JPam1HaF9FbDlxMkZpdmd5TkJBaF9QV1dUMng5dUltN0R4UlNaTWNQWUhLQ09ONUlGaFZLeC0wTVF1N1J1ZU9WTm1wYlJfRWJDemIzdFU3YTdfQlZtajZCNUdMMGRmb0tpY21TcFRYM2Z1R1g1Nml5Zk1GMWFQMmRJV2FHaEN1d1Q2aGJpclh6Ujlqc0NDVkFZNDVEWV8wOVlOMURyMTBNZFAydjh0Smwtdkpj?oc=5",
+      "source": "Le Monde.fr",
+      "published": "2026-12-04T23:15:49+00:00",
+      "summary": "Back office companies benefit from the ramp-up of France's defense industry&nbsp;&nbsp;Le Monde.fr",
+      "lang": "en"
+    },
+    {
+      "sector_id": "defense",
+      "title": "北朝鮮に高速無人機技術共有か ロシア、ゼレンスキー氏が見解 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYNEM0d3dFQnZwcExRSGdrVkcwd29yYzdPMzgtcEF3TFZ1cG1mM29zX2xkSWM3V2pkU1Z4QUlSbjlzSENfa1RPc2J2N3N3TUFObVpycXlIVlpCQ3c?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-04T23:15:00+00:00",
+      "summary": "北朝鮮に高速無人機技術共有か ロシア、ゼレンスキー氏が見解&nbsp;&nbsp;山陽新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "source": "MarketWatch (Top Stories)",
+      "published": "2026-12-04T23:08:00+00:00",
+      "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "source": "MarketWatch (Top Stories)",
+      "published": "2026-12-04T23:07:00+00:00",
+      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "lang": "en"
+    },
+    {
+      "sector_id": "port_logistics",
+      "title": "【日本】国交省、港湾技術行動計画。2030年度までにCNP形成やAIターミナル実現、再エネ強化も | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs - Sustainable Japan",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4V2EwOThGV1ZEbktMelhCZi1pWG9vTnRVd1ZHd3NuMy1Vb2RibTVHQ3ZWbUFoZktCSEJZMVZFR1p1UlRNM29uZVdnSHFfcVBkbzJHRXdud0NWa2VmMkRrbmQ4LW5EVWZfVmhwa0lsWdIBdEFVX3lxTE1IOFYxN0EzSE96SkNNMG9Ic19nUGxwUXVVVF9OSElZbDVyTnUwdlNhRFMyc3NKNWRCS3dyeDhhZmV3cTNxUEx2N3J0RlZzY25CX0dUMHRJZ0dfc2M4aVNDaG04dHdYdzZVY0VRTTNOU2Z1ZVBw?oc=5",
+      "source": "Sustainable Japan",
+      "published": "2026-12-04T23:00:50+00:00",
+      "summary": "【日本】国交省、港湾技術行動計画。2030年度までにCNP形成やAIターミナル実現、再エネ強化も | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs&nbsp;&nbsp;Sustainable Japan",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "ピクテ･バイオ医薬品ファンド(毎月決算型)為替ヘッジなしコース【4231104A】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ickY0ZkxKaHd3VG9lSjZxTWdWZEZnYnNUTHRlcTlzVlYxWE9pLWh4dzdsOGM0MHV0TktFXzVrWlZyWjhnR1BFQVFWd0hxd2hJV3hBUg?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T23:00:37+00:00",
+      "summary": "ピクテ･バイオ医薬品ファンド(毎月決算型)為替ヘッジなしコース【4231104A】：基準価格・投資信託情報&nbsp;&nbsp;Yahoo!ファイナンス",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "materials",
+      "title": "American Salars Joins Critical Minerals Institute - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZjByaDFYNXNwczlrd28xRGY5T2dvSEdKZ01tNThwUlBOdVVmNlNyNzdPUmN2NWEzZUpoX3M5b3puYWhBbHUyWjhJdjU3eFBjbzJNbEhVcUt2S0dSeEZwYnluX21VdFNaLWJoRU1EY0Z6RDBQb0lseWlLZEZlY3F6M2p0dVFMbkE3SjI3STVmTzlybThuaFgzdWI0bWNUSy1XTDF2NVJOSXhjelZyTWxKTmNDSFRNLWdhQXVORFB2aDJiZ1E?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-04T23:00:12+00:00",
+      "summary": "American Salars Joins Critical Minerals Institute&nbsp;&nbsp;TradingView",
+      "lang": "en"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "AI時代の6Gは「下り最速」で勝てるのか 上り回線への転換：『ビジネス2.0』の視点 - オルタナティブ・ブログ",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rMUVqYWQ3dlNUNkdaMERmX0hBczZ4ZzJ2dTRSWUVQQ1hadGFnWVI0LVF1b1J1Q1VHU0NEWWh1LVE1ek5WYWxkRk9SU2xTMjhnOTgtZXRCb0tKdDdBNnlfRlJ1QTY5THFXUkE?oc=5",
+      "source": "オルタナティブ・ブログ",
+      "published": "2026-12-04T22:58:23+00:00",
+      "summary": "AI時代の6Gは「下り最速」で勝てるのか 上り回線への転換：『ビジネス2.0』の視点&nbsp;&nbsp;オルタナティブ・ブログ",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 - 科学技術振興機構（JST）",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeHFZV1pUdWRJODVDcG5zUFJGSGZ0eUNQQXE4cVpoLXc4WVFxM3hCWWNhRlZLVDBIcC1BeFFkWjhtOV9jQlUzdVZLb1I3eHJBbHhzQ0MzR1I5ek9LLWZIX1pJaDY?oc=5",
+      "source": "科学技術振興機構（JST）",
+      "published": "2026-12-04T22:58:21+00:00",
+      "summary": "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加&nbsp;&nbsp;科学技術振興機構（JST）",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "UIC hosts its first quantum computing hackathon - UIC today",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UNGVBWXktYVd1M0xmWWkxOHdxSlhwZ25iX0VWYWtnbWhJUm1uZ1ktRTZ4cW9NNWRjR0JrUC1nMHZrSFlvNlZRR2hfWFJsSE1qOHJDMXJsb012WW9EdXl3ckMwaTVpLTgzQnQtTlhiS29ZOU9vQUFLeWdR?oc=5",
+      "source": "UIC today",
+      "published": "2026-12-04T22:50:43+00:00",
+      "summary": "UIC hosts its first quantum computing hackathon&nbsp;&nbsp;UIC today",
+      "lang": "en"
+    },
+    {
+      "sector_id": "energy_gx",
+      "title": "AIによる水素サプライチェーン業界ビジネスレポートサイトを運用しています｜野口真一 - mbp-japan.com",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YR2N3Qk5wTlhfS29uaWMxRmZCLVNEWkJVazFpLUdtUlhKcE4zb3pFZExLb3I4M2xpdHdZQW9KdzRmd2syYk5ETUZHaVA3bmZLVG9HTHdkR1MxVm5GQ1I4VG1IeE9FMWd3?oc=5",
+      "source": "mbp-japan.com",
+      "published": "2026-12-04T22:50:42+00:00",
+      "summary": "AIによる水素サプライチェーン業界ビジネスレポートサイトを運用しています｜野口真一&nbsp;&nbsp;mbp-japan.com",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "What’s real about the grid’s cybersecurity risks? - Latitude Media",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPekVhMjhQOTVUMWlDSElKSGVXRW9oaThTT3ZOS3pMeVRHVHUzaTZhQ2RDWHlOWmJTLTNVYko5dWlVYi1WczBiWUJta0RzMjRrUTJaY09qTGRSVzkyVWQ0b3pqdG5vVWFsN0NGMV9FZ1ZHa050N0NhY0NxTGRjS0dLV0p5SVFRbTYzcGc?oc=5",
+      "source": "Latitude Media",
+      "published": "2026-12-04T22:48:54+00:00",
+      "summary": "What’s real about the grid’s cybersecurity risks?&nbsp;&nbsp;Latitude Media",
+      "lang": "en"
+    },
+    {
+      "sector_id": "materials",
+      "title": "富士電機社員２人が中国で拘束 レアアース規制関連か、密輸容疑 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTdWU3RPb2J3Q3hmbWVqR0o2SlR6YTRJX3pNRk51X21rV0ZNZ2tQbGlIWUZJZDNjaVNZclpsMDBRNFVwemZRVU9fNzBHRC1iSmtLMVhKNkpvTVNveW1icUR4ejJTUHgtWTl4cnhhSFZNZTVNWEhyaFBickFuUHpXcmJn?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-04T22:34:13+00:00",
+      "summary": "富士電機社員２人が中国で拘束 レアアース規制関連か、密輸容疑&nbsp;&nbsp;山陽新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "5G Home Internet Can Replace Cable for Less – Test It Before You Cancel - Money Crashers",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wOThDNERQVGthb2tuN0k1OEFDX2t0ZFdQMXJQcGtXVWFWcmcxUlhYMXBQNGJoWnpGR2ZnTlNQNXk3cVJOdDVBZC1ndU9seWpHZkE1YXVyQ1BBLXJXZkE2ZkNvY2pPLXQ2c0hzZV9R?oc=5",
+      "source": "Money Crashers",
+      "published": "2026-12-04T22:30:00+00:00",
+      "summary": "5G Home Internet Can Replace Cable for Less – Test It Before You Cancel&nbsp;&nbsp;Money Crashers",
+      "lang": "en"
+    },
+    {
+      "sector_id": "port_logistics",
+      "title": "【山形県議会】特定利用空港・港湾指定に関する代表質問への知事答弁が報道されました。 - 選挙ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83VG8tNmVORDZPLVhmT1hLUGhhZnBleW5HbzVhTDB6N2tlMFkyX0sxLXJucGx6TE1PUWk3b3o1SGlPcVF5enpmNzhOR0w4c3dScVZpaE1PYWJRSmpRRXc?oc=5",
+      "source": "選挙ドットコム",
+      "published": "2026-12-04T22:13:26+00:00",
+      "summary": "【山形県議会】特定利用空港・港湾指定に関する代表質問への知事答弁が報道されました。&nbsp;&nbsp;選挙ドットコム",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report - TWZ",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYjF4cWwxZmdkMXZvSmhvX0ltVVpQbGdVbTdoN3VIM1pyOHZrMHZ2dDlGWmUxOFNwTVJsSElqSTVkQ1cySTBLV3J1VTdiVXA0c0lHdkNhbENyd0pDdzk1VHFXZU5qZVdNSTVRWnJTYTZPQlZyZ2tVOVREbW1WMXF5TUR6ckhzeEE2alhRYkNBdEtyMmdjSHI4SEI4aDhwNkxUVHM0dGVzU3g?oc=5",
+      "source": "TWZ",
+      "published": "2026-12-04T22:07:30+00:00",
+      "summary": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report&nbsp;&nbsp;TWZ",
+      "lang": "en"
+    },
+    {
+      "sector_id": "fusion",
+      "title": "自民党 フュージョンエネルギーPTの皆様に「Helix HARUKA」建設現場を視察いただきました - Helical Fusion",
+      "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOSHpHWlQ5T0hZOXFLemM0Y1lhRk5HRjVfeHpuLVpUYV9NMTdySUh3TGl2dl9tT1haRGJrcVRuUnJQTUhldDNwQURBdWZrMjJsY25JY0h6eUNhc1pJMlFwTnBuZTE0THg2QkR2dlRDNll1QTlZRjV6TGFTejJ3MWZESEc1QXNMeWZZRENJc2xRZHBobW9qQWx0VmxiR1NsWFlXY0pWelVnTXhkUXdXNnpiekt4WFotQjVzX1JIQnppbjBZbU1BOEFGUE5vUWlyczhfUnltcURxSkdJWWZmY0xEc1EyYnFHc05ibG5zcndRWlhydldiNDQ0NFp1aTJmWldfaHhsNXlwVlFFS2NySEpIeEd5YkFMblk3X2JnXzFPSzNKNEFFaTF1T1hLUnp6MDZJeGh0cU9fOG9oN0laenhQaWMyb2NwSUJhTk1fX1FxVnpmYVItVFllbEtGbE8ySkJXSG1XZ3Fac0dJY3B3X3BUZXplcHZxWkl1R29rcEJGLVBQZmNPdjkzTG9wUE1SbVZBOHg0SFdCenFSTTRIVDVkaG51cUhFek1WRjZubDcyYmlka3NIenUtd0MxSndzVDVJVzBBbGRScWg4NFpRLTN5RjVyYXppbzN1OU96WDlkMTJkTkJSa1hOSkhwLWJ3MHpmeW1KN1gtNmg2UQ?oc=5",
+      "source": "Helical Fusion",
+      "published": "2026-12-04T22:00:17+00:00",
+      "summary": "自民党 フュージョンエネルギーPTの皆様に「Helix HARUKA」建設現場を視察いただきました&nbsp;&nbsp;Helical Fusion",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "大阪メトロとドコモ、自動運転レベル4へ向け路線バスで通信実証へ - 自動運転ラボ",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOWEpvU2NQaDBRZDYteERTVTFDWkFaSi03WHJyT0JXb1poUjgxSjdBOEZUZGJNTFN2WTI2STJCVUZxQjFhd3NOUA?oc=5",
+      "source": "自動運転ラボ",
+      "published": "2026-12-04T22:00:08+00:00",
+      "summary": "大阪メトロとドコモ、自動運転レベル4へ向け路線バスで通信実証へ&nbsp;&nbsp;自動運転ラボ",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "shipbuilding",
+      "title": "名村造船所、伊万里市浦ノ崎地区に新ドック検討 LNG運搬船用、2027年から用地整備 | 行政・社会 | 佐賀県のニュース - 佐賀新聞",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aRnBLUHJrSVBfbWU5NVh6Yl9GZkZwTTNoRUZrc0pnT0RkUDNmejhYSWhRZ3FRUVFzMWlLY0R3Q0JEZnpmNEM0V2VhdW90Rnh4czBqS25n?oc=5",
+      "source": "佐賀新聞",
+      "published": "2026-12-04T22:00:00+00:00",
+      "summary": "名村造船所、伊万里市浦ノ崎地区に新ドック検討 LNG運搬船用、2027年から用地整備 | 行政・社会 | 佐賀県のニュース&nbsp;&nbsp;佐賀新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "materials",
+      "title": "中国のレアアース支配を崩せるか？ 世界が注目する鉱物「モナザイト」の可能性と脱中国を阻む「大きな壁」 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14a0s3SmRySHpjUHBPZHpvLUtkSHo0alcwTzk5aDlyUmVyRDk5a0UzblljUUhyZXEyeGxLVW8wcGtGdG1QN2p2RDNPaGNVZVROYjd4bkJrQ241X3hxWHVLWHJrWTNncEFTMjM5TmdUbnJuZW1xelJPcGEtZTVPaUE?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-04T21:50:06+00:00",
+      "summary": "中国のレアアース支配を崩せるか？ 世界が注目する鉱物「モナザイト」の可能性と脱中国を阻む「大きな壁」&nbsp;&nbsp;Yahoo!ニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "defense",
+      "title": "尹前大統領「平壌無人機」控訴審で懲役２３年…「北朝鮮の挑発を誘おうとしたもの」（ハンギョレ新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZjZqUFpBRnJGSG5oVDRUbjhjT1c4RHAyT2ZHZThfaWQ4TlNoSnp2WmNXbzhmWFFYNjR0Q290N2tSbWtySFpwTnBQek5YZ2Iwd3dEb1I0VWc4T1U4RG9zbHJia01pY1pWSG1WM3diTXRzZlVTVVU4dHYwTjFlVzg?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-04T21:49:47+00:00",
+      "summary": "尹前大統領「平壌無人機」控訴審で懲役２３年…「北朝鮮の挑発を誘おうとしたもの」（ハンギョレ新聞）&nbsp;&nbsp;Yahoo!ニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "Body found at Crotty Park in Satellite Beach - Florida Today",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUlY2LV9hVmZKRHF3X2VUZHUzUW9XcHNXeE94T29BVGUzRGZRTVhUVHNBSGxpYUNGTk56dFpqY3dWNkNHSDVfNjZKTTZKam5OeW5DbVB0UHItQmtZQk1ZRGRHTHhGcTNqWkY4ejhMM0d4dzBacHoxVFVvbjlka0lFSWxUOXdrdlV1eHRwNzk4VnNhOGd1MWlja3djcGlKU29FVVZUOEhUWS1uZlF4eC1rcGdZTlFULTgyd1VfOHREZ1FsNDkydXc?oc=5",
+      "source": "Florida Today",
+      "published": "2026-12-04T21:44:00+00:00",
+      "summary": "Body found at Crotty Park in Satellite Beach&nbsp;&nbsp;Florida Today",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86664",
+      "source": "NHK News (Business)",
+      "published": "2026-12-04T21:42:00+00:00",
+      "summary": "4日のニューヨーク株式市場では、半導体をはじめAI関連の銘柄に売り注文が広がり、ハイテク株の比率が高いナスダックの株価指数は前日から580ポイントあまり、率にして2.3％を超える大幅な下落となりました…",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "SpaceX to launch 32 European satellites from California this weekend - Ventura County Star",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaDd0bXBhOGIwb19weVNkcWpoRnplVXFDS0Z4eTIxVWxPcVpDOHp0bmRRZUQtTmRLNXFVY3ZzZUQzdXYyMTc4RG1SQ3B5WGVRcWs0RFNBOUNVcFoyRl8wc1MwbXljeWlSSUxKQ0duaVlOOU9xdGxoaDZYUnZpNG83RXh5WVVXMGVHWmFJVXZYeGNLeXlZYUFMMV9KRENrcFZQTUFXYkU0cndXcUxNZ2pfRTVYeXhUUEJYRHFqWnhvdGd2NDlqUVNsZnBtZks3SnVv?oc=5",
+      "source": "Ventura County Star",
+      "published": "2026-12-04T21:32:00+00:00",
+      "summary": "SpaceX to launch 32 European satellites from California this weekend&nbsp;&nbsp;Ventura County Star",
+      "lang": "en"
+    },
+    {
+      "sector_id": "materials",
+      "title": "Watch US to Allow Chinese Critical Minerals Despite Trump Ban - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONU56UUtzOGV5aWxNZzctOTg1SUlIRDFHUFpHODRzdmJtckJQeHRlZFNGTTI4YjcxY2hSQmVMSFVHbVB0ZWZtMFN2NDE0dHJ2WHB1eWlucG5XV1Iyb3FiaFo1THQ3bmROeExsckMwdkpCa2NOcFNnY3IzakxwYThST3M2UWphMEQ1ZVdtYk53SWYxTkFfRlhodlpEa3k1QnZ6S0g4cFh0LTJzTUROUGMw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-04T21:30:33+00:00",
+      "summary": "Watch US to Allow Chinese Critical Minerals Despite Trump Ban&nbsp;&nbsp;Bloomberg.com",
+      "lang": "en"
+    },
+    {
+      "sector_id": "materials",
+      "title": "USA Rare Earth (USAR) Faces A Fresh Valuation Test Following Pentagon Mineral Waivers - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkhrRXRoY01KSmJXZkdVWmt3NGt0UFY1d2RBWmVqOENKUEl4UkxKZnljU0c5UGVTTzhCOHRLQkxQZDZESGpVYjlaMzNrRUtYcjdDSFEwQVMxYkduUHJhbmx0WFZoSkh4aFgzLTBSTGpKN2dOT2ZDVWY5Q2c5VmFNY2dNNkwwa2FycWs0ZkQ0U1pNUy1O?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T21:11:29+00:00",
+      "summary": "USA Rare Earth (USAR) Faces A Fresh Valuation Test Following Pentagon Mineral Waivers&nbsp;&nbsp;Yahoo Finance",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-04T21:06:07+00:00",
+      "summary": "Trump Visits TSMC Chip-Making Plant in Phoenix&nbsp;&nbsp;The New York Times",
+      "lang": "en"
+    },
+    {
+      "sector_id": "fusion",
+      "title": "総事業費1兆円、発電実証はわずか10秒…日本の核融合が直面する巨大な壁 - ビジネスジャーナル",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdEdwYjNJUlNmUTZtdllZNnlXQ3NzTGd4NC1lbkp1RWNpdlk1bWI5Sl9wY2EyemVpVWxYaGd2NlF2UjU0SWN4ekhaeTUwX0RQQWtGQjVkUV8xXzQ?oc=5",
+      "source": "ビジネスジャーナル",
+      "published": "2026-12-04T21:00:33+00:00",
+      "summary": "総事業費1兆円、発電実証はわずか10秒…日本の核融合が直面する巨大な壁&nbsp;&nbsp;ビジネスジャーナル",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "biotech",
+      "title": "【新研究】新生児の命を奪う「見えない感染症」に終止符？全10血清型を網羅する合成生物学ワクチン - NewsPicks",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMMkFQZlZFcDVtTFVXU3hhNHJ4UDVHclU2dDg0YzlhZHRqZUxLZ1dDUTJ5R3VOSlFsU2VObTluTWFJNkJ3cndYbDhXakxHWkpmOWhZem50WjREX0Z2a2hRZUZ3?oc=5",
+      "source": "NewsPicks",
+      "published": "2026-12-04T21:00:25+00:00",
+      "summary": "【新研究】新生児の命を奪う「見えない感染症」に終止符？全10血清型を網羅する合成生物学ワクチン&nbsp;&nbsp;NewsPicks",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "日韓経済、半導体が強めた結びつき AIブーム反転したらどうなる？ - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjVjlrUGxHWTRpbHZWN2pMLVR3S0hhTWkyM1lNZVBteVZ4aWZnamRsY3F3dF9jSlhmWVQzdm9obEJvNXMxWl93WjlEWkNMVnA2cnhLRjBsbFk4cExuRjNPRVJQbFRHcWs?oc=5",
+      "source": "朝日新聞",
+      "published": "2026-12-04T21:00:00+00:00",
+      "summary": "日韓経済、半導体が強めた結びつき AIブーム反転したらどうなる？&nbsp;&nbsp;朝日新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "defense",
+      "title": "AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来 [高市政権の安保見直し][安全保障関連3文書] - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZVQ4eGJUeTBiZnM1eUhHT3NzNVc0akhwRXZfWU1KSk83SUlab3IzSVAxc1JscmVZaUlJY25yYXhnR1M2dENkb0xVTVpuWGx0ZUpsb3hLVlJWa3k3OTdCNVV6YnhIRkk?oc=5",
+      "source": "朝日新聞",
+      "published": "2026-12-04T21:00:00+00:00",
+      "summary": "AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来 [高市政権の安保見直し][安全保障関連3文書]&nbsp;&nbsp;朝日新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "Axios AI+SF Summit: Tech leaders confront growing cybersecurity gaps - Axios",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbE92Um5FVkdiWlB5Nk9RT3ZqdVhLeUtnanZwOWR3RHRPeEl2VUhmekRfOXJhWWlEYnV4djVxWXhBUDAxLUdYUU9VbHBxQ2pKZktKSXlUaXpSc00wSzdtdENXcEw1NnNRWWNUODBJWGt0aHlvaW5ZWmNvTm1CUE1BSFRkYXRQN0R6cG9ZV2hENWZYR2VQNVJfb2tSQUllNDU5?oc=5",
+      "source": "Axios",
+      "published": "2026-12-04T20:38:38+00:00",
+      "summary": "Axios AI+SF Summit: Tech leaders confront growing cybersecurity gaps&nbsp;&nbsp;Axios",
+      "lang": "en"
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "title": "滋賀県甲良町に「防災道の駅」が完成 大規模災害時に救援拠点となる設備とは - 京都新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96N1lNMWIzRldSSTNYYU8tcEFreVFzTFpGLVZySW52YVdDRV9tTEgzaVplRkN3N0tGRTNFdUFWZnBUQ0dDTlU3clN0RzRuWHR6enY2MkdzVmM?oc=5",
+      "source": "京都新聞デジタル",
+      "published": "2026-12-04T20:30:00+00:00",
+      "summary": "滋賀県甲良町に「防災道の駅」が完成 大規模災害時に救援拠点となる設備とは&nbsp;&nbsp;京都新聞デジタル",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "materials",
+      "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City - news - Mongabay",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVFpGWUpESUlTdTlaQm9INkFQZGpDWmVjY1VUZERMWDhVUGdrUmtRVTFBSHdSdXhpbWw4X3NDRFRsc1BjRU9jU0ZrakJtNGZWZHdxSnhaWGE4b2VHdWFCTzJGOGctVXoxMkFONUF3ZjBqYTdhUXdkRFc2a3RvMFBMdWJ5SFluZUNjWjhpdjlEbTTSAZYBQVVfeXFMT2FxRlJZMGFtWFpWVDhVSXhsSEdxdnUxeVlZTHlLMVE0U1lWc2ZHR3VEck9LM05iZUNjSUVIS2RsVV9FT0R1UHBJVDk4YVZVeTlueW9FbUFGZnlua09RNV80cEt4QWJVemtsbnpRWHFDZHBHOVotVUFtNFJfamd0OVdZeDVhaktGLWlvdVh0Rm94OXlRYkF3?oc=5",
+      "source": "news - Mongabay",
+      "published": "2026-12-04T20:21:30+00:00",
+      "summary": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City&nbsp;&nbsp;news - Mongabay",
+      "lang": "en"
+    },
+    {
+      "sector_id": "energy_gx",
+      "title": "Scottish fishermen urge immediate halt to offshore wind consents after latest North Sea nod - Baird Maritime",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQTlKUktGS0ZoR2tHU21aS3dkMG5mMXFaTHhPYmw5T3BNdURZa29GZ1ZQTk96VW5OSnZiXzNtWlpVdHhsa3NTWnNIOHNYQjduZzI0ZzB6RDJGanRucjZJM3d0eExOUkZfUEdJQTZucklvQjdyOXl0U3QweWJENzdfYUQ3N2RHSHZqZktkNElfV1RrWmdQQWdBM2NwemFOdWPSAawBQVVfeXFMTTQ0cGlOSkpmNXo0V2c5aklaX1l2ckFqWi1OY3lBci1OekF2MEVJbVZxX3V5S1RHcnRnSWZGY20xdTY1Z3M0U2Zub3F3R25VbWxGU1ZuZG51SUk3eUtiNE5XakZBNWdGQmlQdnZRV0dFNUYzZGp2UXA3Zm5laWV0a1dzOUJTLUt3MXdQRGNZMHFTTkJ2SVhFOUpVMDloNjBkblF2Zm1MX05IN3FHQw?oc=5",
+      "source": "Baird Maritime",
+      "published": "2026-12-04T20:14:40+00:00",
+      "summary": "Scottish fishermen urge immediate halt to offshore wind consents after latest North Sea nod&nbsp;&nbsp;Baird Maritime",
+      "lang": "en"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEFXdzF0ckdMVmFxc0E1LVM4cEJZMUV0QjlyNEotQm9jSzIwMGI4VVFIV1dRNzZLUWNDa1Z2dnp1MTV2N0VDb1VWNjg3OFcxdHFFODBYRW5nRVc1NWY0SExucUppMmxOcGhsMWpQRTN3V2R2czVSNUxqSUxEZGJtYUFfbW51R0x5N1FIRnI1Zm9mV1JuWjV3WkpmVDVvYk52NEQ3ZUZNVGNyaE1KUHfSAbMBQVVfeXFMT3FWMDA1ZV9rc1dXcEtkaS1iS2IyZkRmNUIyQV9PdXZLNmNqazRqVkktZWpuOW9ENHcxcTRWR0VSU2dLZVUxd0oyeUdvbXUyOHZtS19ObXg3UTlsamZ3TE9qR1NNek5UOUlUTlpyUFQzY210eFIyTGFLb1g5YTVUeU1KSTZwc3BaOThYWWxMQ0FXV1ZmY1pReG5IT2NVMW54ZndOcmhuTmhJdnAtbzJib2lVMnc?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-04T20:13:03+00:00",
+      "summary": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer&nbsp;&nbsp;CNBC",
+      "lang": "en"
+    },
+    {
+      "sector_id": "defense",
+      "title": "Dutch defense industry set to more than double in size by 2035, ING says - NL Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMEF4V19ja00zNWZIczhqcWt1RjQ0UEFOQ2JMLUdVcndnZnFja3BNSmlmVU9ueFV0N3pUaXNUMzlsdmYtVGJ4TXdlOVgxM0hmNzl0N3FXTklPMUNVT1pVTjJzOFBIaTJ1RVpWZGd3Y1BZc2FkUHQzUjFPMFhPZXU5RTk1S2dSbzVfN1E?oc=5",
+      "source": "NL Times",
+      "published": "2026-12-04T20:10:00+00:00",
+      "summary": "Dutch defense industry set to more than double in size by 2035, ING says&nbsp;&nbsp;NL Times",
+      "lang": "en"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "Gilead expands $1.3B deal with Genesis - Drug Discovery News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd0xPM3dXRUZEWWlCakFTbnk4aXNHNWJkZUlYMmdZa09TU0F4N19OSkYtN09weXJsMm4xclRkUzlSaWsyXzJsblpvWjhoZXNTSl9BWU1zdW1ONnp4SzVGTE9uUi1Cb0xkMEVkWXd6dlBqd0R5aFBfelg0UGpGQ2FVaEFXWQ?oc=5",
+      "source": "Drug Discovery News",
+      "published": "2026-12-04T20:09:28+00:00",
+      "summary": "Gilead expands $1.3B deal with Genesis&nbsp;&nbsp;Drug Discovery News",
+      "lang": "en"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "災害対応蓄電池を寄贈 下関市に KOBテック 医療機器に使用 ／山口 - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0SDJKRTYwcEVDWUVlSW9XdkVUQ1RZaEt1VVhldUp4VUNBeTd4am5BNVB2djdqbHNlMjJPczIzVW1xazQyTDhtcTF6SG1ELXhfa0VGVEcwUUhRZkVxRlI4TWxzc2xCNWx3?oc=5",
+      "source": "毎日新聞",
+      "published": "2026-12-04T20:00:22+00:00",
+      "summary": "災害対応蓄電池を寄贈 下関市に KOBテック 医療機器に使用 ／山口&nbsp;&nbsp;毎日新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "石川沖に海底ケーブル 日本海側、デジタル強靱化 陸上災害時に代替 対象府県に陸揚げ局 ｜社会｜石川のニュース - 北國新聞",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DZ0tuek8xTzc2YzBCUHc3djMyQlZ5Zk5nNUlUMkl5Zi1vb1ZMdzI2TmFxOHBBZm1ENmJycXBXQWFsZlByOVFkdm9QaVBiaXB2a2lubkNVZw?oc=5",
+      "source": "北國新聞",
+      "published": "2026-12-04T20:00:00+00:00",
+      "summary": "石川沖に海底ケーブル 日本海側、デジタル強靱化 陸上災害時に代替 対象府県に陸揚げ局 ｜社会｜石川のニュース&nbsp;&nbsp;北國新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "石川沖に海底ケーブル 日本海側、デジタル強靱化 陸上災害時に代替 対象府県に陸揚げ局 - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96YlpnMTAtTkhLNUJIbUVjRDJFUG1lSUFLOUxMZWhYOEVJdGZyNG5JOUZtNWd6VkxZZTVrT3VCRXJFUnk4NDRJbGl4WQ?oc=5",
+      "source": "47NEWS",
+      "published": "2026-12-04T20:00:00+00:00",
+      "summary": "石川沖に海底ケーブル 日本海側、デジタル強靱化 陸上災害時に代替 対象府県に陸揚げ局&nbsp;&nbsp;47NEWS",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "materials",
+      "title": "EPAの機能強化、重要鉱物の共同調達・融通を 経団連が提言へ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkMEZfeEZzcmViOU5DUEhFR01SYnNuWlhkNEI4ZlN0VlZGWFVUcF9VVnJoVU9YYTNKNlE2aFNiM0pMU2R6b3M2VTZPTm5FN2lRVDgwUFYzV1VtaHhTdnlIcHg2d0o0dHg3UGNjNQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-04T20:00:00+00:00",
+      "summary": "EPAの機能強化、重要鉱物の共同調達・融通を 経団連が提言へ&nbsp;&nbsp;日本経済新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "foodtech",
+      "title": "農業活性化事例に沖縄セルラー 農水省選定 植物工場を評価 - 琉球新報デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfUEEtRkQycVE0RTdQMG9HVmswdEU5R2FPVDd5aG9CUjJHQVgzZ3ViamY3dElBZnl4QXFpZVNJeEstNFkyMTE0Ti1WYXJMTjRFZ2lsc0R6WFZPbmdCb1hvR1BR?oc=5",
+      "source": "琉球新報デジタル",
+      "published": "2026-12-04T20:00:00+00:00",
+      "summary": "農業活性化事例に沖縄セルラー 農水省選定 植物工場を評価&nbsp;&nbsp;琉球新報デジタル",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "shipbuilding",
+      "title": "Tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base - Atlantic Council",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1pDN1A1OHpucmRVVkZPUkg2YUk5bzdCT1gtcmlSWHRBUmJfYmJuYnhMdjBRRUU2eTItNUwyLWlkNFZuYWR2YkxsNGFXZ1R6SmtyVzZybkFJWlVhUXFDVy1mNXpGUEJPRUs0TVp3c1UzOVp0NHVTU2VmQjZQbjBycDFrT2NMdXNEeTMxMkhHb01KQTlCbDJLRW40UnNTMEJkLUZtRHYtTUY0YWJyOWYwNGRKa3BNZlU?oc=5",
+      "source": "Atlantic Council",
+      "published": "2026-12-04T19:56:48+00:00",
+      "summary": "Tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base&nbsp;&nbsp;Atlantic Council",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "Post-quantum encryption upgrades could fall to cloud AI agents - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUwyUktfMDFqUnQ4X3pSYzNua3lXdFdNR1lrbDhsbmlGNWhYamlvcXpnYWRpRDZ1TENJTDJrY0t0MEsySXFONDY2OXBralZvaG5nZVZzMUJfenluR2ZXUk1PaHBVdnVnQWk4TXVJa3BITkpnd29YbHk1NFYwNDFoWnBTWGZDR2hjTUpxa0tsM0p5Z1pjeFhHUElOanRaX0lnbnlTdHdCR1NYMjlC?oc=5",
+      "source": "SiliconANGLE",
+      "published": "2026-12-04T19:41:00+00:00",
+      "summary": "Post-quantum encryption upgrades could fall to cloud AI agents&nbsp;&nbsp;SiliconANGLE",
+      "lang": "en"
+    },
+    {
+      "sector_id": "shipbuilding",
+      "title": "One industry is showing new strength as US manufacturing fights to rebound - Lehighvalleylive.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUVRwMXcyQVZMU1RYelp2V1o3ZjkxWUVzb0ZyenRXRVB1OTZrSnhlWl8tanZ1bnY2NGVqZTJOcHFyQndnSGlMdlhfMGhMX0cycFpvNDJLbWttelRkU0x6RnRwcDh2WlJzbmVkYkg2RmxwZzd3anM5TDVuY3ZkVnhkWndpR21rdnV0NG5DT0RqMWV6TnRKMnV2OTh0aXdlY1phbzVDZzZNRXV0TjRSNWVISHMzLU9MdjAwczNJUE1odVR1UzZyWmtpS2Exc0Q1VE0?oc=5",
+      "source": "Lehighvalleylive.com",
+      "published": "2026-12-04T19:30:00+00:00",
+      "summary": "One industry is showing new strength as US manufacturing fights to rebound&nbsp;&nbsp;Lehighvalleylive.com",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zYWZjZ0loYUNIbjk0ZWZVRVJpQmxfc2RGZHM4b254Ymk5VEpXbi1SeWFuc1BKQm9GXzducG1xa001OUs1Rm1oM1FTYzl0ZEh4anFFd0pmaFZnTkZIQXBQRmNUZHplaTdra1FsSTRBS29xYllwbDlxcGtaRm9aQ2c?oc=5",
+      "source": "Phys.org",
+      "published": "2026-12-04T19:00:11+00:00",
+      "summary": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication&nbsp;&nbsp;Phys.org",
+      "lang": "en"
+    },
+    {
+      "sector_id": "materials",
+      "title": "Australia's largest rare earth deposit tied to ancient continental breakup - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kOUpCMElMSjhXZnBFSFpaOXctdkE1YXJQVFBxcDd0MDUwY1BQdEdBZ08tLWNBenQzV2JldTd4RGhfLTFOQzFKTVdHa0VaWnN6OS1nRUQxdVpaQnVDNzRKSHNxdkh1OTI4NEN4XzNrV25KeVgyaVMxNkdKOA?oc=5",
+      "source": "Phys.org",
+      "published": "2026-12-04T19:00:01+00:00",
+      "summary": "Australia's largest rare earth deposit tied to ancient continental breakup&nbsp;&nbsp;Phys.org",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "ラティスが６日続伸 耐量子暗号関連の需要拡大に期待＝米国株個別(株探ニュース) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0l3LU1zSGExbUpHaFhBNjF6X3RrMm4tWnp5RnZPampWcFNFaEd4SFQwejUta18tbFhmMEZCYmJtaEYyUnlwdVFPQ1JPNkI3WFA3T1dsVGpjU0lUN3V1LVBjUFlNVHFMZm5zNU94STREZXZNa3FwbFFIMGgyQ2ZHZC0wbGxHdGM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T18:33:19+00:00",
+      "summary": "ラティスが６日続伸 耐量子暗号関連の需要拡大に期待＝米国株個別(株探ニュース)&nbsp;&nbsp;Yahoo!ファイナンス",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "aerospace",
+      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-04T18:00:37+00:00",
+      "summary": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say&nbsp;&nbsp;Reuters",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "Where and how Apple has already implemented post quantum encryption - AppleInsider",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFFLbUVfMGNCYUx3OXZEeFI5cDFQVDFMRHB1Y005Q1NjcUhlRW9BcVBwZXl5QkFUS2lVMkZxUEFHb004Yjd0X0tTd3lRUDNPUjFwVURtdFZ3eWE0a3ppT1RrRmk3bWNIak41QUNlT0JyZXRILW5CWHN4NVo4ay1SRzJNb3dGMEVpendNYW1wVWkyR1pRRnR2ZTIyZG10bXQ0U09YM0JHQU1aUzN1MTg0?oc=5",
+      "source": "AppleInsider",
+      "published": "2026-12-04T17:20:00+00:00",
+      "summary": "Where and how Apple has already implemented post quantum encryption&nbsp;&nbsp;AppleInsider",
+      "lang": "en"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "DoorDash uncovered cyberattack that employed automated AI tools - Cybersecurity Dive",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
+      "source": "Cybersecurity Dive",
+      "published": "2026-12-04T16:54:56+00:00",
+      "summary": "DoorDash uncovered cyberattack that employed automated AI tools&nbsp;&nbsp;Cybersecurity Dive",
+      "lang": "en"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "データセンター・クラウド基盤事業｜現地立ち上げ責任者＜東京＞ | 採用情報 - さくらインターネット",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iWWRGeW1oVDZ5UWZFTm9nN0htOTFmaTRjY3RoUGI5VW1hQ2lrSUdMbTIxLVZ3ZWMzU1IxenlKcF9JN1pUclhRRlA5a3N3cU84X1FOeUd6ejF3MHFj?oc=5",
+      "source": "さくらインターネット",
+      "published": "2026-12-04T16:39:30+00:00",
+      "summary": "データセンター・クラウド基盤事業｜現地立ち上げ責任者＜東京＞ | 採用情報&nbsp;&nbsp;さくらインターネット",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ocean",
+      "title": "Coast Guard Maritime Technology Under House Review - Legis1",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42c0VVR1ZZMlJmR0VvVmJtQ2xIOU9Vc2tiNmtNUWNHdVNwVGZ2Z0hMSWJmV1ZiVGQzWThFVTg1VXhzdE1hNXVYUXhOZ3djcXphM1JSU05RMmdzTEw1X25mdTQwVnFlVHpzVU1DVkdwLU5oZVZpS3Q4NkFn?oc=5",
+      "source": "Legis1",
+      "published": "2026-12-04T16:31:20+00:00",
+      "summary": "Coast Guard Maritime Technology Under House Review&nbsp;&nbsp;Legis1",
+      "lang": "en"
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "title": "Should Britain prioritise national resilience? - Britain’s World",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JRy04Z2ctdE8wZGt0Skp0QWR5VTVHSk1YWDFwelNrMV9QWHRZSTEtLVFGZWRBVElfQnpjU1ZkNXNENWljeGlYQnBVMXhvUWJUNU1HMWN3c0xRdjZfN2xxT0N0WnVsUQ?oc=5",
+      "source": "Britain’s World",
+      "published": "2026-12-04T16:30:07+00:00",
+      "summary": "Should Britain prioritise national resilience?&nbsp;&nbsp;Britain’s World",
+      "lang": "en"
+    },
+    {
+      "sector_id": "fusion",
+      "title": "EU launches fusion energy strategy - World Nuclear News",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5",
+      "source": "World Nuclear News",
+      "published": "2026-12-04T16:28:30+00:00",
+      "summary": "EU launches fusion energy strategy&nbsp;&nbsp;World Nuclear News",
+      "lang": "en"
+    },
+    {
+      "sector_id": "materials",
+      "title": "米国防総省、中国産重要鉱物の使用禁止に例外措置－トランプ大統領の1月規制強化後も - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nUFBXWHZmaWx4WjV6T1BWMkFJMG1oWlRMNXlPWkpBZTZ2WXpPUl9aYzA3T3cxbFA0ZUlUclEyLXJMTjAxb2J1alJiOFNvOUE3b2d5VDRELVJQbVZKbXdDZ3JqN1lxSjg?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-04T16:27:48+00:00",
+      "summary": "米国防総省、中国産重要鉱物の使用禁止に例外措置－トランプ大統領の1月規制強化後も&nbsp;&nbsp;TBS NEWS DIG",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "materials",
+      "title": "米国防総省、中国産重要鉱物の使用禁止に例外措置－トランプ大統領の1月規制強化後も - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iMGp3bHVkNmxWaDVxWTBxVXpYWXhJYkRrNklTTXhZNkN3QTZpZ3RSQjN0cWxONV95OERsSktlV2tfX1BFQ0Ita1E3a0pSNmtDVnZWa3daMk85OVpHejM2UzRWMUkxdkE3cVBsd0dWcXZaaUFzb3FB?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-04T16:27:48+00:00",
+      "summary": "米国防総省、中国産重要鉱物の使用禁止に例外措置－トランプ大統領の1月規制強化後も&nbsp;&nbsp;Bloomberg.com",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "サノフィの410億ドルによるインスメッド買収、4,440億ドルのバイオ医薬品買収ラッシュを裏付け - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PRW5YeHZza2lhSG0wZllMWFpQVWZoOTRheUZOS0dHcWNwVUxYSzZGT1pqSzU5RU9aVW1SY3IyWHBTWW5DLXNGWk5fVHRfcm9mckx4MkF4TWdxUQ?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-04T16:08:00+00:00",
+      "summary": "サノフィの410億ドルによるインスメッド買収、4,440億ドルのバイオ医薬品買収ラッシュを裏付け&nbsp;&nbsp;BigGo ファイナンス",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "title": "Officials outline objectives of 2027 Han Kuang drills - Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1STDNCQkREMVBCSHpXOVJ3QlBTb1ZxTlR5VlhlZDYtaDF2eWFva2pVdmtWVmVxOTFLNUxXeVVzeTBfWFpMV1pnVGtwZkE1Um5xQ1lickVTbEZEZTlrU0lGTjJoQzRCRTZfTngzV1VISEd5UDJESGk1OExB?oc=5",
+      "source": "Taipei Times",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "Officials outline objectives of 2027 Han Kuang drills&nbsp;&nbsp;Taipei Times",
+      "lang": "en"
+    },
+    {
+      "sector_id": "shipbuilding",
+      "title": "OIC’S Lynch: U.S. cannot succeed in shipbuilding without multiple ship orders - American Journal of Transportation",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkxRNFQ4djdBUTM4XzNxdlZZQTlsa3p3TmlUQVZrSkl1QUp5clg3czNZZkN0NWxEZnVJUHJ0T09YOG5HOEtreDdPQ1hsVUJDbjJ1QzlzOFh6UnZnTlVFNjNRYWc1UzIzYzBCOXNzcUlnV0VXRE9maEJmUUFPWmJqSUQ1eVFzejZyNkZTRE43cVdwNHJmYUtzcElVTjdCekFxSmtWb0xDM0hPTGJybENwcXJn?oc=5",
+      "source": "American Journal of Transportation",
+      "published": "2026-12-04T15:58:00+00:00",
+      "summary": "OIC’S Lynch: U.S. cannot succeed in shipbuilding without multiple ship orders&nbsp;&nbsp;American Journal of Transportation",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ocean",
+      "title": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business - CleanTechnica",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTNnUXZJYVdvOXdSaVdOaDVYNHZlOWxlVEhzeW5TUDllcG9pcHUyZlhLbC1ZTmpzVTMwTm9ndGlPNHh0Q0JnN3VfbXVVZUJXZzROUGg4aWZXaW5yaFFRTVZkQUEwUTRySlRNVjZoclJyNTBVNWFRaWZCRlVRZXh4Y1h0ZTUxa041d1ktcTlZMUplTjdtd0tJM0FaeHA3aTFtVVJndG83MEQ?oc=5",
+      "source": "CleanTechnica",
+      "published": "2026-12-04T15:52:52+00:00",
+      "summary": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business&nbsp;&nbsp;CleanTechnica",
+      "lang": "en"
+    },
+    {
+      "sector_id": "ocean",
+      "title": "Four Metals, One Mine: The Commercial Trap in Seabed Nodules - Medium",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcm1XM1lCZU9ycDE2eWNhMGd4MUtOcExpNmFMcFItYWNqRUhpM2pkRUlXT0R6ejkxUFZWUnNIbmhac2VuUzF5Nm91b2I3d2FlaWlmVmJpYlgtRW9mV3NuTjYyeW5xRGR3bl85N2Njek9DbldNa3FnQUtBT3NLNm1fblJscVFuYmRkVmsxTjdrNjFHdGZOQmM1UjR3QmhQelc4ZU84ckpxZGVYTDk4MHBFdzBnQQ?oc=5",
+      "source": "Medium",
+      "published": "2026-12-04T15:52:11+00:00",
+      "summary": "Four Metals, One Mine: The Commercial Trap in Seabed Nodules&nbsp;&nbsp;Medium",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "NSA warns quantum computing, AI capable of exploiting current encryption systems to access sensitive information - American Hospital Association",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZW9BNG9IdTZlYlk2YUpKa3hKZ3ZrbktBU3hHaWtkNmF1aGlEc3ZtUVo3MjMtY2didDB1b1RoS1o3bmtsNlhhMkdya2h6QVlQcXduNk1VZmpRV0U5SjI1NkRlQThKVnZKNTdNOGE0aTYzUjdGSEhpMUpuT2RjVXdGWTdVSFlEdE13amFFdGhvblV5X0p4b01kYnpGaktwWmJfRElpM0dVMzRHbVFFUU5BMllBSmptYXVFVnQ3cDJ2eXhiQm5ydGtIcVVsVTgtdnBMY0JGUw?oc=5",
+      "source": "American Hospital Association",
+      "published": "2026-12-04T15:44:01+00:00",
+      "summary": "NSA warns quantum computing, AI capable of exploiting current encryption systems to access sensitive information&nbsp;&nbsp;American Hospital Association",
+      "lang": "en"
+    },
+    {
+      "sector_id": "pharma",
+      "title": "For this drug discovery firm, the supply ‘long pole’ is the network - SDxCentral",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGVlQVRPSG5UaXdjYllQWks5SFNXZEhXeDhabDhXNmVnNVZvR2t5Y21SWTlGUkloVzFQd0J2bDZRdGV1bTFIaUxwbHU0aW5LMmRjRmNpS1FMbFg3SmtVeG1KaWp2emlad05ibnZ6U1d3NjEtODdraUJJV2RCcmdvdG1FSjk3azFJOXFvR2FfaE9uUlJHb1o2a1FpNGxOS1JqbC04?oc=5",
+      "source": "SDxCentral",
+      "published": "2026-12-04T15:43:14+00:00",
+      "summary": "For this drug discovery firm, the supply ‘long pole’ is the network&nbsp;&nbsp;SDxCentral",
+      "lang": "en"
+    },
+    {
+      "sector_id": "fusion",
+      "title": "EU sets out nuclear fusion development strategy - Balkan Green Energy News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkdkVG5BT3RzRWwwdjdOa1JwOWh1LU11Z2UwZnNnYVhnQzFwcHYwS3dTQnAtd0NydDFxWHBnNDlkRHpCczM1MllEcmtfU2pjOVpPYkhyVnNhMXVaVTU4VjAzcGEzRVAzVVI0M2hUUDlTWTQ2aDhLV1BJcTJwYzBxSXFrRGZoekNmNHc?oc=5",
+      "source": "Balkan Green Energy News",
+      "published": "2026-12-04T15:31:52+00:00",
+      "summary": "EU sets out nuclear fusion development strategy&nbsp;&nbsp;Balkan Green Energy News",
+      "lang": "en"
+    },
+    {
+      "sector_id": "digital_cyber",
+      "title": "クラウド戦略ロードマップでクラウドファーストの取り組みを計画 - IBM",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0wySFVEc2p1X2F2dGNrcjMzdFR6UFRnb01LS0xDeERUU0lZdmtGRDZnUUFhTjViTW8tUWdfdmROdjNBUklydVJGSnhMYmtUelFZZEZESkUyWXMtTmJQMHIzU2hDaUR1eWlLV2xaLUpScHRfRl9tUmlVck9qWTMwUk9xcE1kZFQ1?oc=5",
+      "source": "IBM",
+      "published": "2026-12-04T15:29:04+00:00",
+      "summary": "クラウド戦略ロードマップでクラウドファーストの取り組みを計画&nbsp;&nbsp;IBM",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "biotech",
+      "title": "Raleigh-Durham ranked nation’s top region for biomanufacturing - BioBuzz",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekV4eExkbGJDMXNISHotQmZYQmdta3RTbDExUlphTUNSUTh6ZHk4c0NIaUkwby12T0oyMFRPWUlvWUZCX3U0cXVpV2JTeE16Ul90dEc1U216UmJndlpobTk2TUg4LUliUElkWGZ1bnhlbGF0UVlVTFFhdzdUWHFWVXBjUU5QeWlOajJLc1JRSlo?oc=5",
+      "source": "BioBuzz",
+      "published": "2026-12-04T14:54:41+00:00",
+      "summary": "Raleigh-Durham ranked nation’s top region for biomanufacturing&nbsp;&nbsp;BioBuzz",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "ハイパーリキッド、耐量子暗号への移行を最優先に－2027年Q1に技術提案 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zZ2lURGdPc3lneE12Vk9BUVBBOGlIVENuVEtacFY0VlJXd2puT1FCc1p6Y3JnQjd6Tmt6N2drRDNfN204b1hycUd0SnBMbXhSODM1WGc2b2F1N05Lb0Vxc29vMDhTU1V0ekJjWm5PUERVSVZ5?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-04T14:25:00+00:00",
+      "summary": "ハイパーリキッド、耐量子暗号への移行を最優先に－2027年Q1に技術提案&nbsp;&nbsp;BigGo ファイナンス",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "What Every Board Needs to Know About Quantum Computing - Harvard Business Review",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ2xUWnQtWWtJWUYxekxVdjR2bUlEZUtGcUhiSnd3V0dqaDEzeVJkdHFYRG0zc0hMZXpDYThIYzNhVFJPb1VpRXhQdG1oYXIzZmp4T29ZcHRTOVJmbHF4Q09PVGFFNGxTM0g0aUliSGpvNGJHOFBxTVVlNm4yS19weDRoTUI?oc=5",
+      "source": "Harvard Business Review",
+      "published": "2026-12-04T14:16:41+00:00",
+      "summary": "What Every Board Needs to Know About Quantum Computing&nbsp;&nbsp;Harvard Business Review",
+      "lang": "en"
+    },
+    {
+      "sector_id": "quantum",
+      "title": "ハイパーリキッド、量子コンピュータ対策を最優先に - CoinPost",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE85RWFaTzcxNHh2eWg2dTFvR1dtZjVrRjZwdFpKajVjUlRzMmZsdkliUXRYOVJya2N3b2lObUFMMU8yUUk?oc=5",
+      "source": "CoinPost",
+      "published": "2026-12-04T14:00:20+00:00",
+      "summary": "ハイパーリキッド、量子コンピュータ対策を最優先に&nbsp;&nbsp;CoinPost",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ai_semicon",
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "source": "CNBC (Markets)",
+      "published": "2026-12-04T13:57:27+00:00",
+      "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "lang": "en"
+    },
+    {
+      "sector_id": "port_logistics",
+      "title": "Adani Eyes Rs 3 Lakh Crore Investment In New Gujarat Port - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObWxNUmxEekZTcm9keXJVazlieE5LNGZkdVVHLWxsZWRFTm00cmhzcE83QTdzSldad2VOcXJNX2ZuQWRZOURGWFhwamd0VVJXYUQ1RGFTNm1jU2VEZmUxU2JueHFQWnBsaS1QX2RWeFVXNy1vaGlrSVVubXkwc2tkWVQwLU83N3lPWEhNZFNXLWFWTGg2UzA0dUhYMW9JVFduVE1XTkNVXzA5Ry1Hb3BpZkxPa1U?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-04T13:17:44+00:00",
+      "summary": "Adani Eyes Rs 3 Lakh Crore Investment In New Gujarat Port&nbsp;&nbsp;TradingView",
+      "lang": "en"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "宇宙と地上をシームレスにつなぐ光通信基盤の実現へ ～NTTとSafran DS、多軌道衛星に対応した次世代光通信で協業～ - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLS3FUYnFfYmM1M25ZU0ozZk5aZ01qOFNoWTRJbllZTjNUSTh2M25KaWVsNm9iQnAwdFFwbVFlUVNOczBMNllmN0tPMDhqa0FjLUQ2YkZJcTZ1cEk?oc=5",
+      "source": "朝日新聞",
+      "published": "2026-12-04T12:51:36+00:00",
+      "summary": "宇宙と地上をシームレスにつなぐ光通信基盤の実現へ ～NTTとSafran DS、多軌道衛星に対応した次世代光通信で協業～&nbsp;&nbsp;朝日新聞",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "defense",
+      "title": "ウクライナ大統領顧問、ロシア軍の自爆型無人機が電子戦空間を回避してキーウに到達する詳細を説明 - ウクルインフォルム通信",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWUhWZG9yTGUzeTZEM3hRUy13NV83VklfQ254WlMtdEdMaTZYRkFMeHo2RWVEbV91SzZrZEVsek5fR3c2X1MwNldvSlZyOEFRQ3RKaU5OVm15eGZtbGs0bEw5eU42NjAtY1NEUEVKaW5SaGNBR2NYVnhXX0JsNV9nak9RLTBQN0wyMzdlYklxZ2J2cWE3OWR2QkFHX1MyUnVyTHdON2toWkc0NEdRaGdOMkt3OTJlZnZNeU5kRnFrTEFtX3N2QmFxbTBFSHExeE0zWEMtSTRMRl9qVF91Vm83Nk1PTFVfY3B2UmREWnhCa3pkUUR0QjRHUDZVM2tpUG8zOVBPZjc5X3NjN2tYelF0XzNyNGVsTWlKbElJ0gGgAkFVX3lxTE40NmlYQzRybXM1S195NC0wdE5PaGt0QUZkZng2S1A2NXBURmQ1enpFVTB1UndNOEZTR0ZsTDFqLW5GVjFncGs1TS12RzlramdCQ2tva1pQTHlnZEtNTEs2UXotd013YTJ2TVk0X09vRXRxRDZqd3puajNTT0FSSEJ5Q3lrb3UzTGVNUG5zM3J6Ri1ES3NPMkFUdmJUS1NVVmZocDZrLV8wS3huSGVWdnlVZVdaNTBkN29OR1hTOEIxSlJTTFhfNmhycWxUeXBIczNLbVk0VFFEMG80ZlhSbGM2TERUQkw4LS15TlVRUWtWc2tBZk13OW1ta0NFVkRacldIc3pRRXR5cFRuazBJMC1Jc25iVjd4Z3hndVY5Zy0tdw?oc=5",
+      "source": "ウクルインフォルム通信",
+      "published": "2026-12-04T12:42:27+00:00",
+      "summary": "ウクライナ大統領顧問、ロシア軍の自爆型無人機が電子戦空間を回避してキーウに到達する詳細を説明&nbsp;&nbsp;ウクルインフォルム通信",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "energy_gx",
+      "title": "Trump Signs Permitting Reform Law Introducing New Protections for US Offshore Wind Projects - Offshore Wind",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlh3NDJfS2U4WDdXaEZKd2o0LXVpczFkYmU0T1p3Yy1pNzJKNlZCNUM0dFJER3RvZndpR2RnR1N5RVM5TGNKMUVRSHVPLTNBcjREZmRBVU0tVHBIZURYaUxlUUNkZ3F6MTdRaUJBX0FKV1QzQXBsMTZEcURoNTVQYlJrTlJmZXZTNlFmNzZyYkRfMGNrZ0xKZ19yWVYzVTFjMTRMQ1c0emFTMlI2cVJqTmtpSnpKOC1rb3p4cHNzS3M4d2kwdEtuMHJLMA?oc=5",
+      "source": "Offshore Wind",
+      "published": "2026-12-04T12:40:42+00:00",
+      "summary": "Trump Signs Permitting Reform Law Introducing New Protections for US Offshore Wind Projects&nbsp;&nbsp;Offshore Wind",
+      "lang": "en"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "Beyond network launches: building sustainable 5G value in Africa - GSMA Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHA1YVFySnFYeTJya09HcmhnUVl4OVNRTXhOLW9JTHdLVk50RFV3ZkhQbU1QVWoyUmJGNHRqamwwNEF6c2UzZlVLM1FsdTZDUUtRcTdWOG42M3pfYjBIdk9PckZUYU4zMHMxYzNleUdiMDVWWHZmcy1udGhJMXhpTnRnSlNSM3lBcHJvdE9nWW5QS0VaYUFHSXpVTXVORjRKY1JhVg?oc=5",
+      "source": "GSMA Intelligence",
+      "published": "2026-12-04T12:40:00+00:00",
+      "summary": "Beyond network launches: building sustainable 5G value in Africa&nbsp;&nbsp;GSMA Intelligence",
+      "lang": "en"
+    },
+    {
+      "sector_id": "port_logistics",
+      "title": "PTT Synergy unit lodges RM100m sukuk murabahah to fund automated warehouse - NST Online",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbEdPdWdIamVZSmh1c2FvTkVPejNKdEI1RGV5UkN5c0xhenliQkVoSDlhNFpVcWJfd05DdDVWbUh2cTlOYVdXNW9XSE8wc0x1cHZhRnlGbHdiYWJTTDh2d3JZQmJrVWR3RkZ6Q2RjSlhabi1jNHpNVzVpVjZPTnFjM0UzXzBDMFFDVk9UOUg0ejhtSjllbmlMMTVSQkJxZUdhNlNoNllqME85Uk9IQUJzMXczVTNrbEptT3JZ0gHAAUFVX3lxTE5ncDExU3JmLTdqaUNJa0NqWnFlaXNxYWk3c0owaGJ1TzVVdWRrODlhZFdLLTJpTUZkaU0tVUxCRmFvMFcwZ1BHNHd2NGxHZ2lIUVlXaFpJTnBfQnRRM0w5S0JTTFFVVGowaFgxOFV1SVlMYWRjY0ZFYlpGYTMyV05PQjd4S0ZzbnJvclB5U1NiQUJUdXpINGU5SE1pZ0s2YjJKV1Z5WW82eTVyOFV3V2c5QVVjWkphNnh5bmxsOHgtdQ?oc=5",
+      "source": "NST Online",
+      "published": "2026-12-04T12:28:31+00:00",
+      "summary": "PTT Synergy unit lodges RM100m sukuk murabahah to fund automated warehouse&nbsp;&nbsp;NST Online",
+      "lang": "en"
+    },
+    {
+      "sector_id": "fusion",
+      "title": "地上に太陽を 核融合と原発の違いは？ 九大の研究、57社連携で問われる真価 - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZQ0tPaXM0NlVRa2FoM2o2ZDlzOXdZUmsxTkliUzA5TDY5MGh1d1U0blpsWm5VVHNSTGxQdS00aDQ3Y1EyeW83MlJyNA?oc=5",
+      "source": "47NEWS",
+      "published": "2026-12-04T12:16:23+00:00",
+      "summary": "地上に太陽を 核融合と原発の違いは？ 九大の研究、57社連携で問われる真価&nbsp;&nbsp;47NEWS",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "NGMN considers 6G migration options beyond MRSS - The Mobile Network",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0JwbDRvZFJ4RTRDWm9Wb1hoUjNhYWpLemQtdFlFQTlvNEh1UFFSelBCVEVRcVZ5V1hzX1I1VW5iMWZLZERuV3lhT291bHVGQlhzMnA0X1FxemVQVzcwMk9JWDc5ZFRuRmtvTi1GOFNNX0syaFlLZHRnNEdhNEJ0RmdnNk5MU0dRa19NeUtpZGU?oc=5",
+      "source": "The Mobile Network",
+      "published": "2026-12-04T12:10:04+00:00",
+      "summary": "NGMN considers 6G migration options beyond MRSS&nbsp;&nbsp;The Mobile Network",
+      "lang": "en"
+    },
+    {
+      "sector_id": "foodtech",
+      "title": "ホッケ「完全養殖」実現 白老町の陸上養殖施設 全国初、ふ化に成功 - 北海道新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LVUM2TWhKRnJZSTFGcGNwNmVNSndIYmFIbW00b2p4VXdDOFBOODhjWFVPZkNLcjBHQ2JQUHlRTER5M0dsUTNiZEhJWTJOMzdwRExJalhLU1piQQ?oc=5",
+      "source": "北海道新聞デジタル",
+      "published": "2026-12-04T11:47:37+00:00",
+      "summary": "ホッケ「完全養殖」実現 白老町の陸上養殖施設 全国初、ふ化に成功&nbsp;&nbsp;北海道新聞デジタル",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "foodtech",
+      "title": "Report on the 1st FoodTech Hackathon - Εθνική Τράπεζα",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT2NjTVBSb1N6Z2tYanJQYWlEb0tqSVo4WXphV1hTZnQ2Mk5sN2d3RGVzOEQzMERpaTY1MGN5X1p3aGhXSEpzTVZuVEdORm9FbzNDLWNNX3U3WlJMMDdXX2h6cGZrT290d2hOV0xlbGNlSlZiUnMwQ01DbnRTWTVnLWNXOEhmYjNZYlBET3V2TWRHdnJDbUlYcVlhenVxdG5UdlBxZ1hldFphY01pTmc?oc=5",
+      "source": "Εθνική Τράπεζα",
+      "published": "2026-12-04T11:45:35+00:00",
+      "summary": "Report on the 1st FoodTech Hackathon&nbsp;&nbsp;Εθνική Τράπεζα",
+      "lang": "en"
+    },
+    {
+      "sector_id": "telecom",
+      "title": "Eurobites: Ericsson and Orange go AI-native on 5G RAN in Spain - Light Reading",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2lKZGRONU0zZ0JPMXlsNTZFM1pDWW5zQU8taXZYSjhqZ1ZKd2VycWxzN2tRUzQ0di1mZEVuazJZMEpPV3BRVFRDaFJ2QlE0eS1UbDQwTk5mS1Fpa1IzblBYMjR5MEtyVElCTURWczZxdHVmZlFYYldobk80NzNtMnJvVkpiZzVmTXZvZGxnY0tMQzlkRTRYLQ?oc=5",
+      "source": "Light Reading",
+      "published": "2026-12-04T11:33:25+00:00",
+      "summary": "Eurobites: Ericsson and Orange go AI-native on 5G RAN in Spain&nbsp;&nbsp;Light Reading",
+      "lang": "en"
+    },
+    {
+      "sector_id": "biotech",
+      "title": "China's dermat raises $1.5M Series A for microalgae biomanufacturing - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSENTYUtlNFBRNVFEejA1VktfQVJ5X1N2WE13ZUM5YkcxTVB4NTJiY2VpSDhKVWJTVFNnVXFCT3ZWdlE4ZzAwaHpCLVJMVmJwUW9QeWhhS0J6dWFIWjRpNEpTRWhBeURPenNEQzJOSVpsMTZJMmo3RWFfZEo2cjNxajlPVHhiaUstSklwY1g2QTN5ejNmRWRibktNNnEteFBFalo4?oc=5",
+      "source": "Dealroom",
+      "published": "2026-12-04T11:32:58+00:00",
+      "summary": "China's dermat raises $1.5M Series A for microalgae biomanufacturing&nbsp;&nbsp;Dealroom",
+      "lang": "en"
+    },
     {
       "sector_id": "digital_cyber",
       "title": "Vietnam's first foreign-backed hyperscale data center breaks ground",
@@ -192,6 +1506,15 @@
       "lang": "ja"
     },
     {
+      "sector_id": "digital_cyber",
+      "title": "「サイバー・セキュリティセミナー」を開催いたします！ - 北海道のホームページ",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43b1YydThlb1U5cGlXNk5KMkU5WGY4cWdvUHBrTHVRbXV2a1B3TWxvTHdocHIxSXNyeXRaZ0Vxc2c3ajFTakU3Uml2VnhiVjBVa01TcThsU3Y0VWxDOWFr?oc=5",
+      "source": "北海道のホームページ",
+      "published": "2026-12-04T10:18:46+00:00",
+      "summary": "「サイバー・セキュリティセミナー」を開催いたします！&nbsp;&nbsp;北海道のホームページ",
+      "lang": "ja"
+    },
+    {
       "sector_id": "ocean",
       "title": "探査船「ちきゅう」を公開、レアアース泥採掘装置など 静岡・清水で - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uZ3dBclZueThCaHBseHNoZ3gtS1dkZ1IyRU95OTlhVDFuYjh4X2ttWVdhblRSMWtCdFYwZ3dZNVEtYkd1ZjIya1VDQlNOWDUwNWh6bW9xcDRhQS15OG1DVGZtMHlWX0RNZi0xaw?oc=5",
@@ -292,6 +1615,15 @@
     },
     {
       "sector_id": "energy_gx",
+      "title": "水素トラックで福島から福岡へ!! 「水素大動脈」東京会議で金融トップが明かした「鶏と卵」ジレンマを乗り越える\"800億円ファンド”と次の一手（ベストカーWeb） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQ0YxVklhVzQ5ajdXVjJOWjhrX3RGQWRDSTFLVXhQZU9TeHdOWFUzV01wQXZkTFhmU1hpRldGck1xN19PdEZ3QU1lSm1KTFR0N2tmZmdUWFN5SUxmaHJ2N2ZrNFVWTGxzUXZYQjdDd1JZbko4Mm94TlE0TXBPQjA?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-04T10:01:03+00:00",
+      "summary": "水素トラックで福島から福岡へ!! 「水素大動脈」東京会議で金融トップが明かした「鶏と卵」ジレンマを乗り越える\"800億円ファンド”と次の一手（ベストカーWeb）&nbsp;&nbsp;Yahoo!ニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "energy_gx",
       "title": "水素トラックで福島から福岡へ!! 「水素大動脈」東京会議で金融トップが明かした「鶏と卵」ジレンマを乗り越える\"800億円ファンド”と次の一手 - ベストカーWeb",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13emFmN19fYkd4dDc5NmRzRE9Fb19ob1hHbTVESDN3SWFpOGFNZWVrWXVLaUVRS3JycVNOb0dwcEVCYkVZOHBmMXBwMU9Wc2RPX3VBWHh3?oc=5",
       "source": "ベストカーWeb",
@@ -361,6 +1693,15 @@
       "published": "2026-12-04T09:35:00+00:00",
       "summary": "Hyperliquid、ポスト量子暗号への移行を開始 技術提案は2027年第1四半期に公表へ&nbsp;&nbsp;BigGo ファイナンス",
       "lang": "ja"
+    },
+    {
+      "sector_id": "defense",
+      "title": "Cranfield Aerospace Solutions Steers Toward Hydrogen-Driven Unmanned Aircraft - Hydrogen Fuel News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGdKMU5QNG9UdFhhdERBeHkycW9qMnRabWFsR1M1azNYS3lNSlhwdk54cEhzQi1DWlBNOEgzWG95eHVOYl9oSjdRdmxSS1pNZC12cV9fS21pS08xYlRRYUY4eER6UEY1YmFKNzJ3MEdnR2FYRVpXNlVNSXlCMHBYT1ZSRUxxLVRjVnB0NnZBRkhZMWZMWDFiNXpDSHNrdDNrUVM5eDdISFZVY2xjN0RXZ3dHR0pSRXdETjJF?oc=5",
+      "source": "Hydrogen Fuel News",
+      "published": "2026-12-04T09:32:42+00:00",
+      "summary": "Cranfield Aerospace Solutions Steers Toward Hydrogen-Driven Unmanned Aircraft&nbsp;&nbsp;Hydrogen Fuel News",
+      "lang": "en"
     },
     {
       "sector_id": "ai_semicon",
@@ -678,6 +2019,15 @@
       "lang": "ja"
     },
     {
+      "sector_id": "ocean",
+      "title": "日本が南鳥島沖レアアース開発に3000億円、中国依存脱却狙う―仏メディア - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94X2kwWHMwYzRVTUVfcWdxYWk1NF9hZGtXUklaVG03UWV3dGJNVC1TNU5YQXB2NjJRM3B0T1BMWWN3QzVsN2Y5TWhtREhIdjJ4Wk83UjloNjVfa2hwVDd5dTJ3UGl6M1Rwb2VLX2MyajNKRm8?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-04T07:03:22+00:00",
+      "summary": "日本が南鳥島沖レアアース開発に3000億円、中国依存脱却狙う―仏メディア&nbsp;&nbsp;ニコニコニュース",
+      "lang": "ja"
+    },
+    {
       "sector_id": "ai_semicon",
       "title": "株価 6万円割れ AI・半導体関連銘柄を中心に売り注文",
       "link": "https://news.web.nhk/newsweb/na/nd-20261204de86181",
@@ -918,6 +2268,15 @@
       "source": "DredgeWire",
       "published": "2026-12-04T05:30:38+00:00",
       "summary": "Overview of the Humboldt Bay Offshore Wind Heavy Lift Marine Terminal Project&nbsp;&nbsp;DredgeWire",
+      "lang": "en"
+    },
+    {
+      "sector_id": "port_logistics",
+      "title": "Breakbulk Cargo Handling News - Maritime Gateway",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DeWFwZWRwX3llamtlNi1OX19ZS3F1V3pSZ0doWFZhTldyS3pLWWpJLUw0NkNZS3pWc1hvNGxhYVIzYnByejJFWTBQSEFLQlkxanQxYXRaVHVfVDMwMXdxWFRvMXNvSjhVWHJFWHl3?oc=5",
+      "source": "Maritime Gateway",
+      "published": "2026-12-04T05:00:28+00:00",
+      "summary": "Breakbulk Cargo Handling News&nbsp;&nbsp;Maritime Gateway",
       "lang": "en"
     },
     {
@@ -1209,6 +2568,15 @@
       "lang": "ja"
     },
     {
+      "sector_id": "biotech",
+      "title": "戦略17分野『バイオものづくり』関連企業データベースの特設サイトを公開 発酵設備から交換膜・保守までの需要をマップで紹介 - 株式会社Lister (2026年12月4日掲載) - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QbEJmSWhvd010UzBFeVpGYk9aX213S1psQXFwZDVlSlNGTmV6ZUFXWm5lZHhHN1R3QkJKVnR5VXA3UVhURlVjYVB2S3EwWUY2bklzT0luMGhYZTdHT041QW5n?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-04T01:00:00+00:00",
+      "summary": "戦略17分野『バイオものづくり』関連企業データベースの特設サイトを公開 発酵設備から交換膜・保守までの需要をマップで紹介 - 株式会社Lister (2026年12月4日掲載)&nbsp;&nbsp;ライブドアニュース",
+      "lang": "ja"
+    },
+    {
       "sector_id": "ai_semicon",
       "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
@@ -1272,6 +2640,15 @@
       "lang": "en"
     },
     {
+      "sector_id": "pharma",
+      "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem - Sequoia Capital",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUl2LUZJdllvOXQzTW9RVUo1US1qWFF2RmxKV3oxUHFyUko4SzdZU1BzTTVsNDBlR0VENEt0LU5mRERVXzJsOHpyeW53SUJsOVB4WUhSdWJKMjBySmtvajZmMjBoSDJ1M2twMnkyZ0Z1Yl9NREhsZWxGQXUwRlE3cDhSU1NPS3ktcDZlbWJjT1dKMmRDRTVwX2JB?oc=5",
+      "source": "Sequoia Capital",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem&nbsp;&nbsp;Sequoia Capital",
+      "lang": "en"
+    },
+    {
       "sector_id": "ai_semicon",
       "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security - PBS",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWZVdVB6ZXNMSThXSERuVnk5NFBjNW1MOVVsRGlvbmc0c3hQeVMzUHl4U2VXSUl6QUFxaWRHY2ZINndKRTN6WG5ZNUtsYTF2T1hkRzBvUURTRm9pOVR0dkFGYlk2ZGdyWmdlVWhjNXJ1eG8xbXVOVFNQMFlhVXR5b3JvMWpUNHdzbTRnODNXamROUWEweEVLRXFfUVl0SkJkc2RjaWpwVlFmQjd2S1JZZw?oc=5",
@@ -1305,6 +2682,15 @@
       "source": "マイナビニュース",
       "published": "2026-12-03T23:26:13+00:00",
       "summary": "核融合発電に参画する57社一覧、日本製鉄や三菱重工など12業種の企業が集結&nbsp;&nbsp;マイナビニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "energy_gx",
+      "title": "成熟する水素市場：何が変わり、なぜ投資家は反応しているのか - Forbes JAPAN",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcG1ZdzJabTZGOVdXbUdET0VOOHdqS2xobFdGalJtRVIwTjFldDlVSjNnRnFUR01Mbk1ucjB5R0ZaQ2FCWTMxYlcwQ0lSVW83bXBYa3JuV3VrZw?oc=5",
+      "source": "Forbes JAPAN",
+      "published": "2026-12-03T23:26:00+00:00",
+      "summary": "成熟する水素市場：何が変わり、なぜ投資家は反応しているのか&nbsp;&nbsp;Forbes JAPAN",
       "lang": "ja"
     },
     {
@@ -2820,6 +4206,24 @@
       "lang": "en"
     },
     {
+      "sector_id": "energy_gx",
+      "title": "水素燃料電池船|東京港のご紹介 - 東京都港湾局",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ea3RuS01wY0tIeW45aHNFVGh4XzhEQ3BSM3kzd3NpM0dDTm92UUltQmZacTl6VEhDSnRibHdLOHo0d3pYN3lPX1owaDJRNThpZ3dydU9la2RDUUZYamlQaVpISmROcktkNHV0a2JRdFJfUUVLY2c?oc=5",
+      "source": "東京都港湾局",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "水素燃料電池船|東京港のご紹介&nbsp;&nbsp;東京都港湾局",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "foodtech",
+      "title": "How Singapore is helping ‘future-food’ companies scale up - Singapore Economic Development Board (EDB)",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV1pIa1oycVA1ZWNHVXFOMk04dUhseGM0NG9vVjNVOXh2LUVwOHEyeHdRT01WNW9yX3JrSndCRHdYVWdhQnJHam9XSldqY0dXYl9Tb0xCMVVRc1dHV0ZfOFU1ZUx5TWRVVkZaVUEyRDVDXzF3blVscFExMGFoV0w2T3hXMy1hbVZUQm4xcnpnLTd1Z2lDNy03VnRyWmc?oc=5",
+      "source": "Singapore Economic Development Board (EDB)",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "How Singapore is helping ‘future-food’ companies scale up&nbsp;&nbsp;Singapore Economic Development Board (EDB)",
+      "lang": "en"
+    },
+    {
       "sector_id": "aerospace",
       "title": "独Isar Aerospace、50トン級の再使用型ロケット開発へ - SPACE CONNECT",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBESXgwZXlfa2lNY3NpZ3VUUi16d0t4NHVwYWFXVm5oc1hXU1hKTnZLSlRwbExFc1A2VFI1b3ZWTDlFeXphUk9uYnVKZGJ5UXhRNTBtU0lYWXBkR1MyWlhB?oc=5",
@@ -2931,6 +4335,15 @@
       "sector_id": "ocean",
       "title": "「レアアース関連企業カオスマップ」を無料公開 資源開発・原料調達から精製・加工まで、レアアースに関わる日本企業100社 - ニコニコニュース",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjZi1oN1gyQ0t4RV9JZ3dMMjNhY0VYRHd1VTdxWE5zTmE0aEpncVUzbEJGRmNZTUN5SVRqV0FFSzU0Y3RmOXI0ODVLdGMzaVBNMm5KX20xZTZSYUF6djZGOXUxeUJqTjlJ?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-03T06:51:23+00:00",
+      "summary": "「レアアース関連企業カオスマップ」を無料公開 資源開発・原料調達から精製・加工まで、レアアースに関わる日本企業100社&nbsp;&nbsp;ニコニコニュース",
+      "lang": "ja"
+    },
+    {
+      "sector_id": "ocean",
+      "title": "「レアアース関連企業カオスマップ」を無料公開 資源開発・原料調達から精製・加工まで、レアアースに関わる日本企業100社 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XY1M0YVN1MHFwWnpxV1ZIRy1DSi12THZqMjBvQV9EMWw1S2k4WWtSNlRSckZsazFrRlFDZTBOck9NOTZ4MjRWWG1mVjZ3UVc2SE5ubA?oc=5",
       "source": "ニコニコニュース",
       "published": "2026-12-03T06:51:23+00:00",
       "summary": "「レアアース関連企業カオスマップ」を無料公開 資源開発・原料調達から精製・加工まで、レアアースに関わる日本企業100社&nbsp;&nbsp;ニコニコニュース",
@@ -6436,501 +7849,6 @@
       "published": "2026-12-01T04:16:03+00:00",
       "summary": "総合防災アプリ「静岡県防災」が衛星通信（Starlink Direct）に対応｜静岡県公式ホームページ&nbsp;&nbsp;静岡県公式ホームページ",
       "lang": "ja"
-    },
-    {
-      "sector_id": "telecom",
-      "title": "愛媛県宇和島市で自営5GおよびWi-Fi 7を活用した自動運転・防災通信の実証実験を開始 - キヤノンマーケティングジャパングループ",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jMGJEbWtuckNEWEhzZlBQbk94NVQ3QkFNbGxfOERVbGJod2JfY2NrSi1lVXg1UU9FWWZUYnpUelRHWmN6Qkd1TGVaLUk5Y3dHTFAxMm1URlJ5dnNPMmp6V09TODlkMUJlcEhGTTBn?oc=5",
-      "source": "キヤノンマーケティングジャパングループ",
-      "published": "2026-12-01T04:03:01+00:00",
-      "summary": "愛媛県宇和島市で自営5GおよびWi-Fi 7を活用した自動運転・防災通信の実証実験を開始&nbsp;&nbsp;キヤノンマーケティングジャパングループ",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "digital_cyber",
-      "title": "重大な脆弱性が相次いだ「サイバーセキュリティブラックウィーク」から学ぶ脅威の見極め方 - キヤノン",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KTDF0R3ZabkVxZlVCUm8yQnZjTWt0dHVyT0padkhhTWltc183aVJBUHBDcHBnZHdPTDBZU1dWUjlnNXJweFhKRUF2cUJnaTE2amVPTGZia2FCQWNGeklkb0lZenBPMGdManFtZ0Q0VllOWG1rTGJFakN3?oc=5",
-      "source": "キヤノン",
-      "published": "2026-12-01T04:01:47+00:00",
-      "summary": "重大な脆弱性が相次いだ「サイバーセキュリティブラックウィーク」から学ぶ脅威の見極め方&nbsp;&nbsp;キヤノン",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "ai_semicon",
-      "title": "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zREItTnh3emVnX2pTUHFGUVBmcDBTc1R2eWlXempsdExxZWZBS2dyT1JiejFKMF91ZjdXdnVUUXdKYVEwMl9KYUdfaFJPQnJvMzFvMGl4MkNXWXhWa0ZIUWtMTFpjVG9OdEFNaFgzTGVjaWFwT2g4OEZLRGl1UQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-01T03:46:00+00:00",
-      "summary": "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒&nbsp;&nbsp;Reuters",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "pharma",
-      "title": "「第11回再生医療産学官連携シンポジウム」 開催のお知らせ - www.amed.go.jp",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tWFFlSEFXR1JfN3RuckUxWHBwbVZackhMZWthbHRGTmdjTmVLSnFoeF9BY2ZseWUxWW9WaWdLc3RJMFpFMmtnSVo4U0h3dWxvTXlyZTFBSlgyWjNOa3BRY3FJZkRMQQ?oc=5",
-      "source": "www.amed.go.jp",
-      "published": "2026-12-01T03:36:03+00:00",
-      "summary": "「第11回再生医療産学官連携シンポジウム」 開催のお知らせ&nbsp;&nbsp;www.amed.go.jp",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "biotech",
-      "title": "HK Stock Concept Tracker | Biomanufacturing Receives National Five-Year Plan! Output Value Targeted to Double by 2030 as AI Unlocks New Industrial Space (Related Stocks Included) - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTk0dlczRDc5S3JfZ1IyMUc3RU5mS3ZBME9FUTBVSVJ0U3JiWjR4SHZPSlg2NVlTX2kyRmltcTIzbWR1VTU4d1NNcWxhVkpJWWliY2Z0SmVNQkFvNHdoSGdrRllNY0xOUWJ2WjJ0R2hYZlZzR29RNG9icTU0d1pPOTJTcU5MYjdwVmY2bTVBckRqZFp1M2hvUVNoa1hzOTZXZ0NvS0dBc2NYaDIxYmsyWm5Ibk1RbnN3aHc?oc=5",
-      "source": "Moomoo",
-      "published": "2026-12-01T03:26:57+00:00",
-      "summary": "HK Stock Concept Tracker | Biomanufacturing Receives National Five-Year Plan! Output Value Targeted to Double by 2030 as AI Unlocks New Industrial Space (Related Stocks Included)&nbsp;&nbsp;Moomoo",
-      "lang": "en"
-    },
-    {
-      "sector_id": "materials",
-      "title": "「レアアース」が９位にランクイン、中国からの重要鉱物輸入激減で国策対応に改めて思惑＜注目テーマ＞ | 特集 - 株探ニュース - 株探",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTzFscElUcENQYk9FU2JOSjNKUnlaTUExNU1Od2RXWHNESjBfazFDLVBNenFXZnpGTmdnakhxbGlTUU1CRWlTV2JoZmxwOEJsM1B5M0NPc2EzVG5DVFpabQ?oc=5",
-      "source": "株探",
-      "published": "2026-12-01T03:20:00+00:00",
-      "summary": "「レアアース」が９位にランクイン、中国からの重要鉱物輸入激減で国策対応に改めて思惑＜注目テーマ＞ | 特集 - 株探ニュース&nbsp;&nbsp;株探",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "disaster_resilience",
-      "title": "「令和8年度霧島市地域防災推進員スキルアップ研修会」のご案内 - 霧島市公式ホームページ",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LdElpSVhzQVBXX2hvTFJkb21XNmN0dE50OEpkUUdzY0ZzRGxvVzZxQ2lIT0RPTG5fbnQxM2ZnVlZPcDJHNmloNHczR1h2WUExWHZwejh3TEFaVkI3NzNj?oc=5",
-      "source": "霧島市公式ホームページ",
-      "published": "2026-12-01T03:04:15+00:00",
-      "summary": "「令和8年度霧島市地域防災推進員スキルアップ研修会」のご案内&nbsp;&nbsp;霧島市公式ホームページ",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "energy_gx",
-      "title": "【洋上風力ラウンド事業】長期脱炭素電源オークションは公募再開への試金石！判断迫られる事業者 - ウインドジャーナル",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE05aVpOWXRYUi0zSFVta3hmRDA1TWMxRFcycTBtSy05Q2t6WWx5TVlQMDlSU0Q4SUdIRjFXWG1YalJ6U043?oc=5",
-      "source": "ウインドジャーナル",
-      "published": "2026-12-01T03:02:40+00:00",
-      "summary": "【洋上風力ラウンド事業】長期脱炭素電源オークションは公募再開への試金石！判断迫られる事業者&nbsp;&nbsp;ウインドジャーナル",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "aerospace",
-      "title": "小型ロケット「イプシロンS」、JAXAが2月1日打ち上げ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWloxU2JTUWVMbFM0QnFLU00zNFpUaUl1S1lGWmlkM2drQ1lqV0tLT2hBRzFSSTUxTWZmTUM1b0Q0MWJxbE5UN3IxNW1mMHVrdTYtakttcDVPS0dxYzR6SW15bV83UDVKR2FodQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-01T02:46:54+00:00",
-      "summary": "小型ロケット「イプシロンS」、JAXAが2月1日打ち上げ&nbsp;&nbsp;日本経済新聞",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "foodtech",
-      "title": "九電が福岡・豊前市での「サーモン陸上養殖」から撤退検討 異色の新事業も餌代など高騰で経営悪化 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55TWR2Ynkwb3BJSG52amh4S3dmY09JSGxyRFdsX1BiTDBCaU1rNHJRSDZvOE9udVN3LTBrNHVXV1dRWXFiS3Q0eDI1SQ?oc=5",
-      "source": "47NEWS",
-      "published": "2026-12-01T02:45:44+00:00",
-      "summary": "九電が福岡・豊前市での「サーモン陸上養殖」から撤退検討 異色の新事業も餌代など高騰で経営悪化&nbsp;&nbsp;47NEWS",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "fusion",
-      "title": "核融合発電「ゲームチェンジャー」として期待 赤沢亮正経産相 官民連携の動きも - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkRlTHF6WURLMUs0QU9fdzlJcFZtS01xcVNrczF5Z093ajVQMHNFeWcxeThCOHpHX3ZmVVFrbXNnRFBnNHZvT0FKY24xZ3Y5bHZsek9taV9hTWVCQTVpLWVlU0dPNXFnSFpsWGY0bjJmTjJ4cHFSNTdRV2dMbDlyQnJCaTZwc2N6ejdmRQ?oc=5",
-      "source": "産経ニュース",
-      "published": "2026-12-01T02:36:13+00:00",
-      "summary": "核融合発電「ゲームチェンジャー」として期待 赤沢亮正経産相 官民連携の動きも&nbsp;&nbsp;産経ニュース",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "quantum",
-      "title": "AnthropicのAI、耐量子暗号の理論的弱点を発見…「現行のセキュリティへの脅威なし」 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVnpaSWZ0aC01STN5VXhSN1IzUUkxSlhlUDhyNDZ6Vk5qV2tfb3dtbTA3N2dwWnlvZkYzWlBkTFRqemprR2t3QkR1SHpoTkRWZUphUG4xZ0hjbzhET0VvOHpyOWY3RnAxS0cwOGhvaGs5Y19N?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-01T02:36:00+00:00",
-      "summary": "AnthropicのAI、耐量子暗号の理論的弱点を発見…「現行のセキュリティへの脅威なし」&nbsp;&nbsp;BigGo ファイナンス",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "materials",
-      "title": "Cyclic eyes European rare earth recovery - Metal Tech News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1A2WG5Qd3RCNU1SMk1Kd1FPVnNZT2I3MTBzbFJQOFlyTHltSHJyVkV0cDNCUS1JeWhxQ0Q1S3M3UHdhd184T0dSUUxvYkFoVWRNeENsUkV1M1JxblB0RUlvbkxrOVc2WlVDMWQ0SFpmMEFFR2dXbllGMUhsaFFYaXp4QW84ZklZbXVxQXQtdlpMLS0yRkhvUHRudFRMYTBxc3haV1YxSjlOcHdfdHc?oc=5",
-      "source": "Metal Tech News",
-      "published": "2026-12-01T02:25:00+00:00",
-      "summary": "Cyclic eyes European rare earth recovery&nbsp;&nbsp;Metal Tech News",
-      "lang": "en"
-    },
-    {
-      "sector_id": "quantum",
-      "title": "ポスト量子暗号に弱点の可能性、アンソロピックのＡＩが発見 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbThvR1o0U21jNXpha1B4UGRndFdScWcwbmotNXlCajFaM2JGUUJHaFAxelMxYjhrRkJaeXc2RnlCTDZCQ3o4c1k3VTRmYzVtUUlhYUllblF4Vm1YSnR2MTBXMUtSS3lYLTB2X3BMWWpBVmVKb21qZnB2QktTUkd3cEZ5Q2E1WW8?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-01T02:17:00+00:00",
-      "summary": "ポスト量子暗号に弱点の可能性、アンソロピックのＡＩが発見&nbsp;&nbsp;Reuters",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "aerospace",
-      "title": "Private sector rocket launch workers at Vandenberg Space Force Base authorize union strike - Santa Barbara News-Press",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc0dWQkFSMnhqYzFwZ2xxck16WHFyMmdwN1JxOEtrUFh6cHdQSENXc2M2d2dkUXozdy1fa2dNMWhBR3RUcWlEQWlQazN2SWUtSzFDRXkzSW1xMEdaS2ZoZmlqN0UwcEoyQnVkZ0tlb1hBckdSc1pjM2p0d2hMQmxUbG1tS185WFR5UDBPb0FTSXM5enBWMDdxWjBxcWJRNDlNVlgyaUQ0U0d6aHE0NlFBTGp0WTJ0WEhOTG9WV2IwM2ZnSEx0RXZF?oc=5",
-      "source": "Santa Barbara News-Press",
-      "published": "2026-12-01T02:12:07+00:00",
-      "summary": "Private sector rocket launch workers at Vandenberg Space Force Base authorize union strike&nbsp;&nbsp;Santa Barbara News-Press",
-      "lang": "en"
-    },
-    {
-      "sector_id": "telecom",
-      "title": "米IDC社の「IDC MarketScape：Japan Enterprise Private 5G Solutions 2026 Vendor Assessment」でリーダーに選出 - NTTドコモビジネス",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXUE1qbGl4b2FzLWhWcE1YeklJVVFHMXdiTUF6MlJ3ajdUc2kzT2laQ3d2d1lCLXd3T081aUg2c3FULXBuZnA1WmNoSS1rRkFXWERiY0s0N0lzNmtIc0haM1lUTF9SNDNmM1kyYzlmMWs4OEFNVVFGUU12SQ?oc=5",
-      "source": "NTTドコモビジネス",
-      "published": "2026-12-01T02:02:28+00:00",
-      "summary": "米IDC社の「IDC MarketScape：Japan Enterprise Private 5G Solutions 2026 Vendor Assessment」でリーダーに選出&nbsp;&nbsp;NTTドコモビジネス",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "ai_semicon",
-      "title": "アンソロピックのCEO 次世代AIの開発ペース遅らせる考え",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84117",
-      "source": "NHK News (Business)",
-      "published": "2026-12-01T01:56:00+00:00",
-      "summary": "アメリカのAI新興企業「アンソロピック」は、安全対策を優先させる必要があるとして、次世代のAIモデルの開発プロセスを2027年1月まで遅らせると発表しました。そのうえで、人間が指示しなくてもAIがみず…",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "biotech",
-      "title": "China aims to double biomanufacturing output value by 2030 - China.org.cn",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVmx2Q2VQM2lKd0Nab09zakVOMTgwQXpjM1R4ZV9sMDVsRmluaE5nS2NldHZnZUprT0tEVnNpRjlhNHhGdm5EZUI2NzFzYTFHRGU2a0VTM0VySmNPUVBJcWNaMVlPSGliM3c?oc=5",
-      "source": "China.org.cn",
-      "published": "2026-12-01T01:52:19+00:00",
-      "summary": "China aims to double biomanufacturing output value by 2030&nbsp;&nbsp;China.org.cn",
-      "lang": "en"
-    },
-    {
-      "sector_id": "pharma",
-      "title": "アデランス オーガンテックと毛髪再生医療で戦略的提携 - 月刊「事業構想」オンライン",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb3lEXzBZN1V6Y20zZU4zTlA0WE05T3RjOUZHRDlMeFcyZm1uSWZDV2N5bVJ4V1l2N0JveG4yRU0xaHY5TnY0WlFJRTlBaERMWkdxZENmSnU0MGdfTzUtZU9yaHNqMEV0VTNLUkRGdEoyenc4UXJEZHo4N1dfbkEzNVZJbXlWUQ?oc=5",
-      "source": "月刊「事業構想」オンライン",
-      "published": "2026-12-01T01:10:58+00:00",
-      "summary": "アデランス オーガンテックと毛髪再生医療で戦略的提携&nbsp;&nbsp;月刊「事業構想」オンライン",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "materials",
-      "title": "「第22回国際レアアース会議 Metal Events」参加報告：カレント・トピックス - https://journal.jogmec.go.jp/index.html",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQkwtU25PRmhiYkVHOTdxeEVXdFhNQWMyZFFoS3N3QTF2UkJxRlpibGV0RGxsMUc2c0QzVWFKVGF3SEp5WWZWZHZxMkxOOG1Mdy1tdms5emc0Z2ZFbzYtbENwZjZ3MkJJTmdaZ1M0cHpUNGxyWVBEVjI3ajNyU0pYXw?oc=5",
-      "source": "https://journal.jogmec.go.jp/index.html",
-      "published": "2026-12-01T01:02:43+00:00",
-      "summary": "「第22回国際レアアース会議 Metal Events」参加報告：カレント・トピックス&nbsp;&nbsp;https://journal.jogmec.go.jp/index.html",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "shipbuilding",
-      "title": "「作業服がダサい！」バスガイドから函館の造船会社へ 会長が動いた [北海道] - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PcWpOV25La3dnaTIwNnVIT2s3cF9heGZCSW96d015VHAxTU45ZE1uWHFpTjYyemVYZVBtbUlrWDM3LUxuRXkyai1QdmVya2x2MldnOE00blVFSDZQYmF5S3VsM3FYSzQ?oc=5",
-      "source": "朝日新聞",
-      "published": "2026-12-01T01:00:00+00:00",
-      "summary": "「作業服がダサい！」バスガイドから函館の造船会社へ 会長が動いた [北海道]&nbsp;&nbsp;朝日新聞",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "port_logistics",
-      "title": "自動倉庫システムの世界市場（2026年～2032年）、市場規模（自動倉庫システム（AS/RS）、無人搬送車（AGV）、コンベアシステム、ロボティクス、ピック・トゥ・ライトシステム、仕分けシステム、自動パレタイジングシステム、自動ピッキングシステム、自動梱包システム、シャトルシ - Newscast.jp",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GZHBiYi1yQlI3SFdDNUJUdGdrUlI3cVAyU29GSy0xdHZORFRJZERGQWpHRHlKM253dDkxRGVCOTlHSkR4UnBrWUJUMXlPUVU?oc=5",
-      "source": "Newscast.jp",
-      "published": "2026-12-01T01:00:00+00:00",
-      "summary": "自動倉庫システムの世界市場（2026年～2032年）、市場規模（自動倉庫システム（AS/RS）、無人搬送車（AGV）、コンベアシステム、ロボティクス、ピック・トゥ・ライトシステム、仕分けシステム、自動パレタイジングシステム、自動ピッキングシステム、自動梱包システム、シャトルシ&nbsp;&nbsp;Newscast.jp",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "digital_cyber",
-      "title": "データセンターによる電力需要の増加は日本でも対応できる｜コラム - 自然エネルギー財団",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VV2E1YnVneVFCcnp4M0NjcGxBeUJ5WG5ncHdTZk1xZGRsS09nSGc1U1FuUklGMkVHdklFdTQ2RzZtMDJ0LUE5NGplalVLY2hiVkVteEZENEtLc3RzWlo2RVVkdWtlNGJjbmY3OUlNM09hNzlQTFpN?oc=5",
-      "source": "自然エネルギー財団",
-      "published": "2026-12-01T00:53:24+00:00",
-      "summary": "データセンターによる電力需要の増加は日本でも対応できる｜コラム&nbsp;&nbsp;自然エネルギー財団",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "content",
-      "title": "Anime x Mexico: The Power Level is Over 9,000! - City of Austin, Texas (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdmJRQzh2VmhUZUtiV1ZyYXE3ci1OSUUteEQxVDM0WXB2NVB2ZnhrUFIzcFVLTk9KbUV3QlpPaHhKLXYwNmt0cEdwWVZ3bzVNUU9Hcm1XN2E1R2Y5TEVUdjBIbGZHSS15TktTbHRuZUdOTk1SeXQwUEt1S1RSSEN5X193?oc=5",
-      "source": "City of Austin, Texas (.gov)",
-      "published": "2026-12-01T00:12:08+00:00",
-      "summary": "Anime x Mexico: The Power Level is Over 9,000!&nbsp;&nbsp;City of Austin, Texas (.gov)",
-      "lang": "en"
-    },
-    {
-      "sector_id": "materials",
-      "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed - news - Mongabay",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUE1UWRwX2RmNUV1eEE2RE9zY1FKNjVqdXF0dlBFNFQzMnhWYTgxd2FNdmhUUFQtRWUyWW45X1NFa2FzSGExMFFYazJITUhQVE5zWTJJSWw0UHJHaVJMb013Y0FxNVI4YWl5ZkRwUXh5N1daNEtBbTlkc3dONXlhX2RRSWpKYlRBS2xJR1BmU0llU0JDek9qWktiTW9ONkZyVlUtSThmRnhDN2x1Zjhocm1OMHFXc2otWWc1OUc1Y9IBxAFBVV95cUxQcXFFcmJzZFlxY3dCNkNkLV9kbHVaMWhCdkhBNHVpVGE4OThYeGFCOHF2eE1KN0dUcHZmUGQxNEE3NVhrYVFYaDVBTmhrZ3BzalNmVUVvWmJRXzk4cllmUUNDbFN4SGdyU1FUS3lZUHFiNkt3Sm5FVnJxWFluVlRQXzRTdU1ZMEJXRThGeHFZbUFJalhFZEFBdzVycXJ6M3pEVTRIazNTX29BTEV2bk1uOUxzYjlfOHczRUdHd0lyQWVWSHpD?oc=5",
-      "source": "news - Mongabay",
-      "published": "2026-12-01T00:11:39+00:00",
-      "summary": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed&nbsp;&nbsp;news - Mongabay",
-      "lang": "en"
-    },
-    {
-      "sector_id": "biotech",
-      "title": "ジェトロ初のバイオものづくり特化プログラム、参加スタートアップ6社を採択 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBseTdZZ3JFY2JyU0pGV1B0ZlFnY3VoZ0F6NnFpZGV6a3ZIcFRYZ2FwNUR2MWhqY2NVWE1xYmdMdDk3OUJfM251dUlsdlZJSHItRWtWQ3pfbXRlcENidklZUGZHQ1EtT1R5VHF2VXhic1FMUQ?oc=5",
-      "source": "Infoseek",
-      "published": "2026-11-30T23:40:00+00:00",
-      "summary": "ジェトロ初のバイオものづくり特化プログラム、参加スタートアップ6社を採択&nbsp;&nbsp;Infoseek",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "port_logistics",
-      "title": "阪神国際港湾株式会社とブルーアライアンス港提携に係る覚書を締結しました - 宮崎県",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWJNaEl4NzFBV2pVVXhDb1JIT1o5RHRCVUZaajhEOEprd1UxZE9qdm1XdHJ1MFk2MEdSYVk2T1BsNDR4dzQtM0pPWjE5RkMzRnloZ0hNZ3pGN0JVMGhGR3ZRWHpQQ3J3dm4yWUE5V0RUUTBTVEVuNldsaGlXc2RjN0tVMktJZC1IUlhsSlVxN2pvbDExc3c?oc=5",
-      "source": "宮崎県",
-      "published": "2026-11-30T23:39:03+00:00",
-      "summary": "阪神国際港湾株式会社とブルーアライアンス港提携に係る覚書を締結しました&nbsp;&nbsp;宮崎県",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "quantum",
-      "title": "Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction - Quantum Computing Report",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjhWVWNuV2FFbVVUUEMxX0lZNTRzRU40UzFMNXlaSlZCM0dsV1FVRzVJMTN5R0tVdGxLNVlVbnVOcU51ZF9zTEhXbWlYY2p3aVQ4Skp3RHNDRVhLZzlSRzVBVmNSTXZkNDRBbVQwWnhQVGNKUkl2SEpvTUZPUHcxRFA4eWc5eHV0RnUxR0RSdHh5NmV6dUVjX0JaNlFqWFRQcC1ZTW1PWlA1ZnFnTks0OWlFZk5vZ2l2TEtVWkpZQnQ0S09DLUZVYzdybDZfYlYwWU5xbDFEdG5Jd3dXWjNPcdIB5gFBVV95cUxOU2VvNUJlMUZDWU1hUzVhVHFmWlpNSmhuNzZzQ2xacGxpc1pQT1JFaUswQm5BOEZnYTNjTEtKaTJiQlk4ektCVU9JSjkxdUJfaE1HTW0ya3VmV1NTdFFXRjNvWDU1aTRWSlpuYUxTdlV4RHlob0wyNzVEeU16bGM2MEhNQlVFb3lhSHdJQ016RHA0RHY3aFJYc292QndwQ1RSa3cwdWoyMjBWUXVJRHllWGptWUxFVDEwcVJjeTRjeWNkVWUtMmJsTWpjbVF4VFZXMlJBalc3NlFaUjZ0TkoxVUVtd0xqZw?oc=5",
-      "source": "Quantum Computing Report",
-      "published": "2026-11-30T23:31:56+00:00",
-      "summary": "Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction&nbsp;&nbsp;Quantum Computing Report",
-      "lang": "en"
-    },
-    {
-      "sector_id": "aerospace",
-      "title": "Falcon 9 to launch Canadian radar satellite - Astronomy Magazine",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHJRX0RkbEU4LVRKVUR0MExabEtlZ00wU1VlUklQaEMxTmtoaWxYc3VsdFpCNUgxOE1hWk9lalpYWW9iMklKRFI4RmFETldMeWc1MkpjM2hRYmlaOElhQ2VEV0NBS0hMQlRRVXAwaEI1cnNCVlN4c0o2LV9JUENBaHdaYzVpY05rdmE3a1NvcldjOThtLThvb1Q4cDU?oc=5",
-      "source": "Astronomy Magazine",
-      "published": "2026-11-30T23:29:01+00:00",
-      "summary": "Falcon 9 to launch Canadian radar satellite&nbsp;&nbsp;Astronomy Magazine",
-      "lang": "en"
-    },
-    {
-      "sector_id": "telecom",
-      "title": "NTT, 1FINITY and NEC Develop and Demonstrate Optical Network Controller Technology for Open APN - NEC",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82S0lZeUxPZFo4ZzdaTzl5REZBWVp1N2RYZHlHZUFjekxIaGRkNENJNnRBUkJXdksxSFc2V0wwLU1SS1B2LS11eFJ2bzg0MzJ2c2RKZ2ozZ3JyTWsyVTJXR0JLYWE4c1Y1Q04w?oc=5",
-      "source": "NEC",
-      "published": "2026-11-30T23:20:44+00:00",
-      "summary": "NTT, 1FINITY and NEC Develop and Demonstrate Optical Network Controller Technology for Open APN&nbsp;&nbsp;NEC",
-      "lang": "en"
-    },
-    {
-      "sector_id": "quantum",
-      "title": "Modeling raindrops of all sizes—a quantum computing approach - Phys.org",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EUTQ2bHViU1UzOVpFWGdCV1FVN191TUFhanJaZzAyLXBLcGZ6RUJSbzFIbVFQTF9iaDdKS3psYUw2eWx2aFlNcWpSRFpXS0loaGxrZGFTbHVxRGpoQ09UX0xIVmNsNDlGZXV0VXhoLUliQldJLVE?oc=5",
-      "source": "Phys.org",
-      "published": "2026-11-30T23:20:06+00:00",
-      "summary": "Modeling raindrops of all sizes—a quantum computing approach&nbsp;&nbsp;Phys.org",
-      "lang": "en"
-    },
-    {
-      "sector_id": "telecom",
-      "title": "Physics-guided AI helps 6G networks train models and serve users on the same airwaves - Tech Xplore",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jWTBfMWxvNi14aEF3cm9Rd2lOUWtMU3ZNZDlPNWp1SVBUVlV1d21tMkJ3aHppYU1lWnVhNFVnVnEzdTRtZDMybG9acTRWY2ZreVBOeXlGaC0wbUlVZzlPV2tGYjN0cjh6My15T3gzZ1VfSGhkWTNUOQ?oc=5",
-      "source": "Tech Xplore",
-      "published": "2026-11-30T22:40:09+00:00",
-      "summary": "Physics-guided AI helps 6G networks train models and serve users on the same airwaves&nbsp;&nbsp;Tech Xplore",
-      "lang": "en"
-    },
-    {
-      "sector_id": "materials",
-      "title": "米政権、中国の事業環境「著しく悪化」－レアアース武器化も指摘 - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HQkNZVGg1VmUzU0NXWmR0TWNNX1BFODAwbGVYT00zNFBsXzlXM3l1aV80WERfMFQ0YVRsQ3dQVzB0bU56RXc3ZDNoNjVOV2UydERfbi1vbmJtMnBYMVRpNExCNTlleEZZTndNQ1dETjQwSVFV?oc=5",
-      "source": "TBS NEWS DIG",
-      "published": "2026-11-30T22:31:00+00:00",
-      "summary": "米政権、中国の事業環境「著しく悪化」－レアアース武器化も指摘&nbsp;&nbsp;TBS NEWS DIG",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "ai_semicon",
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "source": "MarketWatch (Top Stories)",
-      "published": "2026-11-30T22:30:00+00:00",
-      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-      "lang": "en"
-    },
-    {
-      "sector_id": "ai_semicon",
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-      "source": "MarketWatch (Top Stories)",
-      "published": "2026-11-30T22:29:00+00:00",
-      "summary": "December is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-      "lang": "en"
-    },
-    {
-      "sector_id": "biotech",
-      "title": "Bridging the talent gap, Part 1: Managing misalignment - BioProcess International",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXU1LW9CWk9wRlNtNG4xakowV1JoRkl2WEp4Z1VHcm04N096eUV1OFppaWUydFNrX0FDcW8yM0w4c0JzYVJoZVA0U2l3LTA5WlpaRjJJMW8yZzZZTGt5WkhPMUoyVWtjRTJ4THZaWXhKUmphaklkSWlDWU5vM3hWZmpsU25UdmtnUE5NaTlRd3E5TWtSMXd6aTQ5SGhtczNfVHc?oc=5",
-      "source": "BioProcess International",
-      "published": "2026-11-30T22:26:54+00:00",
-      "summary": "Bridging the talent gap, Part 1: Managing misalignment&nbsp;&nbsp;BioProcess International",
-      "lang": "en"
-    },
-    {
-      "sector_id": "defense",
-      "title": "Defense Industry Dialogue 2026 - Latham & Watkins LLP",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40WVBySHllbi1WUHU3TUpWM1VNV2taell0U2pEdHh6MVNFLXZSM2tqdFJEQWFPVlBzMElaOXo2QlNqY2dHVkdzSXU4RXB0dGVTU19jbTNmdWhmTE9XWXFJejRKYVdsSE4zSDhuZ3RB?oc=5",
-      "source": "Latham & Watkins LLP",
-      "published": "2026-11-30T22:17:30+00:00",
-      "summary": "Defense Industry Dialogue 2026&nbsp;&nbsp;Latham & Watkins LLP",
-      "lang": "en"
-    },
-    {
-      "sector_id": "ai_semicon",
-      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "source": "MarketWatch (Top Stories)",
-      "published": "2026-11-30T22:08:00+00:00",
-      "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
-      "lang": "en"
-    },
-    {
-      "sector_id": "content",
-      "title": "Netflix Doubles Down on Anime With a Dedicated Hub on Home Screens Worldwide - The Hollywood Reporter",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ0djV2c1Sk9QX2NFRWVROUJONnVGb1RnSGMtMVRpZnl3YmxrU0dPcDlQS1U0YWNqcVcxeXYwNUdPQUVQYnJqc29zMmJOaUk4bUlIc2pVWDJJSnBPc0ZHRUVCdW1wc2lWSkJRSHdtS245Tl9naVZOdExCUzNiN3NWTmNLdXpkRGZtX0R6SVp6TTdzeEZNRmVMNGR5cnEzUQ?oc=5",
-      "source": "The Hollywood Reporter",
-      "published": "2026-11-30T22:01:25+00:00",
-      "summary": "Netflix Doubles Down on Anime With a Dedicated Hub on Home Screens Worldwide&nbsp;&nbsp;The Hollywood Reporter",
-      "lang": "en"
-    },
-    {
-      "sector_id": "shipbuilding",
-      "title": "After the Midterms, Allied Shipbuilding Cooperation Faces New Hurdles and Opportunities - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOEF2TFREMFJvZ283a0VvTEVpM1czNVlfMGE0cW13LWhkQjJJY2ljdk50MU02STBIdlNQRkdNbk9lU0xDR0N3azZrR08yV1B1ems5UFVvcGxDajFJX3RaTjREbmxZQzk1dGtIcXlHRFhuQ2preTBTSHNCeHFyWG9oQUNXallNWGpmRnM2bk40QXVGZzYzMUM5VGNWU28xMGRNUHZxQnloaXdyMEpKRkx4UWlEeVFXNWdlQzJv?oc=5",
-      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "published": "2026-11-30T21:56:55+00:00",
-      "summary": "After the Midterms, Allied Shipbuilding Cooperation Faces New Hurdles and Opportunities&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "lang": "en"
-    },
-    {
-      "sector_id": "ai_semicon",
-      "title": "These were the worst-performing stocks during a November marked by market mood swings",
-      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-      "source": "MarketWatch (Top Stories)",
-      "published": "2026-11-30T21:56:00+00:00",
-      "summary": "The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.",
-      "lang": "en"
-    },
-    {
-      "sector_id": "aerospace",
-      "title": "When is the next Florida rocket launch? Liftoff coming this week - Florida Today",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNkE2RmMtSllvbjY5VTZ4WUpMRmhic0RiMzNlcmpCM1FJXzdGbnF4WEhLazVGZGJEWXgyR2QwUUZ6eGJfWmpaTjAxT0hndDZLYm13dnlOWWFCbk0xOVNoZktkTVZaZEtSbXNmMGlUUGNKUE9VS1RrcWpVSEhlb2V0dkdmMUtzSlo3SUg5LVVWRHlHWGJEZF9nRmFpb0gyQ2pFS3poWXJUODdDOXU0dVoyajVuSDNWcmFKUXVMTXRIY3pub2NLdG00eUhVSER4SFNkdVNkQjhoX2M0Sm80eG9QdUF3dzlzVDJjTTVseVhPQkpPUEF1SGZkOUpWMVhRVGhIZWJnWlJZM0Jpdw?oc=5",
-      "source": "Florida Today",
-      "published": "2026-11-30T21:39:00+00:00",
-      "summary": "When is the next Florida rocket launch? Liftoff coming this week&nbsp;&nbsp;Florida Today",
-      "lang": "en"
-    },
-    {
-      "sector_id": "aerospace",
-      "title": "Kepler Raises $430M for Space Data Relay Infrastructure - Via Satellite",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkpMWFZVY3ViSnJWRTJuNTBNdkprWGxQWFRzV0NUZXJsV2RxdTlhTGxnWTNoR01tNUhxcFFlalFkYjA0OThlZWNsSmhMUjVjQ2NQMDlLMjU5b0VMOVJqaFR2cTJmVXhGR29mYTdadjBaNGlxdjJ1dWt3Z19ubTEyaVBONHppUVd1N0hQOUI2LWNfcDhWYURzRDJqc2NCbFBkSWVMVHJTZ2w?oc=5",
-      "source": "Via Satellite",
-      "published": "2026-11-30T21:23:51+00:00",
-      "summary": "Kepler Raises $430M for Space Data Relay Infrastructure&nbsp;&nbsp;Via Satellite",
-      "lang": "en"
-    },
-    {
-      "sector_id": "energy_gx",
-      "title": "フィルム型ペロブスカイト太陽電池48枚…JR東日本、品川駅ホーム屋根で来年使用開始 - ニュースイッチ by 日刊工業新聞社",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE56aDdlejlFUHBoMEx1a0pfdGNRWmRsQVJyQlZFZnd0dzVwQ1VYTWlpaXhIRHdyRHhfNDB3WTFQcXdWZw?oc=5",
-      "source": "ニュースイッチ by 日刊工業新聞社",
-      "published": "2026-11-30T21:00:00+00:00",
-      "summary": "フィルム型ペロブスカイト太陽電池48枚…JR東日本、品川駅ホーム屋根で来年使用開始&nbsp;&nbsp;ニュースイッチ by 日刊工業新聞社",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "defense",
-      "title": "Rafael chairman warns NIS 20 billion defense industry debt threatens Israel's economic standing - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zMFlKNUpnX1duNTJSUmV5WkdGTmFMMjZKXzlTbFdtWVdFMXNwOC1HUkxTTjBFTzdQdXRYc1RyLTdxVWhQeDhISGtGd3NDYzNOMl9CdV9fd0g2V09OTVhWandBMGRwTEdSNU9vc2tB?oc=5",
-      "source": "The Jerusalem Post",
-      "published": "2026-11-30T20:55:44+00:00",
-      "summary": "Rafael chairman warns NIS 20 billion defense industry debt threatens Israel's economic standing&nbsp;&nbsp;The Jerusalem Post",
-      "lang": "en"
-    },
-    {
-      "sector_id": "port_logistics",
-      "title": "浚渫・港湾土木で海運守る 自社船を保有、人財育てる - 経済界ウェブ",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZEMzdi16U1NkWV9fWURaWGFVNlZfdEZXNDZLOV9DbGRrVVJ1a0pCOVRsZ0pvSURoQXJmS3JyUGptcGdYQmV0Sm9xdVg4dFg0Rkhr?oc=5",
-      "source": "経済界ウェブ",
-      "published": "2026-11-30T20:50:43+00:00",
-      "summary": "浚渫・港湾土木で海運守る 自社船を保有、人財育てる&nbsp;&nbsp;経済界ウェブ",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "content",
-      "title": "10 Most Anticipated Anime Coming Winter 2027 - Comic Book Resources",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GRC1tUkxyeFlEblN4dGhZNU5jNkJKWVh6MENyb1Ztd0RPajZ5bUczd1B5RjRwYWM5a3VvWDhIb2s0SmdUYmJpSmhrdVZvbjJ4c3hIbkItNm1WejJjbUtMdmpjb1VkZw?oc=5",
-      "source": "Comic Book Resources",
-      "published": "2026-11-30T20:16:12+00:00",
-      "summary": "10 Most Anticipated Anime Coming Winter 2027&nbsp;&nbsp;Comic Book Resources",
-      "lang": "en"
-    },
-    {
-      "sector_id": "materials",
-      "title": "トランプ政権が米企業に警告、中国の事業環境は「著しく悪化」－レアアース武器化も指摘 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yMmFIZ212TUQ1aXprSXlEYlpndUQ1RzR5V29ubTN0R1d0eXB0dGpMV042b0otRkg1UU1Gb0xjdjJTS0pyU2lmYzNkT1F2c1lFMlMxOW9Gb2ZBZHd1SzhnZW5jTURrb1JMS2JqMVZGcEhMcWM3VG1F?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-11-30T20:14:33+00:00",
-      "summary": "トランプ政権が米企業に警告、中国の事業環境は「著しく悪化」－レアアース武器化も指摘&nbsp;&nbsp;Bloomberg.com",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "fusion",
-      "title": "スターライトエンジン、核融合発電で連携組織 57社と協業 - 日刊工業新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10TVdvQmdCb2xmTldTLXdrTVpUS2tzZmNTanV3elN3dzJnM2VRTUJBeVZnREtCbTc3UzhxaVFIeFkwd0pWcTV3Tm80dXB4TURmLXZ5YWdxWWw?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-30T20:00:00+00:00",
-      "summary": "スターライトエンジン、核融合発電で連携組織 57社と協業&nbsp;&nbsp;日刊工業新聞",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "ocean",
-      "title": "Maritime Domain Awareness: Fusing Canada’s Sensor Networks - Canadian Defence Review",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTlHRmRSeHBRdnBncUlSdHd5bGpNdlNGZlc1VTR1VXQyLVlLSzYxcEo1dmVmbzRLYkZtYV80bExTU1Mtd3pKYjhvYkVBZ1hFU1hEMDRxT1U0dWh2R2hHS2h2eU5KZ09nNFhZazAwMi1Gb0kzTnRJczNBanprVk1Zem9NX2lxOFlSeVN0VHVWTEhWSlRQR3c?oc=5",
-      "source": "Canadian Defence Review",
-      "published": "2026-11-30T18:37:10+00:00",
-      "summary": "Maritime Domain Awareness: Fusing Canada’s Sensor Networks&nbsp;&nbsp;Canadian Defence Review",
-      "lang": "en"
-    },
-    {
-      "sector_id": "shipbuilding",
-      "title": "AISI Urges Passage of American Shipbuilding Investment Act - American Iron and Steel Institute",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjNTcEFJSTU5aXNiMEVlZ0lGQW9GdENGWUlfRk8taXlTS0xSYWtBZTVxZ0EwXzZIVGMxV3VYRi1XZ0xYcHhKckhrUVotOFRTTjA1ZXlmaVpicW9pYzJKRjhNbUlwQ2dGZ05GZGYwaVBoTURVX0dreXFMdXV6VUZlUnRRT0lCclIycC03TEdPMzFTNnc?oc=5",
-      "source": "American Iron and Steel Institute",
-      "published": "2026-11-30T18:36:53+00:00",
-      "summary": "AISI Urges Passage of American Shipbuilding Investment Act&nbsp;&nbsp;American Iron and Steel Institute",
-      "lang": "en"
-    },
-    {
-      "sector_id": "biotech",
-      "title": "ジェトロ初のバイオものづくり特化プログラム、参加スタートアップ6社を採択 - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05VWlfZmQtYXpRcklrVkJ0ZTl2bThmeVBMOEszbE5UT3ZwNWdGZTdfNzNVNXMyQ1llZDZpa1kzcERQR1E4a2dhR293RlVQUFViRHhpbV9rXzFYdTYyd2pZVV96T1NtNXdvRk0zVFRuc3FXQlBM?oc=5",
-      "source": "Excite エキサイト",
-      "published": "2026-11-30T17:45:00+00:00",
-      "summary": "ジェトロ初のバイオものづくり特化プログラム、参加スタートアップ6社を採択&nbsp;&nbsp;Excite エキサイト",
-      "lang": "ja"
-    },
-    {
-      "sector_id": "ocean",
-      "title": "Beyond BrahMos: India, Philippines explore joint defence manufacturing - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1FSMl83WWtma3NrNjE2M0Q0OF9yWXdEQ3NNV0hDWkRTa1d5QVppcEQ2TVRYbEM4TnlINXhmMWtLNFR2TGltQ2FUMmx2cEFkM1E2cGttMW1mdVltbmszeUtuNFpqUTJNVnkzLThOQWVoaXNMVWQ2V1pGR1k3WjZfbmIyUHY1NFpLYkQzeWJtS0w5akxUeEhHSUJGaGd5TkE5dEZBV0xEV0NJb0FTTGQzWEhYaE4ySC1nWGN30gHIAUFVX3lxTE1VSE5LeENVMHk3X19kZ1VneFhJelBmbzJtLVhxeTFrYUgxaTRGYUtfTnh5R0NfN04tSjRwZWF1WDE0Wk1yUEpHYlZCclZBTzZKR3A2WGlPRTkyUF9XT3diYk9VU2N3YVpyOFU2SkhZQzV1UlBFcU42ajZWS0lkZ2dtdWRYa1Y0NFFYQjdpOW1fdmRDZ1hLcVRjS3ZUbnFTNkZiSHZBd0RfaTQ1ZXBrR0NkV0VjUXRWWmozdnRDTWJtampJakM1MVA0?oc=5",
-      "source": "The New Indian Express",
-      "published": "2026-11-30T13:51:04+00:00",
-      "summary": "Beyond BrahMos: India, Philippines explore joint defence manufacturing&nbsp;&nbsp;The New Indian Express",
-      "lang": "en"
-    },
-    {
-      "sector_id": "fusion",
-      "title": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma - Interesting Engineering",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
-      "source": "Interesting Engineering",
-      "published": "2026-11-30T13:05:00+00:00",
-      "summary": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma&nbsp;&nbsp;Interesting Engineering",
-      "lang": "en"
-    },
-    {
-      "sector_id": "fusion",
-      "title": "Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module - NucNet",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRoWV82X2xOVXl6dWdDTUZVaDJnWlpHSkd1V1VEWk5XcU5WY2VuWnQ3OXpmRGpYMm1Jb0ZIN0FjdUJWNThrMVNyNWJReDdpd1VUWXlmeWtSbG1VWHFHYUEyQkszR2xfM3NYWHJPZF9KWUlhUThQY1JQV19CYlV1S2sydDhYSVpNOEc1aXNZZTFsNnpDaXFNWktuNzFGZmpya1lDdHRWdmEzUEgybmZj?oc=5",
-      "source": "NucNet",
-      "published": "2026-11-30T11:42:39+00:00",
-      "summary": "Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module&nbsp;&nbsp;NucNet",
-      "lang": "en"
     }
   ]
 }
