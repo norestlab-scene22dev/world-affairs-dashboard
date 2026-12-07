@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:43:35.232947+00:00",
+  "generated_at": "2026-12-07T04:02:51.252659+00:00",
   "sectors": [
     {
       "sector_id": "foodtech",
@@ -8,8 +8,8 @@
         {
           "ticker": "2802.T",
           "name": "AJINOMOTO CO INC",
-          "price": 4344.0,
-          "change_pct": -2.82,
+          "price": 4296.0,
+          "change_pct": -1.1,
           "currency": "JPY"
         },
         {
@@ -22,61 +22,12 @@
         {
           "ticker": "2914.T",
           "name": "JAPAN TOBACCO INC",
-          "price": 6088.0,
-          "change_pct": -0.51,
+          "price": 6188.0,
+          "change_pct": 1.64,
           "currency": "JPY"
         }
       ],
-      "avg_change_pct": 6.33
-    },
-    {
-      "sector_id": "ai_semicon",
-      "name_ja": "AI・半導体",
-      "stocks": [
-        {
-          "ticker": "8035.T",
-          "name": "TOKYO ELECTRON",
-          "price": 8536.0,
-          "change_pct": -6.91,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "6857.T",
-          "name": "ADVANTEST CORP",
-          "price": 27950.0,
-          "change_pct": -5.83,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "6758.T",
-          "name": "SONY GROUP CORPORATION",
-          "price": 4247.0,
-          "change_pct": -2.12,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "NVDA",
-          "name": "NVIDIA Corporation",
-          "price": 138.81,
-          "change_pct": -7.81,
-          "currency": "USD"
-        },
-        {
-          "ticker": "TSM",
-          "name": "Taiwan Semiconductor Manufactur",
-          "price": 358.41,
-          "change_pct": -4.69,
-          "currency": "USD"
-        },
-        {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices, Inc.",
-          "price": 451.14,
-          "change_pct": -8.01,
-          "currency": "USD"
-        }
-      ],
-      "avg_change_pct": -5.89
+      "avg_change_pct": 7.62
     },
     {
       "sector_id": "quantum",
@@ -85,8 +36,8 @@
         {
           "ticker": "6702.T",
           "name": "FUJITSU",
-          "price": 3931.0,
-          "change_pct": 5.36,
+          "price": 3999.0,
+          "change_pct": 1.73,
           "currency": "JPY"
         },
         {
@@ -111,140 +62,56 @@
           "currency": "USD"
         }
       ],
-      "avg_change_pct": -4.48
+      "avg_change_pct": -5.39
     },
     {
-      "sector_id": "shipbuilding",
-      "name_ja": "造船",
+      "sector_id": "ai_semicon",
+      "name_ja": "AI・半導体",
       "stocks": [
         {
-          "ticker": "7003.T",
-          "name": "MITSUI E&S CO LTD",
-          "price": 3460.0,
-          "change_pct": -3.41,
+          "ticker": "8035.T",
+          "name": "TOKYO ELECTRON",
+          "price": 8374.0,
+          "change_pct": -1.9,
           "currency": "JPY"
         },
         {
-          "ticker": "7012.T",
-          "name": "KAWASAKI HEAVY INDUSTRIES",
-          "price": 1771.5,
-          "change_pct": -1.91,
+          "ticker": "6857.T",
+          "name": "ADVANTEST CORP",
+          "price": 28060.0,
+          "change_pct": 0.39,
           "currency": "JPY"
         },
         {
-          "ticker": "7014.T",
-          "name": "NAMURA SHIPBUILDING CO",
-          "price": 3585.0,
-          "change_pct": -4.4,
-          "currency": "JPY"
-        }
-      ],
-      "avg_change_pct": -3.24
-    },
-    {
-      "sector_id": "materials",
-      "name_ja": "マテリアル(重要鉱物・部素材)",
-      "stocks": [
-        {
-          "ticker": "5401.T",
-          "name": "NIPPON STEEL CORPORATION",
-          "price": 683.7,
-          "change_pct": -1.44,
+          "ticker": "6758.T",
+          "name": "SONY GROUP CORPORATION",
+          "price": 4238.0,
+          "change_pct": -0.21,
           "currency": "JPY"
         },
         {
-          "ticker": "5713.T",
-          "name": "SUMITOMO METAL MINING CO",
-          "price": 6273.0,
-          "change_pct": -5.27,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "MP",
-          "name": "MP Materials Corp.",
-          "price": 39.66,
-          "change_pct": -5.16,
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "price": 138.81,
+          "change_pct": -7.81,
           "currency": "USD"
         },
         {
-          "ticker": "5406.T",
-          "name": "KOBE STEEL",
-          "price": 1957.0,
-          "change_pct": -0.99,
-          "currency": "JPY"
-        }
-      ],
-      "avg_change_pct": -3.21
-    },
-    {
-      "sector_id": "aerospace",
-      "name_ja": "航空・宇宙",
-      "stocks": [
-        {
-          "ticker": "7013.T",
-          "name": "IHI CORPORATION",
-          "price": 2561.0,
-          "change_pct": -1.86,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "7011.T",
-          "name": "MITSUBISHI HEAVY INDUSTRIES",
-          "price": 3037.0,
-          "change_pct": -2.32,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "BA",
-          "name": "Boeing Company (The)",
-          "price": 169.49,
-          "change_pct": -2.35,
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor Manufactur",
+          "price": 358.41,
+          "change_pct": -4.69,
           "currency": "USD"
         },
         {
-          "ticker": "RKLB",
-          "name": "Rocket Lab Corporation",
-          "price": 55.93,
-          "change_pct": -6.98,
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices, Inc.",
+          "price": 451.14,
+          "change_pct": -8.01,
           "currency": "USD"
-        },
-        {
-          "ticker": "9348.T",
-          "name": "ISPACE INC",
-          "price": 346.0,
-          "change_pct": -2.26,
-          "currency": "JPY"
         }
       ],
-      "avg_change_pct": -3.15
-    },
-    {
-      "sector_id": "disaster_resilience",
-      "name_ja": "防災・国土強靱化",
-      "stocks": [
-        {
-          "ticker": "1801.T",
-          "name": "TAISEI CORP",
-          "price": 11490.0,
-          "change_pct": -3.2,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "1802.T",
-          "name": "OBAYASHI CORP",
-          "price": 3459.0,
-          "change_pct": -1.98,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "1812.T",
-          "name": "KAJIMA CORP",
-          "price": 4707.0,
-          "change_pct": -3.7,
-          "currency": "JPY"
-        }
-      ],
-      "avg_change_pct": -2.96
+      "avg_change_pct": -3.7
     },
     {
       "sector_id": "digital_cyber",
@@ -253,8 +120,8 @@
         {
           "ticker": "4307.T",
           "name": "NOMURA RESEARCH INSTITUTE",
-          "price": 7223.0,
-          "change_pct": 3.93,
+          "price": 7434.0,
+          "change_pct": 2.92,
           "currency": "JPY"
         },
         {
@@ -279,7 +146,49 @@
           "currency": "USD"
         }
       ],
-      "avg_change_pct": 2.92
+      "avg_change_pct": 2.67
+    },
+    {
+      "sector_id": "aerospace",
+      "name_ja": "航空・宇宙",
+      "stocks": [
+        {
+          "ticker": "7013.T",
+          "name": "IHI CORPORATION",
+          "price": 2570.5,
+          "change_pct": 0.37,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "7011.T",
+          "name": "MITSUBISHI HEAVY INDUSTRIES",
+          "price": 3020.0,
+          "change_pct": -0.56,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "BA",
+          "name": "Boeing Company (The)",
+          "price": 169.49,
+          "change_pct": -2.35,
+          "currency": "USD"
+        },
+        {
+          "ticker": "RKLB",
+          "name": "Rocket Lab Corporation",
+          "price": 55.93,
+          "change_pct": -6.98,
+          "currency": "USD"
+        },
+        {
+          "ticker": "9348.T",
+          "name": "ISPACE INC",
+          "price": 345.0,
+          "change_pct": -0.29,
+          "currency": "JPY"
+        }
+      ],
+      "avg_change_pct": -1.96
     },
     {
       "sector_id": "fusion",
@@ -288,8 +197,8 @@
         {
           "ticker": "7011.T",
           "name": "MITSUBISHI HEAVY INDUSTRIES",
-          "price": 3037.0,
-          "change_pct": -2.32,
+          "price": 3020.0,
+          "change_pct": -0.56,
           "currency": "JPY"
         },
         {
@@ -300,63 +209,7 @@
           "currency": "USD"
         }
       ],
-      "avg_change_pct": -2.65
-    },
-    {
-      "sector_id": "ocean",
-      "name_ja": "海洋",
-      "stocks": [
-        {
-          "ticker": "7003.T",
-          "name": "MITSUI E&S CO LTD",
-          "price": 3460.0,
-          "change_pct": -3.41,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "6503.T",
-          "name": "MITSUBISHI ELECTRIC CORP",
-          "price": 5009.0,
-          "change_pct": -1.75,
-          "currency": "JPY"
-        }
-      ],
-      "avg_change_pct": -2.58
-    },
-    {
-      "sector_id": "energy_gx",
-      "name_ja": "資源・エネルギー安全保障・GX",
-      "stocks": [
-        {
-          "ticker": "5020.T",
-          "name": "ENEOS HOLDINGS INC",
-          "price": 1239.0,
-          "change_pct": -2.21,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "9502.T",
-          "name": "CHUBU ELECTRIC POWER CO INC",
-          "price": 2537.5,
-          "change_pct": -1.48,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "FSLR",
-          "name": "First Solar, Inc.",
-          "price": 149.66,
-          "change_pct": -2.32,
-          "currency": "USD"
-        },
-        {
-          "ticker": "NEE",
-          "name": "NextEra Energy, Inc.",
-          "price": 87.44,
-          "change_pct": 0.0,
-          "currency": "USD"
-        }
-      ],
-      "avg_change_pct": -1.5
+      "avg_change_pct": -1.77
     },
     {
       "sector_id": "pharma",
@@ -365,15 +218,15 @@
         {
           "ticker": "4502.T",
           "name": "TAKEDA PHARMACEUTICAL CO LTD",
-          "price": 7394.0,
-          "change_pct": -0.26,
+          "price": 7399.0,
+          "change_pct": 0.07,
           "currency": "JPY"
         },
         {
           "ticker": "4519.T",
           "name": "CHUGAI PHARMACEUTICAL CO",
-          "price": 7454.0,
-          "change_pct": 0.26,
+          "price": 7468.0,
+          "change_pct": 0.19,
           "currency": "JPY"
         },
         {
@@ -391,7 +244,35 @@
           "currency": "USD"
         }
       ],
-      "avg_change_pct": 1.23
+      "avg_change_pct": 1.29
+    },
+    {
+      "sector_id": "disaster_resilience",
+      "name_ja": "防災・国土強靱化",
+      "stocks": [
+        {
+          "ticker": "1801.T",
+          "name": "TAISEI CORP",
+          "price": 11375.0,
+          "change_pct": -1.0,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "1802.T",
+          "name": "OBAYASHI CORP",
+          "price": 3408.0,
+          "change_pct": -1.47,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "1812.T",
+          "name": "KAJIMA CORP",
+          "price": 4688.0,
+          "change_pct": -0.4,
+          "currency": "JPY"
+        }
+      ],
+      "avg_change_pct": -0.96
     },
     {
       "sector_id": "telecom",
@@ -401,28 +282,28 @@
           "ticker": "9432.T",
           "name": "NTT INC",
           "price": 173.5,
-          "change_pct": 2.3,
+          "change_pct": 0.0,
           "currency": "JPY"
         },
         {
           "ticker": "9433.T",
           "name": "KDDI CORPORATION",
-          "price": 2802.0,
-          "change_pct": -0.59,
+          "price": 2839.5,
+          "change_pct": 1.34,
           "currency": "JPY"
         },
         {
           "ticker": "9434.T",
           "name": "SOFTBANK CORP.",
-          "price": 240.8,
-          "change_pct": 1.3,
+          "price": 240.3,
+          "change_pct": -0.21,
           "currency": "JPY"
         },
         {
           "ticker": "6701.T",
           "name": "NEC CORP",
-          "price": 5179.0,
-          "change_pct": 2.51,
+          "price": 5319.0,
+          "change_pct": 2.7,
           "currency": "JPY"
         },
         {
@@ -433,7 +314,7 @@
           "currency": "USD"
         }
       ],
-      "avg_change_pct": 1.18
+      "avg_change_pct": 0.84
     },
     {
       "sector_id": "content",
@@ -442,22 +323,22 @@
         {
           "ticker": "9697.T",
           "name": "CAPCOM CO LTD",
-          "price": 4359.0,
-          "change_pct": 0.28,
+          "price": 4330.0,
+          "change_pct": -0.67,
           "currency": "JPY"
         },
         {
           "ticker": "9766.T",
           "name": "KONAMI GROUP CORPORATION",
-          "price": 30900.0,
-          "change_pct": 1.41,
+          "price": 31170.0,
+          "change_pct": 0.87,
           "currency": "JPY"
         },
         {
           "ticker": "7832.T",
           "name": "BANDAI NAMCO HOLDINGS INC",
-          "price": 7135.0,
-          "change_pct": -1.29,
+          "price": 7167.0,
+          "change_pct": 0.45,
           "currency": "JPY"
         },
         {
@@ -475,7 +356,91 @@
           "currency": "USD"
         }
       ],
-      "avg_change_pct": -0.51
+      "avg_change_pct": -0.46
+    },
+    {
+      "sector_id": "port_logistics",
+      "name_ja": "港湾ロジスティクス",
+      "stocks": [
+        {
+          "ticker": "9101.T",
+          "name": "NIPPON YUSEN KABUSHIKI KAISHA",
+          "price": 6923.0,
+          "change_pct": 0.0,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "9104.T",
+          "name": "MITSUI O.S.K. LINES LTD",
+          "price": 6936.0,
+          "change_pct": 0.55,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "9143.T",
+          "name": "SG HOLDINGS CO LTD",
+          "price": 1676.0,
+          "change_pct": 0.72,
+          "currency": "JPY"
+        }
+      ],
+      "avg_change_pct": 0.42
+    },
+    {
+      "sector_id": "ocean",
+      "name_ja": "海洋",
+      "stocks": [
+        {
+          "ticker": "7003.T",
+          "name": "MITSUI E&S CO LTD",
+          "price": 3460.0,
+          "change_pct": 0.0,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "6503.T",
+          "name": "MITSUBISHI ELECTRIC CORP",
+          "price": 4968.0,
+          "change_pct": -0.82,
+          "currency": "JPY"
+        }
+      ],
+      "avg_change_pct": -0.41
+    },
+    {
+      "sector_id": "energy_gx",
+      "name_ja": "資源・エネルギー安全保障・GX",
+      "stocks": [
+        {
+          "ticker": "5020.T",
+          "name": "ENEOS HOLDINGS INC",
+          "price": 1257.5,
+          "change_pct": 1.49,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "9502.T",
+          "name": "CHUBU ELECTRIC POWER CO INC",
+          "price": 2526.0,
+          "change_pct": -0.45,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "FSLR",
+          "name": "First Solar, Inc.",
+          "price": 149.66,
+          "change_pct": -2.32,
+          "currency": "USD"
+        },
+        {
+          "ticker": "NEE",
+          "name": "NextEra Energy, Inc.",
+          "price": 87.44,
+          "change_pct": 0.0,
+          "currency": "USD"
+        }
+      ],
+      "avg_change_pct": -0.32
     },
     {
       "sector_id": "defense",
@@ -484,15 +449,15 @@
         {
           "ticker": "7011.T",
           "name": "MITSUBISHI HEAVY INDUSTRIES",
-          "price": 3037.0,
-          "change_pct": -2.32,
+          "price": 3020.0,
+          "change_pct": -0.56,
           "currency": "JPY"
         },
         {
           "ticker": "7012.T",
           "name": "KAWASAKI HEAVY INDUSTRIES",
-          "price": 1771.5,
-          "change_pct": -1.91,
+          "price": 1763.0,
+          "change_pct": -0.48,
           "currency": "JPY"
         },
         {
@@ -517,7 +482,7 @@
           "currency": "USD"
         }
       ],
-      "avg_change_pct": -0.45
+      "avg_change_pct": 0.19
     },
     {
       "sector_id": "biotech",
@@ -526,40 +491,75 @@
         {
           "ticker": "4519.T",
           "name": "CHUGAI PHARMACEUTICAL CO",
-          "price": 7454.0,
-          "change_pct": 0.26,
+          "price": 7468.0,
+          "change_pct": 0.19,
           "currency": "JPY"
         }
       ],
-      "avg_change_pct": 0.26
+      "avg_change_pct": 0.19
     },
     {
-      "sector_id": "port_logistics",
-      "name_ja": "港湾ロジスティクス",
+      "sector_id": "materials",
+      "name_ja": "マテリアル(重要鉱物・部素材)",
       "stocks": [
         {
-          "ticker": "9101.T",
-          "name": "NIPPON YUSEN KABUSHIKI KAISHA",
-          "price": 6923.0,
-          "change_pct": -0.89,
+          "ticker": "5401.T",
+          "name": "NIPPON STEEL CORPORATION",
+          "price": 698.8,
+          "change_pct": 2.21,
           "currency": "JPY"
         },
         {
-          "ticker": "9104.T",
-          "name": "MITSUI O.S.K. LINES LTD",
-          "price": 6898.0,
-          "change_pct": -1.17,
+          "ticker": "5713.T",
+          "name": "SUMITOMO METAL MINING CO",
+          "price": 6342.0,
+          "change_pct": 1.1,
           "currency": "JPY"
         },
         {
-          "ticker": "9143.T",
-          "name": "SG HOLDINGS CO LTD",
-          "price": 1664.0,
-          "change_pct": 1.93,
+          "ticker": "MP",
+          "name": "MP Materials Corp.",
+          "price": 39.66,
+          "change_pct": -5.16,
+          "currency": "USD"
+        },
+        {
+          "ticker": "5406.T",
+          "name": "KOBE STEEL",
+          "price": 1981.5,
+          "change_pct": 1.25,
           "currency": "JPY"
         }
       ],
-      "avg_change_pct": -0.04
+      "avg_change_pct": -0.15
+    },
+    {
+      "sector_id": "shipbuilding",
+      "name_ja": "造船",
+      "stocks": [
+        {
+          "ticker": "7003.T",
+          "name": "MITSUI E&S CO LTD",
+          "price": 3460.0,
+          "change_pct": 0.0,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "7012.T",
+          "name": "KAWASAKI HEAVY INDUSTRIES",
+          "price": 1763.0,
+          "change_pct": -0.48,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "7014.T",
+          "name": "NAMURA SHIPBUILDING CO",
+          "price": 3590.0,
+          "change_pct": 0.14,
+          "currency": "JPY"
+        }
+      ],
+      "avg_change_pct": -0.11
     }
   ]
 }
