@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:59:26.641485+00:00",
+  "generated_at": "2026-12-19T01:57:00.934615+00:00",
   "sectors": [
     {
       "sector_id": "ai_semicon",
@@ -8,22 +8,22 @@
         {
           "ticker": "8035.T",
           "name": "TOKYO ELECTRON",
-          "price": 8713.0,
-          "change_pct": 1.4,
+          "price": 8606.0,
+          "change_pct": 0.15,
           "currency": "JPY"
         },
         {
           "ticker": "6857.T",
           "name": "ADVANTEST CORP",
-          "price": 29280.0,
-          "change_pct": 4.93,
+          "price": 29285.0,
+          "change_pct": 4.95,
           "currency": "JPY"
         },
         {
           "ticker": "6758.T",
           "name": "SONY GROUP CORPORATION",
-          "price": 4136.0,
-          "change_pct": 1.97,
+          "price": 4084.0,
+          "change_pct": 0.69,
           "currency": "JPY"
         },
         {
@@ -57,8 +57,8 @@
         {
           "ticker": "4307.T",
           "name": "NOMURA RESEARCH INSTITUTE",
-          "price": 7092.0,
-          "change_pct": -1.09,
+          "price": 7142.0,
+          "change_pct": -0.39,
           "currency": "JPY"
         },
         {
@@ -92,29 +92,29 @@
         {
           "ticker": "9432.T",
           "name": "NTT INC",
-          "price": 174.2,
-          "change_pct": 0.64,
+          "price": 176.2,
+          "change_pct": 1.79,
           "currency": "JPY"
         },
         {
           "ticker": "9433.T",
           "name": "KDDI CORPORATION",
-          "price": 2819.0,
-          "change_pct": -0.34,
+          "price": 2878.0,
+          "change_pct": 1.75,
           "currency": "JPY"
         },
         {
           "ticker": "9434.T",
           "name": "SOFTBANK CORP.",
-          "price": 243.2,
-          "change_pct": -0.29,
+          "price": 245.9,
+          "change_pct": 0.82,
           "currency": "JPY"
         },
         {
           "ticker": "6701.T",
           "name": "NEC CORP",
-          "price": 5471.0,
-          "change_pct": 0.15,
+          "price": 5389.0,
+          "change_pct": -1.35,
           "currency": "JPY"
         },
         {
@@ -134,8 +134,8 @@
         {
           "ticker": "6702.T",
           "name": "FUJITSU",
-          "price": 3883.0,
-          "change_pct": -0.15,
+          "price": 3878.0,
+          "change_pct": -0.28,
           "currency": "JPY"
         },
         {
@@ -169,15 +169,15 @@
         {
           "ticker": "7011.T",
           "name": "MITSUBISHI HEAVY INDUSTRIES",
-          "price": 3202.0,
-          "change_pct": 3.66,
+          "price": 3162.0,
+          "change_pct": 2.36,
           "currency": "JPY"
         },
         {
           "ticker": "7012.T",
           "name": "KAWASAKI HEAVY INDUSTRIES",
-          "price": 1813.0,
-          "change_pct": 2.52,
+          "price": 1786.5,
+          "change_pct": 1.02,
           "currency": "JPY"
         },
         {
@@ -211,15 +211,15 @@
         {
           "ticker": "7013.T",
           "name": "IHI CORPORATION",
-          "price": 2428.0,
-          "change_pct": 2.21,
+          "price": 2409.5,
+          "change_pct": 1.43,
           "currency": "JPY"
         },
         {
           "ticker": "7011.T",
           "name": "MITSUBISHI HEAVY INDUSTRIES",
-          "price": 3202.0,
-          "change_pct": 3.66,
+          "price": 3162.0,
+          "change_pct": 2.36,
           "currency": "JPY"
         },
         {
@@ -239,8 +239,8 @@
         {
           "ticker": "9348.T",
           "name": "ISPACE INC",
-          "price": 329.0,
-          "change_pct": 4.44,
+          "price": 324.0,
+          "change_pct": 2.86,
           "currency": "JPY"
         }
       ],
@@ -253,19 +253,19 @@
         {
           "ticker": "7003.T",
           "name": "MITSUI E&S CO LTD",
-          "price": 3645.0,
-          "change_pct": 5.87,
+          "price": 3616.0,
+          "change_pct": 5.02,
           "currency": "JPY"
         },
         {
           "ticker": "6503.T",
           "name": "MITSUBISHI ELECTRIC CORP",
-          "price": 5099.0,
-          "change_pct": 3.18,
+          "price": 4983.0,
+          "change_pct": 0.83,
           "currency": "JPY"
         }
       ],
-      "avg_change_pct": 4.53
+      "avg_change_pct": 2.92
     },
     {
       "sector_id": "shipbuilding",
@@ -274,26 +274,26 @@
         {
           "ticker": "7003.T",
           "name": "MITSUI E&S CO LTD",
-          "price": 3645.0,
-          "change_pct": 5.87,
+          "price": 3616.0,
+          "change_pct": 5.02,
           "currency": "JPY"
         },
         {
           "ticker": "7012.T",
           "name": "KAWASAKI HEAVY INDUSTRIES",
-          "price": 1813.0,
-          "change_pct": 2.52,
+          "price": 1786.5,
+          "change_pct": 1.02,
           "currency": "JPY"
         },
         {
           "ticker": "7014.T",
           "name": "NAMURA SHIPBUILDING CO",
-          "price": 3720.0,
-          "change_pct": 2.9,
+          "price": 3670.0,
+          "change_pct": 1.52,
           "currency": "JPY"
         }
       ],
-      "avg_change_pct": 3.76
+      "avg_change_pct": 2.52
     },
     {
       "sector_id": "materials",
@@ -302,15 +302,15 @@
         {
           "ticker": "5401.T",
           "name": "NIPPON STEEL CORPORATION",
-          "price": 668.2,
-          "change_pct": 0.13,
+          "price": 673.7,
+          "change_pct": 0.96,
           "currency": "JPY"
         },
         {
           "ticker": "5713.T",
           "name": "SUMITOMO METAL MINING CO",
-          "price": 6266.0,
-          "change_pct": 1.23,
+          "price": 6158.0,
+          "change_pct": -0.52,
           "currency": "JPY"
         },
         {
@@ -323,8 +323,8 @@
         {
           "ticker": "5406.T",
           "name": "KOBE STEEL",
-          "price": 1908.5,
-          "change_pct": 0.69,
+          "price": 1913.0,
+          "change_pct": 0.92,
           "currency": "JPY"
         }
       ],
@@ -337,15 +337,15 @@
         {
           "ticker": "4502.T",
           "name": "TAKEDA PHARMACEUTICAL CO LTD",
-          "price": 6764.0,
-          "change_pct": -0.53,
+          "price": 6787.0,
+          "change_pct": -0.19,
           "currency": "JPY"
         },
         {
           "ticker": "4519.T",
           "name": "CHUGAI PHARMACEUTICAL CO",
-          "price": 7052.0,
-          "change_pct": 0.14,
+          "price": 7093.0,
+          "change_pct": 0.72,
           "currency": "JPY"
         },
         {
@@ -366,21 +366,35 @@
       "avg_change_pct": NaN
     },
     {
+      "sector_id": "biotech",
+      "name_ja": "合成生物学・バイオ",
+      "stocks": [
+        {
+          "ticker": "4519.T",
+          "name": "CHUGAI PHARMACEUTICAL CO",
+          "price": 7093.0,
+          "change_pct": 0.72,
+          "currency": "JPY"
+        }
+      ],
+      "avg_change_pct": 0.72
+    },
+    {
       "sector_id": "energy_gx",
       "name_ja": "資源・エネルギー安全保障・GX",
       "stocks": [
         {
           "ticker": "5020.T",
           "name": "ENEOS HOLDINGS INC",
-          "price": 1168.5,
-          "change_pct": 1.7,
+          "price": 1174.5,
+          "change_pct": 2.22,
           "currency": "JPY"
         },
         {
           "ticker": "9502.T",
           "name": "CHUBU ELECTRIC POWER CO INC",
-          "price": 2547.5,
-          "change_pct": 0.3,
+          "price": 2560.5,
+          "change_pct": 0.81,
           "currency": "JPY"
         },
         {
@@ -407,8 +421,8 @@
         {
           "ticker": "7011.T",
           "name": "MITSUBISHI HEAVY INDUSTRIES",
-          "price": 3202.0,
-          "change_pct": 3.66,
+          "price": 3162.0,
+          "change_pct": 2.36,
           "currency": "JPY"
         },
         {
@@ -422,74 +436,60 @@
       "avg_change_pct": NaN
     },
     {
-      "sector_id": "port_logistics",
-      "name_ja": "港湾ロジスティクス",
-      "stocks": [
-        {
-          "ticker": "9101.T",
-          "name": "NIPPON YUSEN KABUSHIKI KAISHA",
-          "price": 6691.0,
-          "change_pct": 1.5,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "9104.T",
-          "name": "MITSUI O.S.K. LINES LTD",
-          "price": 6689.0,
-          "change_pct": 1.64,
-          "currency": "JPY"
-        },
-        {
-          "ticker": "9143.T",
-          "name": "SG HOLDINGS CO LTD",
-          "price": 1648.5,
-          "change_pct": 0.18,
-          "currency": "JPY"
-        }
-      ],
-      "avg_change_pct": 1.11
-    },
-    {
       "sector_id": "disaster_resilience",
       "name_ja": "防災・国土強靱化",
       "stocks": [
         {
           "ticker": "1801.T",
           "name": "TAISEI CORP",
-          "price": 11955.0,
-          "change_pct": 0.46,
+          "price": 12075.0,
+          "change_pct": 1.47,
           "currency": "JPY"
         },
         {
           "ticker": "1802.T",
           "name": "OBAYASHI CORP",
-          "price": 3434.0,
-          "change_pct": 0.41,
+          "price": 3459.0,
+          "change_pct": 1.14,
           "currency": "JPY"
         },
         {
           "ticker": "1812.T",
           "name": "KAJIMA CORP",
-          "price": 4866.0,
-          "change_pct": 0.79,
+          "price": 4909.0,
+          "change_pct": 1.68,
           "currency": "JPY"
         }
       ],
-      "avg_change_pct": 0.55
+      "avg_change_pct": 1.43
     },
     {
-      "sector_id": "biotech",
-      "name_ja": "合成生物学・バイオ",
+      "sector_id": "port_logistics",
+      "name_ja": "港湾ロジスティクス",
       "stocks": [
         {
-          "ticker": "4519.T",
-          "name": "CHUGAI PHARMACEUTICAL CO",
-          "price": 7052.0,
-          "change_pct": 0.14,
+          "ticker": "9101.T",
+          "name": "NIPPON YUSEN KABUSHIKI KAISHA",
+          "price": 6635.0,
+          "change_pct": 0.65,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "9104.T",
+          "name": "MITSUI O.S.K. LINES LTD",
+          "price": 6695.0,
+          "change_pct": 1.73,
+          "currency": "JPY"
+        },
+        {
+          "ticker": "9143.T",
+          "name": "SG HOLDINGS CO LTD",
+          "price": 1651.0,
+          "change_pct": 0.33,
           "currency": "JPY"
         }
       ],
-      "avg_change_pct": 0.14
+      "avg_change_pct": 0.9
     },
     {
       "sector_id": "foodtech",
@@ -498,8 +498,8 @@
         {
           "ticker": "2802.T",
           "name": "AJINOMOTO CO INC",
-          "price": 4286.0,
-          "change_pct": 1.37,
+          "price": 4239.0,
+          "change_pct": 0.26,
           "currency": "JPY"
         },
         {
@@ -512,8 +512,8 @@
         {
           "ticker": "2914.T",
           "name": "JAPAN TOBACCO INC",
-          "price": 5942.0,
-          "change_pct": -0.3,
+          "price": 5950.0,
+          "change_pct": -0.17,
           "currency": "JPY"
         }
       ],
@@ -526,22 +526,22 @@
         {
           "ticker": "9697.T",
           "name": "CAPCOM CO LTD",
-          "price": 4477.0,
-          "change_pct": 1.68,
+          "price": 4560.0,
+          "change_pct": 3.57,
           "currency": "JPY"
         },
         {
           "ticker": "9766.T",
           "name": "KONAMI GROUP CORPORATION",
-          "price": 30940.0,
-          "change_pct": 2.11,
+          "price": 31510.0,
+          "change_pct": 3.99,
           "currency": "JPY"
         },
         {
           "ticker": "7832.T",
           "name": "BANDAI NAMCO HOLDINGS INC",
-          "price": 7066.0,
-          "change_pct": 0.87,
+          "price": 7162.0,
+          "change_pct": 2.24,
           "currency": "JPY"
         },
         {
