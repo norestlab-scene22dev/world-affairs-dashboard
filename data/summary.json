@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T03:34:08.933061+00:00",
+  "generated_at": "2027-01-02T03:07:21.401250+00:00",
   "lookback_hours": 30,
-  "total_articles": 274,
-  "headline": "直近30時間で274件のニュースを検出。 報道量が多い分野はAI・半導体(46件)、量子(20件)、デジタル・サイバーセキュリティ(19件)。 株価インパクトが大きい分野は港湾ロジスティクス(+3.2%)、量子(-2.3%)、情報通信(+1.5%)。",
+  "total_articles": 216,
+  "headline": "直近30時間で216件のニュースを検出。 報道量が多い分野はAI・半導体(29件)、航空・宇宙(19件)、コンテンツ(19件)。 株価インパクトが大きい分野は港湾ロジスティクス(+3.2%)、量子(-2.3%)、情報通信(+1.5%)。",
   "top_count_sectors": [
     "ai_semicon",
-    "quantum",
-    "digital_cyber"
+    "aerospace",
+    "content"
   ],
   "top_impact_sectors": [
     "port_logistics",
@@ -17,40 +17,39 @@
     {
       "sector_id": "ai_semicon",
       "name_ja": "AI・半導体",
-      "article_count": 46,
+      "article_count": 29,
       "avg_change_pct": -0.64,
       "top_keywords": [
         "AI",
         "chip",
-        "Nvidia",
-        "生成AI",
-        "semiconductor"
+        "artificial intelligence",
+        "人工知能"
       ],
       "top_titles": [
-        "Kora Systems bets on AI-native OS for programmers, content creators",
-        "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
-        "Takaichi's reelection bid tested by inflation, local elections, scandals"
+        "Sony, Hitachi, others join to nurture Japanese chip design engineers",
+        "China's BYD relies on foreign markets to notch 6th straight year of growth",
+        "「AIエージェントって何ですか？ 食べたことないです」な人間が見たAIエージェントの可能性と脅威 - ZDNET Japan"
       ],
-      "headline": "直近30時間で46件のニュースを検出。 話題のキーワード: AI、chip、Nvidia、生成AI、semiconductor。 代表銘柄の平均株価は前日比-0.6%。"
+      "headline": "直近30時間で29件のニュースを検出。 話題のキーワード: AI、chip、artificial intelligence、人工知能。 代表銘柄の平均株価は前日比-0.6%。"
     },
     {
       "sector_id": "digital_cyber",
       "name_ja": "デジタル・サイバーセキュリティ",
-      "article_count": 19,
+      "article_count": 18,
       "avg_change_pct": -0.16,
       "top_keywords": [
         "cybersecurity",
         "自動運転",
         "data center",
         "データセンター",
-        "サイバーセキュリティ"
+        "クラウド"
       ],
       "top_titles": [
-        "DeWine signs data center bill as Ohio awaits Democratic governor - Politico",
-        "2027年は自動運転実用化の節目になるか 無人タクシー、レベル2＋＋市販…身近に続々（産経新聞） - Yahoo!ニュース",
-        "Google’s Botetourt County data center: A 2026 recap of the project and debate - WSLS"
+        "韓国・ネイバー、カカオのクラウドに相次ぐハッキング…政府が業界と緊急会議へ（KOREA WAVE） - Yahoo!ニュース",
+        "Gilbert investigates cybersecurity incident amid broader concerns across Arizona - ABC15 Arizona",
+        "Haaland signs data center moratorium targeting new large-scale projects - KOAT"
       ],
-      "headline": "直近30時間で19件のニュースを検出。 話題のキーワード: cybersecurity、自動運転、data center、データセンター、サイバーセキュリティ。 代表銘柄の平均株価は前日比-0.2%。"
+      "headline": "直近30時間で18件のニュースを検出。 話題のキーワード: cybersecurity、自動運転、data center、データセンター、クラウド。 代表銘柄の平均株価は前日比-0.2%。"
     },
     {
       "sector_id": "telecom",
@@ -58,262 +57,248 @@
       "article_count": 13,
       "avg_change_pct": 1.54,
       "top_keywords": [
-        "5G",
-        "6G",
-        "海底ケーブル"
+        "5G"
       ],
       "top_titles": [
-        "New budget 5G phone with 6.75-inch 90 Hz display, 8-core processor and 256 GB storage unveiled - Notebookcheck",
-        "スマホ1台では旅客機は墜落しない…それでも航空会社が「機内モード」を求める根本理由 - merkmal-biz.jp",
-        "【東北限定】ドコモのつながる初売り2027～ドコモ光・home 5G dポイント還元キャンペーン～を開催 - PR TIMES"
+        "次世代通信関連 世界株式戦略ファンド(予想分配金提示型)【64311215】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "Compare Samsung Galaxy S21+ 5G vs. Nokia 2360 Flip - GSMArena.com",
+        "Heathrow partners with Boldyn Networks to deliver shared 5G connectivity across airport - Apex Future Travel Experience"
       ],
-      "headline": "直近30時間で13件のニュースを検出。 話題のキーワード: 5G、6G、海底ケーブル。 代表銘柄の平均株価は前日比+1.5%。"
+      "headline": "直近30時間で13件のニュースを検出。 話題のキーワード: 5G。 代表銘柄の平均株価は前日比+1.5%。"
     },
     {
       "sector_id": "quantum",
       "name_ja": "量子",
-      "article_count": 20,
+      "article_count": 13,
       "avg_change_pct": -2.32,
       "top_keywords": [
-        "quantum encryption",
-        "量子暗号",
         "quantum computing",
+        "量子暗号",
         "量子コンピュータ"
       ],
       "top_titles": [
-        "量子コンピューターをテーマに講演 元東芝デジタルソリューションズ取締役の沖谷氏 岡山情報化セミナー - 山陽新聞",
-        "米政府5機関、耐量子暗号への移行加速を勧告 DSAなど3区分に即時対策を要求 - NOVAIST",
-        "2026年はAI、2027年を席巻する「量子コンピューター」解説 - 조선일보"
+        "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm - The Globe and Mail",
+        "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm - Nasdaq",
+        "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm - The Motley Fool"
       ],
-      "headline": "直近30時間で20件のニュースを検出。 話題のキーワード: quantum encryption、量子暗号、quantum computing、量子コンピュータ。 代表銘柄の平均株価は前日比-2.3%。"
+      "headline": "直近30時間で13件のニュースを検出。 話題のキーワード: quantum computing、量子暗号、量子コンピュータ。 代表銘柄の平均株価は前日比-2.3%。"
     },
     {
       "sector_id": "defense",
       "name_ja": "防衛産業",
-      "article_count": 17,
+      "article_count": 15,
       "avg_change_pct": -0.53,
       "top_keywords": [
         "無人機",
         "warship",
+        "defense industry",
         "防衛産業",
-        "防衛装備",
-        "defense industry"
+        "防衛装備"
       ],
       "top_titles": [
-        "トランプ大統領、キューバ無人機が自らの邸宅を「標的にする可能性ある」と情報を得ていたと明かす - 読売新聞",
-        "日本が防衛装備品の輸出18倍を目標に、欧州も規制緩和…韓国防衛産業に緊張走る - AFPBB News",
-        "日本が防衛装備品の輸出18倍を目標に、欧州も規制緩和…韓国防衛産業に緊張走る（KOREA WAVE） - Yahoo!ニュース"
+        "キューバ アメリカが攻撃の施設を公開 製造無人機は“防衛用” - NHKニュース",
+        "アメリカ情報機関がキューバの無人機開発に警鐘 中国やロシアなどとの協力関係を指摘 民主党議員は「空爆を正当化する理由にはならない」と批判 - FNNプライムオンライン",
+        "イラン、キューバへの攻撃用無人機供与疑惑を否定 米国の空爆正当化に反論 - AFPBB News"
       ],
-      "headline": "直近30時間で17件のニュースを検出。 話題のキーワード: 無人機、warship、防衛産業、防衛装備、defense industry。 代表銘柄の平均株価は前日比-0.5%。"
+      "headline": "直近30時間で15件のニュースを検出。 話題のキーワード: 無人機、warship、defense industry、防衛産業、防衛装備。 代表銘柄の平均株価は前日比-0.5%。"
     },
     {
       "sector_id": "aerospace",
       "name_ja": "航空・宇宙",
-      "article_count": 18,
+      "article_count": 19,
       "avg_change_pct": -0.4,
       "top_keywords": [
-        "satellite",
         "ロケット",
+        "satellite",
         "空飛ぶクルマ",
         "space industry"
       ],
       "top_titles": [
-        "Lunarlink: SpaceX wants to ring the moon with 605 satellites - Mashable",
         "【特別企画】新春ロケリみくじ2027 - ロケットリーグ 日本コミュニティ",
-        "愛知県が空飛ぶクルマの拠点整備へ。名古屋駅～セントレアが9.5分で移動可能に？リニア新幹線との連携も視野 - 健美家"
+        "Rocket Lab Completes Iridium Acquisition, Plans Next-Generation Satellite Constellation - CompositesWorld",
+        "Benefits of satellite navigation in low Earth orbit - ESA"
       ],
-      "headline": "直近30時間で18件のニュースを検出。 話題のキーワード: satellite、ロケット、空飛ぶクルマ、space industry。 代表銘柄の平均株価は前日比-0.4%。"
+      "headline": "直近30時間で19件のニュースを検出。 話題のキーワード: ロケット、satellite、空飛ぶクルマ、space industry。 代表銘柄の平均株価は前日比-0.4%。"
     },
     {
       "sector_id": "ocean",
       "name_ja": "海洋",
-      "article_count": 7,
+      "article_count": 4,
       "avg_change_pct": -0.74,
       "top_keywords": [
-        "seabed mining",
-        "レアアース泥"
+        "seabed mining"
       ],
       "top_titles": [
-        "【2027年相場】3大テーマ｢AI半導体･金利･食品減税｣注目株 - 四季報オンライン",
-        "Lyntris Inc. (LYNX) Stock Price and Data - Business Insider",
-        "TUC demands cancellation of 10 offshore mineral licences over seabed mining concerns - Asaase Radio"
+        "2031年度の商用生産へ動き出す南鳥島沖レアアース ｢一発逆転はない｣愛媛の石が教える現実 - TBS NEWS DIG",
+        "Watch: SOA Ghana joins call for a deep seabed mining moratorium - NewsGhana",
+        "Philippines’ $170 Million Drone Plan Targets South China Sea Surveillance - Defence Security Asia"
       ],
-      "headline": "直近30時間で7件のニュースを検出。 話題のキーワード: seabed mining、レアアース泥。 代表銘柄の平均株価は前日比-0.7%。"
+      "headline": "直近30時間で4件のニュースを検出。 話題のキーワード: seabed mining。 代表銘柄の平均株価は前日比-0.7%。"
     },
     {
       "sector_id": "shipbuilding",
       "name_ja": "造船",
-      "article_count": 14,
+      "article_count": 11,
       "avg_change_pct": -0.32,
       "top_keywords": [
-        "shipbuilding",
         "造船",
-        "LNG運搬船",
-        "ship repair"
+        "shipbuilding"
       ],
       "top_titles": [
-        "【新春・注目セクター（３）】造船再生、進水した船をどこにつなぐか、建造量を左右する岸壁の役割 - 企業情報オンライン",
-        "The Navy Needs Shipbuilding Evolution, Not Revolution | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
-        "令和9年 檜垣社長年頭のご挨拶 - 今治造船株式会社"
+        "長崎港に大型クルーズ船2隻接岸へ 拡張向け工事本格化 2025年のクルーズ船寄港回数・全国4位 - au Webポータル",
+        "人工島「長州出島」に船体ブロックを製造する三菱造船の新工場建設 - Crane1000",
+        "South Korea's Hanwha says localisation is at the heart of its U.S. shipbuilding, munitions and artillery growth - Defence Industry Europe"
       ],
-      "headline": "直近30時間で14件のニュースを検出。 話題のキーワード: shipbuilding、造船、LNG運搬船、ship repair。 代表銘柄の平均株価は前日比-0.3%。"
+      "headline": "直近30時間で11件のニュースを検出。 話題のキーワード: 造船、shipbuilding。 代表銘柄の平均株価は前日比-0.3%。"
     },
     {
       "sector_id": "materials",
       "name_ja": "マテリアル(重要鉱物・部素材)",
-      "article_count": 16,
+      "article_count": 18,
       "avg_change_pct": 0.66,
       "top_keywords": [
         "レアアース",
         "rare earth",
         "critical minerals",
-        "重要鉱物",
         "永久磁石"
       ],
       "top_titles": [
-        "産業用磁石の世界市場（2026年～2032年）、市場規模（永久磁石、電磁石、永久磁石・電磁石複合磁石）・分析レポートを発表 - Newscast.jp",
-        "GXスチール／公共工事での試行採用／27年度、補助額28億円へ大幅増／民間での採用拡大にも追い風 - ニッキンONLINE",
-        "【社告】２月１日「地政学リスク時代のレアアース・レアメタル戦略と都市鉱山ソリューション」セミナーを開催します - ゴムタイムス"
+        "中国のレアアース圧力に耐える日本…「低強度対立」が常態化か（1）（中央日報日本語版） - Yahoo!ニュース",
+        "中国のレアアース圧力に耐える日本…「低強度対立」が常態化か（2） - ライブドアニュース",
+        "【新春特集】南鳥島沖のレアアース、２月に本格採鉱試験へ、泥５０トンの先にある商用化の壁 - 企業情報オンライン"
       ],
-      "headline": "直近30時間で16件のニュースを検出。 話題のキーワード: レアアース、rare earth、critical minerals、重要鉱物、永久磁石。 代表銘柄の平均株価は前日比+0.7%。"
+      "headline": "直近30時間で18件のニュースを検出。 話題のキーワード: レアアース、rare earth、critical minerals、永久磁石。 代表銘柄の平均株価は前日比+0.7%。"
     },
     {
       "sector_id": "pharma",
       "name_ja": "創薬・先端医療",
-      "article_count": 16,
+      "article_count": 10,
       "avg_change_pct": -0.35,
       "top_keywords": [
-        "drug discovery",
-        "medical device",
         "再生医療",
-        "バイオ医薬品",
+        "創薬",
+        "drug discovery",
         "regenerative medicine"
       ],
       "top_titles": [
-        "『はたらく細胞』描き下ろし漫画で再生医療を伝える ケイファーマの啓発PR - PR EDGE",
-        "#406｜グッドデザイン賞展2026｜勝手に選ぶ③医療編【01_展示_75】｜かずみ｜福祉に\"美しさ\"と\"心地よさ\"を添えるデザイン - Howl.Link",
-        "How to submit | Robust and generalizable AI for drug discovery - Nature"
+        "Handheld 3D bioprinting pen could transform bone repair and regenerative medicine - Digital Journal",
+        "武田薬品キムCEO、日本の創薬力底上げ「治験の迅速化が不可欠」 - 日本経済新聞",
+        "売れなかった石鹸から、累計40,000件以上の薬事支援へ。元創薬研究者が生み出した「薬機法ライティング」の誕生秘話を公開 - Excite エキサイト"
       ],
-      "headline": "直近30時間で16件のニュースを検出。 話題のキーワード: drug discovery、medical device、再生医療、バイオ医薬品、regenerative medicine。 代表銘柄の平均株価は前日比-0.3%。"
+      "headline": "直近30時間で10件のニュースを検出。 話題のキーワード: 再生医療、創薬、drug discovery、regenerative medicine。 代表銘柄の平均株価は前日比-0.3%。"
     },
     {
       "sector_id": "biotech",
       "name_ja": "合成生物学・バイオ",
-      "article_count": 12,
+      "article_count": 2,
       "avg_change_pct": -0.17,
       "top_keywords": [
         "biomanufacturing"
       ],
       "top_titles": [
-        "【2027年始エッセイ#1】超知能（ASI）時代におけるバイオ産業の未来図 - NewsPicks",
-        "11 Adults Graduate Blackstone Valley Tech's First Biomanufacturing Class - Hoodline",
-        "China establishes first technical committee on biomanufacturing standards - 巴士的報"
+        "China’s 1.25tr yuan biomanufacturing boom set to reshape global industry - | Associated Press Of Pakistan",
+        "Are biomaterials coming at scale? - Specialty Fabrics Review"
       ],
-      "headline": "直近30時間で12件のニュースを検出。 話題のキーワード: biomanufacturing。 代表銘柄の平均株価は前日比-0.2%。"
+      "headline": "直近30時間で2件のニュースを検出。 話題のキーワード: biomanufacturing。 代表銘柄の平均株価は前日比-0.2%。"
     },
     {
       "sector_id": "energy_gx",
       "name_ja": "資源・エネルギー安全保障・GX",
-      "article_count": 16,
+      "article_count": 10,
       "avg_change_pct": 0.3,
       "top_keywords": [
         "offshore wind",
-        "洋上風力",
         "水素",
-        "hydrogen energy"
+        "洋上風力"
       ],
       "top_titles": [
-        "Vestasがアジア太平洋地域のプロジェクト向けに15MW風力タービン40基受注 - Crane1000",
-        "英国スコットランドの浮体式洋上風力へ。戸田建設、Pentlandプロジェクトに出資参画 - デジコン",
-        "洋上風力は勝負の年、再公募の入札焦点 2027年を読む - 日本経済新聞"
+        "Lightning Hits China's Offshore Wind Farms Harder Than the Sea Around Them - Around Prague",
+        "Something Strange Is Happening to Lightning Around China's Offshore Wind Farms - ScienceAlert",
+        "100%水素燃焼ボイラーの世界市場（2026年～2032年）、市場規模（蒸気ボイラー、温水ボイラー）・分析レポートを発表 - アットプレス"
       ],
-      "headline": "直近30時間で16件のニュースを検出。 話題のキーワード: offshore wind、洋上風力、水素、hydrogen energy。 代表銘柄の平均株価は前日比+0.3%。"
+      "headline": "直近30時間で10件のニュースを検出。 話題のキーワード: offshore wind、水素、洋上風力。 代表銘柄の平均株価は前日比+0.3%。"
     },
     {
       "sector_id": "fusion",
       "name_ja": "フュージョンエネルギー",
-      "article_count": 11,
+      "article_count": 10,
       "avg_change_pct": 0.04,
       "top_keywords": [
         "核融合",
-        "nuclear fusion",
         "fusion energy"
       ],
       "top_titles": [
-        "『VIVANT』で各国が奪い合った「核融合」研究…ハーバードに留学したアナウンサーが本物の「核融合の現場」にたどり着くまで - Yahoo!ニュース",
-        "『VIVANT』で各国が奪い合った「核融合」研究…ハーバードに留学したアナウンサーが本物の「核融合の現場」にたどり着くまで - ライブドアニュース",
-        "『VIVANT』で各国が奪い合った「核融合」研究…ハーバードに留学したアナウンサーが本物の「核融合の現場」にたどり着くまで - 現代ビジネス"
+        "核融合発電の実現に向け官民で１.2兆円 2030年代に発電実証 - NEWS SALT",
+        "57歳でハーバード留学したアナウンサーが最新研究の場で見た「核融合」と「原子力発電」の違い（FRaU） - Yahoo!ニュース",
+        "Nuclear & Fusion Energy: Major Industry Deals and AI Breakthroughs - Neutron Bytes"
       ],
-      "headline": "直近30時間で11件のニュースを検出。 話題のキーワード: 核融合、nuclear fusion、fusion energy。 代表銘柄の平均株価は前日比+0.0%。"
+      "headline": "直近30時間で10件のニュースを検出。 話題のキーワード: 核融合、fusion energy。 代表銘柄の平均株価は前日比+0.0%。"
     },
     {
       "sector_id": "disaster_resilience",
       "name_ja": "防災・国土強靱化",
-      "article_count": 16,
+      "article_count": 13,
       "avg_change_pct": -0.36,
       "top_keywords": [
         "防災",
-        "disaster prevention"
+        "national resilience"
       ],
       "top_titles": [
-        "リアルタイムで被害予測 - 下野新聞社",
-        "災害相次ぐ2026年、防災技術に5年で官民2.6兆円投資 - NEWS SALT",
-        "From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out - Jewish Telegraphic Agency"
+        "人命救助や防災減災、ドローン活用に高まる期待 花巻のトップクルーが可能性に挑戦 - 岩手日報",
+        "福島県 短時間大雪の気象防災速報 - Yahoo!ニュース",
+        "【速報】福島県に短時間大雪に関する気象防災速報 - テレ朝NEWS"
       ],
-      "headline": "直近30時間で16件のニュースを検出。 話題のキーワード: 防災、disaster prevention。 代表銘柄の平均株価は前日比-0.4%。"
+      "headline": "直近30時間で13件のニュースを検出。 話題のキーワード: 防災、national resilience。 代表銘柄の平均株価は前日比-0.4%。"
     },
     {
       "sector_id": "port_logistics",
       "name_ja": "港湾ロジスティクス",
-      "article_count": 8,
+      "article_count": 10,
       "avg_change_pct": 3.19,
       "top_keywords": [
         "港湾",
         "cargo handling",
-        "cyberport"
+        "物流DX"
       ],
       "top_titles": [
-        "【年頭所感】 国交省・安部賢港湾局長、「選ばれる港湾」へ機能強化 物流の競争力と地域のにぎわいを創出 - ツーリズムメディアサービス",
-        "【年頭所感】 国交省・安部賢港湾局長、「選ばれる港湾」へ機能強化 物流の競争力と地域のにぎわいを創出 - 千葉テレビ放送株式会社",
-        "米、イラン港湾封鎖再開 通過の対価徴収は「撤回」 - 山陽新聞"
+        "カイメップ・ティヴァイ港湾複合施設は、2027年最初の大型コンテナ船を迎え入れた。 - Vietnam.vn",
+        "【速報】福島県に「短時間大雪速報」 大規模な交通障害に警戒（2027年1月1日掲載）｜中テレNEWS NNN - 日テレNEWS NNN",
+        "Chattogram Port posts record revenue and cargo handling in 2026 - Daily Bonik Barta"
       ],
-      "headline": "直近30時間で8件のニュースを検出。 話題のキーワード: 港湾、cargo handling、cyberport。 代表銘柄の平均株価は前日比+3.2%。"
+      "headline": "直近30時間で10件のニュースを検出。 話題のキーワード: 港湾、cargo handling、物流DX。 代表銘柄の平均株価は前日比+3.2%。"
     },
     {
       "sector_id": "foodtech",
       "name_ja": "フードテック",
-      "article_count": 8,
+      "article_count": 2,
       "avg_change_pct": 0.76,
       "top_keywords": [
-        "フードテック",
-        "植物工場",
-        "foodtech"
+        "陸上養殖"
       ],
       "top_titles": [
-        "CNヘルシー・フード・テック・グループ、年次株主総会の日程と株主提案の締め切りを発表 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-        "新春特集第1部：重大トレンド解説2027＝再注目のフードテック 農水、民間支援へ約500億円 - 日本食糧新聞・電子版",
-        "株式会社ハイコム「最新の植物工場を活用し農福連携を推進」代表取締役・甲斐大童氏【トップインタビュー】 - 熊本日日新聞社"
+        "WorldFood Istanbul 2026 Draws 56,167 Visitors and 2,225 Brands in First December Run at IFM - Howl.Link",
+        "【新・地域考】広がる陸上養殖ビジネス エビ飼育や水槽開発活発化 - 山陽新聞"
       ],
-      "headline": "直近30時間で8件のニュースを検出。 話題のキーワード: フードテック、植物工場、foodtech。 代表銘柄の平均株価は前日比+0.8%。"
+      "headline": "直近30時間で2件のニュースを検出。 話題のキーワード: 陸上養殖。 代表銘柄の平均株価は前日比+0.8%。"
     },
     {
       "sector_id": "content",
       "name_ja": "コンテンツ",
-      "article_count": 17,
+      "article_count": 19,
       "avg_change_pct": 1.03,
       "top_keywords": [
         "anime",
-        "アニメ",
         "ゲーム",
-        "マンガ",
-        "video game"
+        "アニメ",
+        "video game",
+        "manga"
       ],
       "top_titles": [
-        "2026年バズったアニメ名言は？「呪術廻戦」“人の心とかないんか？”、「超巡」“私の声最強だから”など、思わずまねしたくなるセリフが続々！【2026年アニメ！アニメ！総選挙】（アニメ！アニメ！） - Yahoo!ニュース",
-        "アニメ・漫画などコンテンツ産業強化に栃木県が本気 企業も熱視線「地方でもできる時代」 - 下野新聞社",
-        "山岸凉子が2026年度朝日賞を受賞、マンガ表現の革新と深化に貢献 - ナタリー"
+        "5 Beloved Video Game Franchises Finally Getting New Games After Years of Waiting - VICE",
+        "『ちいかわ』紅白出場記念イラスト、まさかのキャラが“センター”でネットざわつく「かわいすぎッ」「いつ見てもおもろい」 ナガノ氏がコラボも予告 - オリコンニュース",
+        "Music-Related Anime 2027 Preview - Dead Rhetoric"
       ],
-      "headline": "直近30時間で17件のニュースを検出。 話題のキーワード: anime、アニメ、ゲーム、マンガ、video game。 代表銘柄の平均株価は前日比+1.0%。"
+      "headline": "直近30時間で19件のニュースを検出。 話題のキーワード: anime、ゲーム、アニメ、video game、manga。 代表銘柄の平均株価は前日比+1.0%。"
     }
   ]
 }
